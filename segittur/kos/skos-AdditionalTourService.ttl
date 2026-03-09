@@ -8,7 +8,7 @@
 @prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
 @prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
 
-@prefix estur-accommodationrate: <https://ontologia.segittur.es/turismo/kos/accommodationrate/> .
+@prefix estur-additionaltourservice: <https://ontologia.segittur.es/turismo/kos/additionaltourservice/> .
 
 #################################################################
 #
@@ -16,16 +16,16 @@
 #
 #################################################################
 
-estur-kos:AccommodationRate a skos:ConceptScheme ; 
-    dct:issued "2024-10-29"^^xsd:date ;
-    dct:modified "2025-12-15"^^xsd:date ;
+estur-kos:AdditionalTourService a skos:ConceptScheme ; 
+    dct:issued "2024-05-24"^^xsd:date ;
+    dct:modified "2026-03-06"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
-    rdfs:label "Accommodation rate"@en ;
-    rdfs:label "Tarifa de alojamiento"@es ;
-    dct:title "Concept scheme grouping accommodation rates"@en ;
-    dct:title "Esquema de conceptos agrupando tarifas de alojamiento"@es .
+    rdfs:label "Additional tour service"@en ;
+    rdfs:label "Servicio adicional de una visita guiada"@es ;
+    dct:title "Concept scheme grouping additional tour services"@en ;
+    dct:title "Esquema de conceptos agrupando servicios adicionales de una visita guiada"@es .
 
 #################################################################
 #
@@ -33,37 +33,39 @@ estur-kos:AccommodationRate a skos:ConceptScheme ;
 #
 #################################################################
 
-estur-accommodationrate:AccommodationOnly a skos:Concept;
-  skos:inScheme estur-kos:AccommodationRate;
+estur-additionaltourservice:Audiodescription a skos:Concept;
+  skos:inScheme estur-kos:TourSeAdditionalTourServicervice;
   skos:note "Value generated from the original SEGITTUR ontology"@en;
   skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:prefLabel "Accommodation only"@en ;
-  skos:prefLabel "Sólo alojamiento"@es .
+  skos:prefLabel "Audiodescription"@en ;
+  skos:prefLabel "Audiodescripción"@es .
 
-estur-accommodationrate:AllInclusive a skos:Concept;
-  skos:inScheme estur-kos:AccommodationRate;
+estur-additionaltourservice:Audioguide a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTourService;
   skos:note "Value generated from the original SEGITTUR ontology"@en;
   skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:prefLabel "All inclusive"@en ;
-  skos:prefLabel "Todo incluido"@es .
+  skos:prefLabel "Audioguide"@en ;
+  skos:prefLabel "Audioguía"@es .
 
-estur-accommodationrate:AccommodationWithBreakfast a skos:Concept;
-  skos:inScheme estur-kos:AccommodationRate;
+estur-additionaltourservice:Gamification a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTourService;
   skos:note "Value generated from the original SEGITTUR ontology"@en;
   skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:prefLabel "Accommodation with breakfast"@en ;
-  skos:prefLabel "Alojamiento con desayuno"@es .
+  skos:prefLabel "Gamification"@en ;
+  skos:prefLabel "Gamificación"@es .
 
-estur-accommodationrate:FullBoard a skos:Concept;
-  skos:inScheme estur-kos:AccommodationRate;
+estur-additionaltourservice:FastLane a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTourService;
   skos:note "Value generated from the original SEGITTUR ontology"@en;
   skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:prefLabel "Full board"@en ;
-  skos:prefLabel "Pensión completa"@es .
+  skos:prefLabel "Fast lane"@en ;
+  skos:prefLabel "Fast lane"@es .
 
-estur-accommodationrate:HalfBoard a skos:Concept;
-  skos:inScheme estur-kos:AccommodationRate;
+estur-additionaltourservice:GearProvision a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTourService;
   skos:note "Value generated from the original SEGITTUR ontology"@en;
   skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:prefLabel "Half board"@en ;
-  skos:prefLabel "Media pensión"@es .
+  skos:prefLabel "Gear provision"@en ;
+  skos:prefLabel "Gear provision"@es .
+
+

@@ -8,7 +8,7 @@
 @prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
 @prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
 
-@prefix estur-routeservice: <https://ontologia.segittur.es/turismo/kos/routeservice/> .
+@prefix estur-travelcontainertype: <https://ontologia.segittur.es/turismo/kos/travelcontainertype/> .
 
 #################################################################
 #
@@ -16,16 +16,16 @@
 #
 #################################################################
 
-estur-kos:RouteService a skos:ConceptScheme ; 
-    dct:issued "2024-07-23"^^xsd:date ;
-    dct:modified "2025-12-15"^^xsd:date ;
+estur-kos:TravelContainerType a skos:ConceptScheme ; 
+    dct:issued "2026-03-06"^^xsd:date ;
+    dct:modified "2026-03-06"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
-    rdfs:label "Route service"@en ;
-    rdfs:label "Servicio asociado a una ruta"@es ;
-    dct:title "Concept scheme grouping route services"@en ;
-    dct:title "Esquema de conceptos agrupando servicios asociados a una ruta"@es .
+    rdfs:label "Travel container type"@en ;
+    rdfs:label "Tipo de contenedor de viaje"@es ;
+    dct:title "Concept scheme grouping types of portable enclosures used to transport or house pets."@en ;
+    dct:title "Esquema de conceptos agrupando tipos de habitáculos portátiles utilizados para transportar o albergar a mascotas."@es .
 
 #################################################################
 #
@@ -33,17 +33,17 @@ estur-kos:RouteService a skos:ConceptScheme ;
 #
 #################################################################
 
-estur-routeservice:Signaling a skos:Concept;
-  skos:inScheme estur-kos:RouteService;
-  skos:prefLabel "Signaling"@en ;
-  skos:prefLabel "Señalización"@es .
+estur-travelcontainertype:Cage a skos:Concept;
+  skos:inScheme estur-kos:TravelContainerType;
+  skos:prefLabel "Cage"@en ;
+  skos:prefLabel "Jaula"@es .
 
-estur-routeservice:Lighting a skos:Concept;
-  skos:inScheme estur-kos:RouteService;
-  skos:prefLabel "Ligthing"@en ;
-  skos:prefLabel "Alumbrado"@es .
+estur-travelcontainertype:SoftBag a skos:Concept;
+  skos:inScheme estur-kos:TravelContainerType;
+  skos:prefLabel "Soft  bag"@en ;
+  skos:prefLabel "Bolsa de transporte"@es .
 
-estur-routeservice:AccessibleSignage a skos:Concept;
-  skos:inScheme estur-kos:RouteService;
-  skos:prefLabel "Accessible signage"@en ;
-  skos:prefLabel "Señalética accesible"@es .
+estur-travelcontainertype:Carrier a skos:Concept;
+  skos:inScheme estur-kos:TravelContainerType;
+  skos:prefLabel "Carrier"@en ;
+  skos:prefLabel "Transportín"@es .
