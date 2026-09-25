@@ -1,6 +1,7 @@
 <h2 id="desc" class="list">Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 <span class="markdown">
-<p>The main concept in this ontology is the <a href="#TourismEntity">Tourism Entity</a>. There are several subconcepts. First, three key subconcepts are: <a href="#TourismOrganisation">Tourism Organisation</a>, <a href="#TourismService">Tourism Service</a> and <a href="#TourismResource">Tourism Resource</a>, as shown in figure 1. In this figure we can see that organisations <a href="#offersService">offer tourism services</a>, and that these tourism services <a href="#usesResource">use tourism resources</a>. Anoter set of subconcepts are: <a href="#Event">Event</a>, <a href="#PublicService">Public Service</a>, <a href="#TouristDestination">Tourist Destination</a> and <a href="#TransportInfrastructure">Transport Infrastructure</a></p>
+    <p> This documentation needs to be updated once the Spanish version is accepted.</p>
+<!--<p>The main concept in this ontology is the <a href="#TourismEntity">Tourism Entity</a>. There are several subconcepts. First, three key subconcepts are: <a href="#TourismOrganisation">Tourism Organisation</a>, <a href="#TourismService">Tourism Service</a> and <a href="#TourismResource">Tourism Resource</a>, as shown in figure 1. In this figure we can see that organisations <a href="#offersService">offer tourism services</a>, and that these tourism services <a href="#usesResource">use tourism resources</a>. Anoter set of subconcepts are: <a href="#Event">Event</a>, <a href="#PublicService">Public Service</a>, <a href="#TouristDestination">Tourist Destination</a> and <a href="#TransportInfrastructure">Transport Infrastructure</a></p>
 
 <p><center><img src="images/fig1-General.png"/><figcaption>
 Figure 1. Top-level conceptual model, which represents the main class Tourism Entity, together with its subclasses, and applicable properties.</figcaption></center></p> 
@@ -23,15 +24,15 @@ Figure 1. Top-level conceptual model, which represents the main class Tourism En
 
 <p><center><img src="images/fig2-Organisation.png"/><figcaption>Figure 2. Classification of Tourism Organisations.</figcaption></center></p>
 
-<!--<p>For some of these concepts there are specific properties applicable to them. For example, an <a href="#Airline">Airline</a> is related with the <a href="#Airplane">Airplanes</a> that it operates, to the types of traveller classes that it offers (expressed as a thesaurus <a href="https://ontologia.segittur.es/turismo/kos/TravellerClass">estur-kos:TravellerClass</a>) and to the additional services related to the airlines (also expressed as a thesaurus <a href="https://ontologia.segittur.es/turismo/kos/AirlineServiceType">estur-kos:AirlineServiceType</a>).</p> -->
+<p>For some of these concepts there are specific properties applicable to them. For example, an <a href="#Airline">Airline</a> is related with the <a href="#Airplane">Airplanes</a> that it operates, to the types of traveller classes that it offers (expressed as a thesaurus <a href="https://ontologia.segittur.es/turismo/kos/TravellerClass">estur-kos:TravellerClass</a>) and to the additional services related to the airlines (also expressed as a thesaurus <a href="https://ontologia.segittur.es/turismo/kos/AirlineServiceType">estur-kos:AirlineServiceType</a>).</p>
 
 <p>Next we show an example in RDF, using the RDF Turtle notation, that describes a <a href="#BusOperator">Bus operator</a> that offers as an additional service the possibility of taking additional luggage. The company is located in the municipality of Galapagar, in the region of Madrid, and has a certification UNE 170001, several social network profiles, and an online reservation channel. The rest of properties applicable to an organisation would be also filled in similarly, if available.</p>
 
 <pre><textarea style="resize:none" readonly id="code1" name="code" rows="25" cols="100">
 @prefix ex: &lt;http://example.org/recurso/&gt; .
 @prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
-@prefix estur-busoperatorservice: &lt;https://ontologia.segittur.es/turismo/kos/busoperatorservice/&gt; .
-@prefix estur-socialmediaplatform: &lt;https://ontologia.segittur.es/turismo/kos/socialmediaplatform/&gt; .
+@prefix estur-busoperatorservice: &lt;https://ontologia.segittur.es/turismo/kos/BusOperatorService/&gt; .
+@prefix estur-socialmediaplatform: &lt;https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/&gt; .
 
 ex:OperadorBus1 a estur:BusOperator ;
   dct:identifier "OperadorBus1" ;
@@ -106,9 +107,9 @@ ex:OperadorBus1LocationGeometry a geosparql:Geometry, geo:Point ;
 <p><center><img src="images/fig5-Accommodation.png"/><figcaption>Figure 4. Conceptual model for Accommodation Establishment.</figcaption></center></p>
 
 <pre><textarea style="resize:none" readonly id="code3" name="code" rows="25" cols="100">
-@prefix estur-priceclass: &lt;https://ontologia.segittur.es/turismo/kos/priceclass/&gt; .
-@prefix estur-accommodationservice: &lt;https://ontologia.segittur.es/turismo/kos/accommodationservice/&gt; .
-@prefix estur-accommodationratetype: &lt;https://ontologia.segittur.es/turismo/kos/accomodationratetype/&gt; .
+@prefix estur-priceclass: &lt;https://ontologia.segittur.es/turismo/kos/PriceClass/&gt; .
+@prefix estur-accommodationservice: &lt;https://ontologia.segittur.es/turismo/kos/AccommodationService/&gt; .
+@prefix estur-accommodationratetype: &lt;https://ontologia.segittur.es/turismo/kos/AccomodationRateType/&gt; .
 
 ex:Hotel1 a estur:Hotel ;
   rdfs:label "Hotel 1" ;
@@ -159,8 +160,8 @@ ex:Hotel1Web a estur:BookingChannel ;
 <p>Next we show an example in RDF, using the RDF Turtle notation, that describes a tourism resource, specifically a <a href="#CongressCentre">Congress Centre</a> located in Málaga, with capacity for 2000 persons, managed by an event agency, with several social network profiles, two types of opening hours during 2025 (one for weekdays and another one for weekends), and with additional services such as cloak room, accesses for disabled, event organisations and parking.</p>
 
 <pre><textarea style="resize:none" readonly id="code4" name="code" rows="25" cols="100">
-@prefix estur-eventattendanceservice: &lt;https://ontologia.segittur.es/turismo/kos/eventattendanceservice/&gt; .
-@prefix estur-touristorrelatedfacilityservice: &lt;https://ontologia.segittur.es/turismo/kos/touristorrelatedfacilityservice/&gt; .
+@prefix estur-eventattendanceservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalEventAttendanceService/&gt; .
+@prefix estur-touristorrelatedfacilityservice: &lt;https://ontologia.segittur.es/turismo/kos/TouristOrRelatedFacilityService/&gt; .
 
 ex:CongressCentre1 a estur:CongressCentre ;
   rdfs:label "Centro de congresos 1" ;

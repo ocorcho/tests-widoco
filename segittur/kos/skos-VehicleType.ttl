@@ -8,7 +8,7 @@
 @prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
 @prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
 
-@prefix estur-vehicletype: <https://ontologia.segittur.es/turismo/kos/vehicletype/> .
+@prefix estur-vehicletype: <https://ontologia.segittur.es/turismo/kos/VehicleType/> .
 
 #################################################################
 #
@@ -18,7 +18,7 @@
 
 estur-kos:VehicleType a skos:ConceptScheme ; 
     dct:issued "2024-10-29"^^xsd:date ;
-    dct:modified "2026-01-24"^^xsd:date ;
+    dct:modified "2026-05-25"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
@@ -180,6 +180,21 @@ estur-vehicletype:FishingBoat a skos:Concept;
   skos:inScheme estur-kos:VehicleType;
   skos:prefLabel "Fishing boat"@en ;
   skos:prefLabel "Barco de pesca recreativa"@es .
+
+estur-vehicletype:HorseTrailer a skos:Concept;
+  skos:inScheme estur-kos:VehicleType;
+  skos:prefLabel "Horse trailer"@en ;
+  skos:prefLabel "Remolque para caballos"@es .
+
+estur-vehicletype:HorseVan a skos:Concept;
+  skos:inScheme estur-kos:VehicleType;
+  skos:prefLabel "Horse van"@en ;
+  skos:prefLabel "Furgoneta para caballos"@es .
+
+estur-vehicletype:HorseTruck a skos:Concept;
+  skos:inScheme estur-kos:VehicleType;
+  skos:prefLabel "Horse truck"@en ;
+  skos:prefLabel "Camión para caballos"@es .
 
 estur-vehicletype:InflatableBoat a skos:Concept;
   skos:inScheme estur-kos:VehicleType;
