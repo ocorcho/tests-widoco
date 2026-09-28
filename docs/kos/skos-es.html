@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <link rel="stylesheet" href="../resources/primer.css" media="screen">
+  <link rel="stylesheet" href="../resources/rec.css" media="screen">
+  <link rel="stylesheet" href="../resources/extra.css" media="screen">
+  <link rel="stylesheet" href="../resources/owl.css" media="screen">
+
+  <title>Esquemas de conceptos SKOS (tesauros, listas de códigos, enumeraciones) en el modelo conceptual de referencia de SEGITTUR</title>
+  <script src="../resources/jquery.js"></script>
+  <script src="../resources/marked.min.js"></script>
+
+</head>
+
+<body>
+    <div style="overflow:hidden"><img style="float:center;max-width:100%;width:auto;height:auto;" src="../images/logos-segittur.png"></div>
+  <div class="container">
+    <div class="head">
+      <div style="float:right"><a href="../index-es.html"><b>atrás</b></a> al modelo conceptual de referencia de SEGITTUR </div>
+      <h1>Esquemas de conceptos SKOS de SEGITTUR. Versión 1.2.2</h1>
+
+
+
+      <dl>
+        <dt>Esta versión:</dt>
+        <dd><a href="https://ontologia.segittur.es/kos/skos-es.html">https://ontologia.segittur.es/kos/skos-es.html</a>
+        </dd>
+        <dt>Versión:</dt>
+        <dd>v1.2.2 (generada el 2026-03-13)</dd>
+
+        <dt>Publicador:</dt>
+        <dd><a href="https://www.segittur.es/">SEGITTUR</a></dd>
+
+        <dt>Licencia:</dt>
+        <dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by/4.0/-blue.svg" alt="https://creativecommons.org/licenses/by/4.0/"></a>
+        </dd>
+        <dt>Citar como:</dt>
+        <dd>Esquemas de conceptos SKOS de SEGITTUR. Versión v1.2.2. Descargado de <a href="https://ontologia.segittur.es/kos/skos-es.html">https://ontologia.segittur.es/kos/skos-es.html</a>
+        </dd>
+      </dl>
+
+    </div>
+    <div class="status">
+      <div>
+        <span>Esquemas de conceptos SKOS de SEGITTUR</span>
+      </div>
+    </div>
+    <div id="abstract">
+      <h2>Resumen</h2><span>
+        <p>Este es el conjunto de esquemas de conceptos SKOS que se referencian desde el modelo conceptual de referencia de SEGITTUR. Representan conceptos y enumeraciones que se utilizan en dicho modelo conceptual.
+        </p>
+      </span>
+    </div>
+    <h2>Lista de esquemas de conceptos SKOS</h2>
+    <span>
+      Esta lista será actualizada de manera continua con las nuevas versiones de la ontología que se puedan hacer disponibles.
+        
+     <table>
+        <thead>
+          <tr>
+            <th>Esquema de conceptos SKOS</th>
+            <th>Fuente (en RDF Turtle)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>skos-AccommodationRateType</td>
+            <td><a href="./skos-AccommodationRateType.ttl" target="_blank">skos-AccommodationRateType.ttl</a></td>
+            <!-- 
+      SELECT DISTINCT ?skosConcept ?label_en ?label_es WHERE
+      {
+      ?skosConcept skos:inScheme <https://ontologia.segittur.es/turismo/kos/AccommodationRate> .
+      ?skosConcept skos:label ?label_en .
+      FILTER(lang(?label_en) = "en") .
+      ?skosConcept skos:label ?label_es .
+      FILTER(lang(?label_en) = "es") .
+      }
+      -->
+          </tr>
+          <tr>
+            <td>skos-AccommodationRatingSystem</td>
+            <td><a href="./skos-AccommodationRatingSystem.ttl" target="_blank">skos-AccommodationRatingSystem.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AccommodationUnitCategory</td>
+            <td><a href="./skos-AccommodationUnitCategory.ttl" target="_blank">skos-AccommodationUnitCategory.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalAccommodationService</td>
+            <td><a href="./skos-AdditionalAccommodationService.ttl" target="_blank">skos-AdditionalAccommodationService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalDMCService</td>
+            <td><a href="./skos-AdditionalDMCService.ttl" target="_blank">skos-AdditionalDMCService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalEducationalFacilityService</td>
+            <td><a href="./skos-AdditionalEducationalFacilityService.ttl" target="_blank">skos-AdditionalEducationalFacilityService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalEventAttendanceService</td>
+            <td><a href="./skos-AdditionalEventAttendanceService.ttl" target="_blank">skos-AdditionalEventAttendanceService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalFoodEstablishmentService</td>
+            <td><a href="./skos-AdditionalFoodEstablishmentService.ttl" target="_blank">skos-AdditionalFoodEstablishmentService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalHistoricalOrCulturalResourceService</td>
+            <td><a href="./skos-AdditionalHistoricalOrCulturalResourceService.ttl" target="_blank">skos-AdditionalHistoricalOrCulturalResourceService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalLeisureAndCultureFacilityService</td>
+            <td><a href="./skos-AdditionalLeisureAndCultureFacilityService.ttl" target="_blank">skos-AdditionalLeisureAndCultureFacilityService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalPartyAndEntertainmentFacilityService</td>
+            <td><a href="./skos-AdditionalPartyAndEntertainmentFacilityService.ttl" target="_blank">skos-AdditionalPartyAndEntertainmentFacilityService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalPetAccommodationService</td>
+            <td><a href="./skos-AdditionalPetAccommodationService.ttl" target="_blank">skos-AdditionalPetAccommodationService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalPetFoodEstablishmentService</td>
+            <td><a href="./skos-AdditionalPetFoodEstablishmentService.ttl" target="_blank">skos-AdditionalPetFoodEstablishmentService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalPetTourismResourceService</td>
+            <td><a href="./skos-AdditionalPetTourismResourceService.ttl" target="_blank">skos-AdditionalPetTourismResourceService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalPetTransportService</td>
+            <td><a href="./skos-AdditionalPetTransportService.ttl" target="_blank">skos-AdditionalPetTransportService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalRouteService</td>
+            <td><a href="./skos-AdditionalRouteService.ttl" target="_blank">skos-AdditionalRouteService.ttl</a></td>
+           </tr>
+          <tr>
+            <td>skos-AdditionalSportFacilityService</td>
+            <td><a href="./skos-AdditionalSportFacilityService.ttl" target="_blank">skos-AdditionalSportFacilityService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalTourismOrRelatedFacilityService</td>
+            <td><a href="./skos-AdditionalTourismOrRelatedFacilityService.ttl" target="_blank">skos-AdditionalTourismOrRelatedFacilityService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalTourismResourceService</td>
+            <td><a href="./skos-AdditionalTourismResourceService.ttl" target="_blank">skos-AdditionalTourismResourceService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalTourService</td>
+            <td><a href="./skos-AdditionalTourService.ttl" target="_blank">skos-AdditionalTourService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalTransportInfrastructureService</td>
+            <td><a href="./skos-AdditionalTransportInfrastructureService.ttl" target="_blank">skos-AdditionalTransportInfrastructureService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalTransportService</td>
+            <td><a href="./skos-AdditionalTransportService.ttl" target="_blank">skos-AdditionalTransportService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalTravelAgencyService</td>
+            <td><a href="./skos-AdditionalTravelAgencyService.ttl" target="_blank">skos-AdditionalTravelAgencyService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalVehicleRentalAgencyService</td>
+            <td><a href="./skos-AdditionalVehicleRentalAgencyService.ttl" target="_blank">skos-AdditionalVehicleRentalAgencyService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalWineTourismFacilityService</td>
+            <td><a href="./skos-AdditionalWineTourismFacilityService.ttl" target="_blank">skos-AdditionalWineTourismFacilityService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdventureActivityType</td>
+            <td><a href="./skos-AdventureActivityType.ttl" target="_blank">skos-AdventureActivityType.ttl</a>
+            </td>
+          </tr>
+          <tr>
+            <td>skos-AdversityType</td>
+            <td><a href="./skos-AdversityType.ttl" target="_blank">skos-AdversityType.ttl</a>
+            </td>
+          </tr>
+          <tr>
+            <td>skos-AgrotourismExperienceRelatedProduct</td>
+            <td><a href="./skos-AgrotourismExperienceRelatedProduct.ttl" target="_blank">skos-AgrotourismExperienceRelatedProduct.ttl</a>
+            </td>
+          </tr>
+          <tr>
+            <td>skos-AgrotourismExperienceType</td>
+            <td><a href="./skos-AgrotourismExperienceType.ttl" target="_blank">skos-AgrotourismExperienceType.ttl</a>
+            </td>
+          </tr>
+          <tr>
+            <td>skos-BeachService</td>
+            <td><a href="./skos-BeachService.ttl" target="_blank">skos-BeachService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-BeachType</td>
+            <td><a href="./skos-BeachType.ttl" target="_blank">skos-BeachType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-CertificationType</td>
+            <td><a href="./skos-CertificationType.ttl" target="_blank">skos-CertificationType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-CivicBuildingType</td>
+            <td><a href="./skos-CivicBuildingType.ttl" target="_blank">skos-CivicBuildingType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-CompulsorySanitaryProduct</td>
+            <td><a href="./skos-CompulsorySanitaryProduct.ttl" target="_blank">skos-CompulsorySanitaryProduct.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-CuisineType</td>
+            <td><a href="./skos-CuisineType.ttl" target="_blank">skos-CuisineType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-DayOfTheWeek</td>
+            <td><a href="./skos-DayOfTheWeek.ttl" target="_blank">skos-DayOfTheWeek.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-DestinationType</td>
+            <td><a href="./skos-DestinationType.ttl" target="_blank">skos-DestinationType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-EventType</td>
+            <td><a href="./skos-EventType.ttl" target="_blank">skos-EventType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-EventService</td>
+            <td><a href="./skos-EventService.ttl" target="_blank">skos-EventService.ttl</a>
+            </td>
+          </tr>
+          <tr>
+            <td>skos-HandiCraftsType</td>
+            <td><a href="./skos-HandiCraftsType.ttl" target="_blank">skos-HandiCraftsType.ttl</a>
+            </td>
+          </tr>
+          <tr>
+            <td>skos-LabelType</td>
+            <td><a href="./skos-LabelType.ttl" target="_blank">skos-LabelType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-LakeService</td>
+            <td><a href="./skos-LakeService.ttl" target="_blank">skos-LakeService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-LocomotionMode</td>
+            <td><a href="./skos-LocomotionMode.ttl" target="_blank">skos-LocomotionMode.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-MenuOptions</td>
+            <td><a href="./skos-MenuOptions.ttl" target="_blank">skos-MenuOptions.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-MonthOfTheYear</td>
+            <td><a href="./skos-MonthOfTheYear.ttl" target="_blank">skos-MonthOfTheYear.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-MuseumType</td>
+            <td><a href="./skos-MuseumType.ttl" target="_blank">skos-MuseumType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-PaymentMethod</td>
+            <td><a href="./skos-PaymentMethod.ttl" target="_blank">skos-PaymentMethod.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-PriceClass</td>
+            <td><a href="./skos-PriceClass.ttl" target="_blank">skos-PriceClass.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-RiverService</td>
+            <td><a href="./skos-RiverService.ttl" target="_blank">skos-RiverService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-SocialMediaPlatform</td>
+            <td><a href="./skos-SocialMediaPlatform.ttl" target="_blank">skos-SocialMediaPlatform.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-SingularTreeType</td>
+            <td><a href="./skos-SingularTreeType.ttl" target="_blank">skos-SingularTreeType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-SportsCentrePremise</td>
+            <td><a href="./skos-SportsCentrePremise.ttl" target="_blank">skos-SportsCentrePremise.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-Species</td>
+            <td><a href="./skos-Species.ttl" target="_blank">skos-Species.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-StationType</td>
+            <td><a href="./skos-StationType.ttl" target="_blank">skos-StationType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-Tag</td>
+            <td><a href="./skos-Tag.ttl" target="_blank">skos-Tag.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-TargetAudience</td>
+            <td><a href="./skos-TargetAudience.ttl" target="_blank">skos-TargetAudience.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-TechnicalDifficulty</td>
+            <td><a href="./skos-TechnicalDifficulty.ttl" target="_blank">skos-TechnicalDifficulty.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-TimeOfTheYear</td>
+            <td><a href="./skos-TimeOfTheYear.ttl" target="_blank">skos-TimeOfTheYear.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-TouristType</td>
+            <td><a href="./skos-TouristType.ttl" target="_blank">skos-TouristType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-TourSpecialty</td>
+            <td><a href="./skos-TourSpecialty.ttl" target="_blank">skos-TourSpecialty.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-TrailType</td>
+            <td><a href="./skos-TrailType.ttl" target="_blank">skos-TrailType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-TravelContainerType</td>
+            <td><a href="./skos-TravelContainerType.ttl" target="_blank">skos-TravelContainerType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-TravelUnit</td>
+            <td><a href="./skos-TravelUnit.ttl" target="_blank">skos-TravelUnit.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-VehicleExperienceType</td>
+            <td><a href="./skos-VehicleExperienceTypeType.ttl" target="_blank">skos-VehicleExperienceType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-VehicleType</td>
+            <td><a href="./skos-VehicleType.ttl" target="_blank">skos-VehicleType.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-VisibilityCriteria</td>
+            <td><a href="./skos-VisibilityCriteria.ttl" target="_blank">skos-VisibilityCriteria.ttl</a></td>
+          </tr>
+         </tbody>
+        </table>
+
+    </span>
+          <span>
+      Asimismo, se reutilizan algunas listas de conceptos externas, como se muestra en la siguiente tabla.
+
+    <table>
+        <thead>
+          <tr>
+            <th>Esquema de conceptos SKOS</th>
+            <th>Fuente (en RDF Turtle)</th>
+            <th>Disponible en URI</th>
+          </tr>
+        </thead>
+       <tbody>
+          <tr>
+            <td>iso 639-2</td>
+            <td><a href="./iso639-2.ttl" target="_blank">iso639-2.ttl</a></td>
+            <td><a href="https://id.loc.gov/vocabulary/iso639-2" target="_blank">https://id.loc.gov/vocabulary/iso639-2</a></td>
+          </tr>
+        </tbody>
+    </table>
+    </span>
+
+    <div id="changelog"></div>
+    <div id="acknowledgements">
+      <h2 id="ack">Agradecimientos</h2>
+      <p>
+        </p><dt>Colaboradores:</dt>
+        Las siguientes personas han contribuido al desarrollo de este conjunto de esquemas de conceptos SKOS:
+        <dd>Oscar Corcho, (<a href="https://www.upm.es/">Universidad Politécnica de Madrid</a>)</dd>
+        <dd>Daniel Da Silva (<a href="https://www.globaldit.es/">Globaldit</a>)</dd>
+    </div>
+
+  </div>
+
+
+</body>
+</html>

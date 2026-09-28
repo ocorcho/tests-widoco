@@ -1,0 +1,188 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
+
+@prefix estur-additionalfoodestablishmentservice: <https://ontologia.segittur.es/turismo/kos/AdditionalFoodEstablishmentService/> .
+
+#################################################################
+#
+#    Concept Scheme
+#
+#################################################################
+
+estur-kos:AdditionalFoodEstablishmentService a skos:ConceptScheme ; 
+    dct:issued "2024-05-24"^^xsd:date ;
+    dct:modified "2026-03-06"^^xsd:date ;
+    cc:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
+    rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
+    rdfs:label "Additional food establishment service"@en ;
+    rdfs:label "Servicio adicional de un establecimiento de restauración"@es ;
+    dct:title "Concept scheme grouping additional food establishment services"@en ;
+    dct:title "Esquema de conceptos agrupando servicios adicionales de un establecimiento de restauración"@es .
+
+#################################################################
+#
+#    Concepts
+#
+#################################################################
+
+estur-additionalfoodestablishmentservice:AccessForDisabled a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Access for disabled"@en ;
+  skos:prefLabel "Acceso para personas de movilidad reducida"@es .
+
+estur-additionalfoodestablishmentservice:Babysitter a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Babysitter"@en ;
+  skos:prefLabel "Cuidado de niños"@es .
+
+estur-additionalfoodestablishmentservice:Bar a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Bar"@en ;
+  skos:prefLabel "Bar"@es .
+
+estur-additionalfoodestablishmentservice:Buffet a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Buffet"@en ;
+  skos:prefLabel "Buffet"@es .
+
+estur-additionalfoodestablishmentservice:Catering a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Catering"@en ;
+  skos:prefLabel "Catering"@es .
+
+estur-additionalfoodestablishmentservice:ChildrenGames a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Children games"@en ;
+  skos:prefLabel "Juegos infantiles"@es .
+
+estur-additionalfoodestablishmentservice:CloakRoom a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Cloak room"@en ;
+  skos:prefLabel "Guardarropa"@es .
+
+estur-additionalfoodestablishmentservice:HighChairs a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "High chairs"@en ;
+  skos:prefLabel "Sillas para niños"@es .
+
+estur-additionalfoodestablishmentservice:HomeDelivery a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Home delivery"@en ;
+  skos:prefLabel "Reparto a domicilio"@es .
+
+estur-additionalfoodestablishmentservice:ParkingFacility a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Parking facility"@en ;
+  skos:prefLabel "Aparcamiento"@es .
+
+estur-additionalfoodestablishmentservice:PrivateChef a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Private chef"@en ;
+  skos:prefLabel "Chef privado"@es .
+
+estur-additionalfoodestablishmentservice:SaleOfProducts a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Sale of products"@en ;
+  skos:prefLabel "Venta de productos"@es .
+
+estur-additionalfoodestablishmentservice:SelfService a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Self service"@en ;
+  skos:prefLabel "Autoservicio"@es .
+
+estur-additionalfoodestablishmentservice:Sommelier a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Sommelier"@en ;
+  skos:prefLabel "Sumiller"@es .
+
+estur-additionalfoodestablishmentservice:SportBroadcasting a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Sport broadcasting"@en ;
+  skos:prefLabel "Retransmisión de eventos deportivos"@es .
+
+estur-additionalfoodestablishmentservice:TakeAway a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Take away"@en ;
+  skos:prefLabel "Comida para llevar"@es .
+
+estur-additionalfoodestablishmentservice:Terrace a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Terrace"@en ;
+  skos:prefLabel "Terraza"@es .
+
+estur-additionalfoodestablishmentservice:Tv a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "TV"@en ;
+  skos:prefLabel "TV"@es .
+
+estur-additionalfoodestablishmentservice:ValetParking a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Valet parking"@en ;
+  skos:prefLabel "Aparcacoches"@es .
+
+estur-additionalfoodestablishmentservice:EventVenue a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Event venue"@en ;
+  skos:prefLabel "Lugar de celebración"@es .
+
+estur-additionalfoodestablishmentservice:Wifi a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Wifi"@en ;
+  skos:prefLabel "Wifi"@es .
+
+estur-additionalfoodestablishmentservice:Workshop a skos:Concept;
+  skos:inScheme estur-kos:AdditionalFoodEstablishmentService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Workshop"@en ;
+  skos:prefLabel "Taller"@es .

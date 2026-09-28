@@ -1,0 +1,145 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
+
+@prefix estur-touristtype: <https://ontologia.segittur.es/turismo/kos/TouristType/> .
+
+#################################################################
+#
+#    Concept Scheme
+#
+#################################################################
+
+estur-kos:TouristType a skos:ConceptScheme ; 
+    dct:issued "2025-08-18"^^xsd:date ;
+    dct:modified "2026-03-06"^^xsd:date ;
+    cc:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
+    rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
+    rdfs:label "Tourist type"@en ;
+    rdfs:label "Tipo de turista"@es ;
+    dct:title "Concept scheme grouping tourist types"@en ;
+    dct:title "Esquema de conceptos agrupando tipos de turistas"@es .
+
+#################################################################
+#
+#    Concepts
+#
+#################################################################
+
+estur-touristtype:Adventure a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Adventure"@en ;
+  skos:prefLabel "Aventura"@es .
+
+estur-touristtype:Blue a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Blue"@en ;
+  skos:prefLabel "Azul"@es .
+
+estur-touristtype:BusinessOrMICE a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Business or MICE"@en ;
+  skos:prefLabel "Negocio o MICE"@es .
+
+estur-touristtype:Cruise a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Cruise"@en ;
+  skos:prefLabel "Cruceros"@es .
+
+estur-touristtype:CulturalAndHeritage a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Cultural and heritage"@en ;
+  skos:prefLabel "Cultura y patrimonio"@es .
+
+estur-touristtype:Education a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Education"@en ;
+  skos:prefLabel "Educación"@es .
+
+estur-touristtype:EventsAndFestivals a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Events and festivals"@en ;
+  skos:prefLabel "Eventos y festivales"@es .
+
+estur-touristtype:Wine a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Wine"@en ;
+  skos:prefLabel "Vino"@es .
+
+estur-touristtype:Equestrian a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Equestrian"@en ;
+  skos:prefLabel "Ecuestre"@es .
+
+estur-touristtype:Gastronomy a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Gastronomy"@en ;
+  skos:prefLabel "Gastronomía"@es .
+
+estur-touristtype:Health a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Health"@en ;
+  skos:prefLabel "Salud"@es .
+
+estur-touristtype:Language a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Language"@en ;
+  skos:prefLabel "Idioma"@es .
+
+estur-touristtype:Nature a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Nature"@en ;
+  skos:prefLabel "Naturaleza"@es .
+
+estur-touristtype:Party a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Party"@en ;
+  skos:prefLabel "Fiesta"@es .
+
+estur-touristtype:Pet a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Pet"@en ;
+  skos:prefLabel "Mascotas"@es .
+
+estur-touristtype:Religion a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Religion"@en ;
+  skos:prefLabel "Religión"@es .
+
+estur-touristtype:Rural a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Rural"@en ;
+  skos:prefLabel "Rural"@es .
+
+estur-touristtype:Shopping a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Shopping"@en ;
+  skos:prefLabel "Compras"@es .
+
+estur-touristtype:Sports a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Sports"@en ;
+  skos:prefLabel "Deporte"@es .
+
+estur-touristtype:SunAndBeach a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Sun and beach"@en ;
+  skos:prefLabel "Sol y playa"@es .
+
+estur-touristtype:Thermal a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Thermal"@en ;
+  skos:prefLabel "Termal"@es .
+
+estur-touristtype:Urban a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Urban"@en ;
+  skos:prefLabel "Ciudad"@es .
+

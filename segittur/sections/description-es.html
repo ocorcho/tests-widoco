@@ -3,18 +3,19 @@
 <span class="markdown">
 <p>En esta sección se describen las dos clases principales de esta ontología de referencia, que permiten organizar la representación del dominio del turismo y que se pueden agrupar en la representación de <a href="#TourismEntity">entidades turísticas</a> y de <a href="#Place">lugares</a>. Posteriormente se describen el resto de clases relevantes.</p>
 
-<h3>Entidad turística</h3>
+<h3>Clases principales: Entidad turística y Lugar</h3>
     
+<h4>Entidad turística</h4>
 <p>Una de las clases principales de la ontología es la <a href="#TourismEntity">Entidad turística</a>, un concepto general que permite agrupar servicios turísticos, organizaciones relacionadas con el turismo, recursos turísticos, destinos turísticos, instalaciones turísticas o vinculadas con el turismo, eventos, servicios públicos, infraestructuras de transporte y propuestas especiales. En la Figura 1 se puede ver una conceptualización general con esta clase como elemento central, y a continuación se proporciona una descripción general de cada una de sus subclases, que luego será elaborada con mayor detalle más adelante.</p>
     
 <p>La Figura 1.1 muestra la jerarquía de <a href="#TourismEntity">Entidad turística</a> con sus subclases.</p>
 
-<p><center><img src="images/fig1-1-General-tourism-entity-hierarchy.png"/><figcaption>
+<p><center><img src="images/fig1-1-general-tourism-entity-hierarchy.png"/><figcaption>
 Figura 1.1. Clase Entidad Turística y sus subclases.</figcaption></center></p> 
     
 <p>Las relaciones entre las subclases de la <a href="#TourismEntity">Entidad turística</a> se presentan en las Figuras 1.2, 1.3 y 1.4.</p>
    
-<p><center><img src="images/fig1-General-tourism-entiy-classes-1.png"/><figcaption>
+<p><center><img src="images/fig1-2-general-tourism-entiy-classes.png"/><figcaption>
 Figura 1.2. Relaciones entre las clases Entidad turística y sus subclases Servicio turístico, Organización turística, Recurso turístico, Destino turístico e Instalación turística o vinculada.</figcaption></center></p> 
 
 <p>La Figura 1.2 ilustra varias de las subclases de <a href="#TourismEntity">Entidad turística</a> y las principales relaciones entre ellas: <a href="#TourismService">Servicio turístico</a>, <a href="#TourismOrganization">Organización turística</a>, <a href="#TourismResource">Recurso turístico</a>, <a href="#TourismDestination">Destino turístico</a> e <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>.</p>  
@@ -44,12 +45,12 @@ Figura 1.3. Relaciones entre la clase Entidad turística y sus subclases Evento,
     
 <p>Finalmente, la Figura 1.4 ilustra la subclase <a href="#SpecialOffer">Propuesta especial</a> y sus relaciones con otras subclases de la clase <a href="#TourismEntity">Entidad turística</a>.</p>
    
-<p><center><img src="images/fig1-General-tourism-entity-classes-3.png"/><figcaption>
+<p><center><img src="images/fig1-4-general-tourism-entity-classes.png"/><figcaption>
 Figura 1.4. Relaciones entre la clase Entidad turística, su subclase Propuesta especial y algunas otras de sus subclases.</figcaption></center></p> 
    
 <p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganization">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
     
-<h3>Lugar</h3>
+<h4>Lugar</h4>
     
 <p>La clase <a href="#Place">Lugar</a> es también una clase muy relevante dentro de este dominio y representa cualquier punto de interés, que normalmente tiene una <a href="#Location">Localización</a> asociada (enlazada mediante la relación <a href="#hasLocation">tiene localización</a>). La Figura 2.1 proporciona una representación más detallada de la clase <a href="#Place">Lugar</a> y sus subclases, así como de algunas relaciones entre ellas (por ejemplo, un <a href="#Place">Lugar</a> puede estar <a href="#nearTo">cerca de</a> otro <a href="#Place">Lugar</a>), y con la clase <a href="#TourismEntity">Entidad turística</a> (con quien puede estar <a href="#relatedTo">relacionada</a>.</p>   
     
@@ -107,58 +108,62 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
       });
  </script>
     
-<h3>Descripciones detalladas de las clases principales</h3>    
+<h3>Descripciones detalladas de clases relevantes</h3>    
     
-<p>A continuación se describen de forma más detallada las clases principales de la ontología, incluyendo referencias a sus atributos y relaciones más relevantes, y a sus subclases.</p>
+<p>A continuación se describen de forma más detallada las clases más relevantes de la ontología, incluyendo referencias a sus atributos y relaciones principales, y a sus subclases.</p>
     
-<p>Para cada clase se presenta en primer lugar su jerarquía de subclases y sus relaciones. En segundo lugar, se muestra el modelo con los atributos y relaciones de la clase principal y de cada una de sus subclases, cuando se considera relevante.</p>
+<p>Para cada clase se presenta en primer lugar su jerarquía de subclases y sus relaciones. En segundo lugar, se muestra el modelo con las propiedades y relaciones que se consideran más relevantes.</p>
     
-<p>Las listas normalizadas de valores (<a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a>) se representan con una caja azul en donde se indica el nombre de la lista (<a href="http://www.w3.org/2004/02/skos/core#ConceptScheme">skos:ConceptScheme</a>) correspondiente.</p>
+<p>Cuando el rango de una relación es un <a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a> perteneciente a una lista normalizada de valores (representada como un <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme">skos:ConceptScheme</a>), estos se representan con una caja azul donde se indica el nombre de la lista correspondiente.</p>
 
 <h4>Servicio turístico</h4>
 
-<p>Un <a href="#TourismService">Servicio turístico</a> puede ser de varios tipos (subclases) tal como se ilustra en la Figura 7. Los servicios pueden ser del tipo <a href="#AdventureActivity">Actividad de aventura</a>, <a href="#AgrotourismExperience">Experiencia agroturística</a>, <a href="#FoodAndBeverageService">Servicio de comidas y bebidas</a>, <a href="#LodgingService">Servicio de hospedaje</a>, <a href="#DestinationExperience">Experiencia en destino</a>, <a href="#TicketOrEntrance">Ticket o Entrada</a>, <a href="#HolidayPackage">Paquete turístico</a>, <a href="#TransportService">Servicio de transporte</a>, <a href="#Tour">Visita guiada</a> y <a href="#VehicleExperience">Experiencia en vehículo</a>. </p> 
+<p>Un <a href="#TourismService">Servicio turístico</a> es una prestación destinada a satisfacer las necesidades del turista en el destino. Puede ser de varios tipos (subclases), tal como se ilustra en la Figura 3.1: <a href="#AdventureActivity">Actividad de aventura</a>, <a href="#AgrotourismExperience">Experiencia agroturística</a>, <a href="#DestinationExperience">Experiencia en destino</a>, <a href="#FoodAndBeverageService">Servicio de comidas y bebidas</a>, <a href="#HolidayPackage">Paquete turístico</a>, <a href="#LodgingService">Servicio de hospedaje</a>,  <a href="#TicketOrEntrance">Ticket o Entrada</a>, <a href="#Tour">Visita guiada</a>, <a href="#TransportService">Servicio de transporte</a> y <a href="#VehicleExperience">Experiencia en vehículo</a>. </p> 
 
-<p><center><img src="images/fig3-1-TourismService-tourism-service-with-relations.png"/><figcaption>Figura 7. La clase Servicio turístico y sus relaciones.</figcaption></center></p> 
+<p><center><img src="images/fig3-1-tourism-service-hierarchy.png"/><figcaption>Figura 3.1. La clase Servicio turístico, sus subclases directas y sus relaciones.</figcaption></center></p> 
 
-<p>Un <a href="#TourismService">Servicio turístico</a> puede tener reconocimientos. Un <a href="#Acknowledgement">Reconocimiento</a> representa los logros o distinciones otorgadas a personas, empresas o productos por cumplir con ciertos estándares o criterios específicos.</p>
+<p>Un <a href="#TourismService">Servicio turístico</a> puede tener reconocimientos asociados. Un <a href="#Acknowledgement">Reconocimiento</a> representa los logros o distinciones otorgadas a personas, empresas o productos por cumplir con ciertos estándares o criterios específicos. Ejemplos de reconocimientos pueden ser el número de estrellas de un hotel, la consideración de que una playa tiene bandera azul, etc.</p>
     
 <p>Un servicio tiene una <a href="#PriceSpecification">Especificación de precio</a>. La Especificación de precio consiste en el coste total del producto o servicio, que puede incluir impuestos, cargos o reducciones en las tarifas.</p>
     
-<p>El Servicio turístico tiene una <a href="#Schedule">Programación</a>. La Programación permite definir la validez, duración y recurrencia de, por ejemplo, una especificación del precio en condiciones normales y, aún más importante, de promociones y propuestas especiales que las empresas deseen ofrecer.</p>
+<p>El Servicio turístico tiene una <a href="#Schedule">Programación</a>. La programación permite definir la validez, duración y recurrencia de, por ejemplo, una especificación del precio en condiciones normales y, aún más importante, de promociones y propuestas especiales que las empresas deseen ofrecer.</p>
     
-<p>Un Servicio turístico puede ofrecerse a través de un <a href="#BookingChannel">Canal de reserva</a>. Un Canal de reserva representa los medios o plataformas utilizados por los huéspedes para realizar una reserva.</p>
+<p>Un Servicio turístico puede ofrecerse a través de un <a href="#BookingChannel">Canal de reserva</a>, relacionado mediante la relación <a href="#hasContactPoint">tiene punto de contacto</a>. Un Canal de reserva representa los medios o plataformas utilizados por los huéspedes para realizar una reserva.</p>
     
-<p>Adicionalmente, el Servicio turístico puede tener una <a href="#travelUnit">unidad de viaje</a> (por ejemplo, “Pareja”, “Familia con niños”), atender a un <a href="#touristType">tipo de turista</a> (por ejemplo, “Turismo cultural y patrimonial”) y estar <a href="#availableLanguage">disponible en un idioma</a>. Estas relaciones corresponden a listas normalizadas de valores.</p>
+<p>Adicionalmente, el Servicio turístico puede tener una <a href="#travelUnit">unidad de viaje</a> (por ejemplo, “Pareja”, “Familia con niños”), atender a un <a href="#touristType">tipo de turista</a> (por ejemplo, “Turismo cultural y patrimonial”) y estar <a href="#availableLanguage">disponible en un idioma</a>. Estas relaciones corresponden con listas normalizadas de valores.</p>
     
-<p>En la Figura 8 se presentan los atributos de la clase principal y los atributos y relaciones de algunas de sus subclases.</p>
+<p>En la Figura 3.2 se presentan los atributos de la clase principal y los atributos y relaciones de algunas de sus subclases: <a href="#AdventureActivity">Actividad de aventura</a>, <a href="#AgrotourismExperience">Experiencia agroturística</a>, <a href="#Tour">Visita guiada</a>y <a href="#VehicleExperience">Experiencia en vehículo</a>. Se han elegido clases que tienen distintos tipos de atributos y relaciones, para de esta manera ilustrar el tipo de información que se puede almacenar para cada una de ellas.</p>
     
-<p><center><img src="images/fig3-2-TourismService-tourism-service-with-data-properties.png"/><figcaption>Figura 8. La clase Servicio turístico y algunas de sus subclases con relaciones y atributos</figcaption></center></p> 
+<p><center><img src="images/fig3-2-tourism-service-with-data-properties.png"/><figcaption>Figura 3.2. La clase Servicio turístico y algunas de sus subclases con relaciones y atributos</figcaption></center></p> 
     
-<p>La clase <a href="#AgrotourismExperience">Experiencia agroturística</a> tiene un <a href="#experienceRelatedProduct">producto relacionado con experiencia agroturística</a>. También tiene un <a href="#agrotourismExperienceType">tipo de experiencia agroturística</a> y tiene una <a href="#hasPriceClass">gama de precios</a>. Los valores de estas propiedades se encuentran definidos en listas normalizadas de valores. Además se relaciona con un <a href="#Place">Lugar</a> a través de un <a href="#refPointOfInterest">punto de interés de referencia</a>. Puede <a href="#includes">incluir</a> o <a href="#notIncludes">no incluir</a> determinados tipos de características.</p>
+<p>La clase <a href="#AdventureActivity">Actividad de aventura</a> es <a href="#offeredBy">ofrecida por</a> una <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a>. Tiene como <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a> al menos un <a href="#AdventureActivityCentre">Centro de actividades de aventura</a>, donde se realiza la actividad. También puede tener una <a href="#technicalDifficulty">dificultad técnica</a>, cuyos valores se encuentran disponibles en una lista controlada de valores. Asimismo, puede <a href="#includes">incluir</a> determinados tipos de características, y tiene una <a href="#hasPriceClass">gama de precios</a> asociada, que también se define mediante una lista controlada de valores.</p>
+
+<p>La clase <a href="#AgrotourismExperience">Experiencia agroturística</a> tiene un <a href="#experienceRelatedProduct">producto relacionado con experiencia agroturística</a>. También tiene un <a href="#agrotourismExperienceType">tipo de experiencia agroturística</a> y tiene una <a href="#hasPriceClass">gama de precios</a>. Los valores de estas propiedades se encuentran definidos en listas normalizadas de valores. Además se relaciona con un <a href="#Place">Lugar</a> a través de la relación <a href="#refPointOfInterest">punto de interés de referencia</a>. Puede <a href="#includes">incluir</a> o <a href="#notIncludes">no incluir</a> determinados tipos de características, y se puede desarrollar en un determinado <a href="#timeOfTheDay">momento del día</a>.</p>
     
-<p>Una <a href="#DestinationExperience">Experiencia en destino</a> tiene una <a href="#Location">localización</a>. Asimismo, tiene varias propiedades relacionadas con su comienzo y fin, así como horas dentro del día y del año.</p>
+<p>Una <a href="#VehicleExperience">Experiencia en vehículo</a> se caracteriza por su <a href="#vehicleExperienceType">tipo de experiencia en vehículo</a>, y tiene también una <a href="#hasPriceClass">gama de precios</a>
     
-<p>Una <a href="#Tour">Visita guiada</a> tiene un <a href="#meetingPoint">punto de encuentro</a>, que es un <a href="#Place">Lugar</a>. Además tiene una gama de precios y puede ofrecer <a href="#hasAdditionalRouteService">servicios adicionales de visita guiada</a> (listas normalizadas de valores). Con respecto a sus propiedades, puede tener una o varias categorías, puede ser una visita teatralizada, y se pueden especificar los momentos del día o del año para realizarlo.</p>
+<p>Finalmente, una <a href="#Tour">Visita guiada</a> tiene un <a href="#meetingPoint">punto de encuentro</a>, que es un <a href="#Place">Lugar</a>. Además tiene una <a href="#hasPriceClass">gama de precios</a>, como todas las clases anteriores, y puede ofrecer <a href="#hasAdditionalRouteService">servicios adicionales de visita guiada</a> (que se encuentran descritos en una lista normalizada de valores). Puede ser <a href="offeredBy">ofrecida por</a> una <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a> o un <a href="#TourGuide">Guía turístico</a>. Con respecto a sus propiedades, puede incluir o no determinadas caracerísticas, y ser con <a href="#isAllInclusive">todo incluido</a>, tener una o varias <a href="#category">categorías</a>, puede ser una <a href="#dramatisedTour">visita teatralizada</a>, y se pueden especificar los <a href="#timeOfTheDay">momentos del día</a> .</p>
+    
+<p>Como se ha comentado anteriormente, existen más subclases de la clase <a href="#TourismService">Servicio turístico</a>, cada una de las cuales tiene sus propiedades correspondientes, que no se especifican en esta documentación.</p>
 
 <h4>Organización turística</h4>
 
-<p>Una <a href="#TourismOrganisation">Organización turística</a> tiene una jerarquía de subclases que está representada, junto con las relaciones de la clase principal, en la Figura 9.</p>
+<p>Una <a href="#TourismOrganisation">Organización turística</a> tiene una jerarquía de subclases que está representada, junto con las relaciones de la clase principal, en la Figura 4.1.</p>
     
-<p><center><img src="images/fig4-1-Organisation-tourism-organisation-with-relations.png"/><figcaption>Figura 9. La clase Organización turística y sus relaciones
+<p><center><img src="images/fig4-1-tourism-organisation-hierarchy.png"/><figcaption>Figura 4.1. La clase Organización turística, sus subclases y algunas de sus propiedades y relaciones.
 </figcaption></center></p> 
  
-<p>Puede ser una <a href="#Accommodation">Empresa de alojamiento</a>, una <a href="#PassengerTransportCompany">Empresa de transporte de pasajeros</a> que a su vez se divide en las clases correspondientes a diferentes tipos de transporte, una <a href="#ComplementaryActivitiesCompany">Empresa que ofrece actividades complementarias</a>, una <a href="#EventOrganisationCompany">Empresa de organización de eventos</a>, una <a href="#RestaurantService">Empresa de servicios de restauración</a>, un <a href="#TourGuide">Guía turístico</a>, o un <a href="#TourismIntermediary">Intermediario turístico</a> que puede ser una <a href="#TravelAgency">Agencia de viajes</a> o un <a href="#DestinationManagementCompany">Operador receptivo</a>.</p>
+<p>Una <a href="#TourismOrganisation">Organización turística</a> puede ser una <a href="#AccommodationCompany">Empresa de alojamiento</a>, una <a href="#PassengerTransportCompany">Empresa de transporte de pasajeros</a> que a su vez se divide en las clases correspondientes a diferentes tipos de transporte (<a href="#BusOperator">Operador de autocares</a>, <a href="#FerryOperator">Operador de ferries</a>, <a href="#PrivateHireCompany">Empresa VTC</a> y <a href="#VehicleRentalCompany">Empresa de alquiler de vehículos</a>), una <a href="#ComplementaryActivitiesCompany">Empresa que ofrece actividades complementarias</a>, una <a href="#EventOrganisationCompany">Empresa de organización de eventos</a>, una <a href="#RestaurantCompany">Empresa de servicios de restauración</a>, un <a href="#TourGuide">Guía turístico</a>, o un <a href="#TourismIntermediary">Intermediario turístico</a> que puede ser una <a href="#TravelAgency">Agencia de viajes</a> o un <a href="#DestinationManagementCompany">Operador receptivo</a>.</p>
 
-<p>Las organizaciones pueden tener reconocimientos. También pueden tener perfil en redes sociales. </p>
+<p>Tal y como ocurría con los Servicios turísticos, las organizaciones también pueden tener <a href="Acknowledgement">Reconocimientos</a>, un <a href="#BookingChannel">Canal de reserva</a> y varios <a href="#ContactPoint">Puntos de contacto</a>. También pueden tener <a href="#SocialMediaProfile">perfil en redes sociales</a>. </p>
 
-<p>Finalmente, la organización puede tener un punto de contacto. Un Punto de contacto contiene los datos necesarios para establecer comunicación con una persona o entidad.</p> 
+<p>Algunas otras propiedades y relaciones relevantes son la de <a href="#additionalClassification">clasificación adicional</a>, que ya se ha descrito en secciones anteriores, y la de <a href="#offers">ofrecer</a> distintos tipos de servicios turísticos, eventos, experiencias en destino o promociones especiales.</p> 
 
-<p>En la Figura 10 se presentan los atributos de la clase principal y los atributos y relaciones de sus subclases.</p>
+<p>En la Figura 4.2 se presentan los atributos de la clase principal y los atributos y relaciones de algunas de sus subclases.</p>
 
-<p><center><img src="images/fig4-2-Organisation-tourism-organisation-with-data-properties.png"/><figcaption>Figura 10. La clase Organización turística y sus subclases, con relaciones y atributos</figcaption></center></p>  
+<p><center><img src="images/fig4-2-tourism-organisation-with-data-properties.png"/><figcaption>Figura 4.2. La clase Organización turística y algunas de sus subclases, con relaciones y atributos relevantes.</figcaption></center></p>  
 
-<p>Una Empresa de alquiler de vehículos puede ofrecer distintos tipos de vehículo. Un Intermediario turístico atiende a distintos tipos de turista y unidades de viaje. Estas propiedades están también relacionadas con listas normalizadas de valores.</p>
+<p>Una <a href="#VehicleRentalCompany">Empresa de alquiler de vehículos</a> puede ofrecer distintos <a href="#vehicleType">tipos de vehículo</a>, que están codificados en una lista normalizada de valores. Un <a href="#TourismIntermediary">Intermediario turístico</a> atiende a distintos <a href="#touristType">tipos de turista</a> y <a href="#travelUnit">unidades de viaje</a>. Estas propiedades están también relacionadas con listas normalizadas de valores.</p>
 
 <h4>Instalación turística o vinculada</h4> 
 

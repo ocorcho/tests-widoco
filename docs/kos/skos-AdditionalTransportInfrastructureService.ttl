@@ -1,0 +1,84 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
+
+@prefix estur-additionaltransportinfrastructureservice: <https://ontologia.segittur.es/turismo/kos/AdditionalTransportInfrastructureService/> .
+
+#################################################################
+#
+#    Concept Scheme
+#
+#################################################################
+
+estur-kos:AdditionalTransportInfrastructureService a skos:ConceptScheme ; 
+    dct:issued "2024-05-24"^^xsd:date ;
+    dct:modified "2026-03-06"^^xsd:date ;
+    cc:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
+    rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
+    rdfs:label "Additional transport infrastructure service"@en ;
+    rdfs:label "Servicio adicional de infraestructura de transporte"@es ;
+    dct:title "Concept scheme grouping additional transport infrastructure services"@en ;
+    dct:title "Esquema de conceptos agrupando servicios adicionales de infraestructura de transporte"@es .
+
+#################################################################
+#
+#    Concepts
+#
+#################################################################
+
+estur-additionaltransportinfrastructureservice:InformationPoint a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTransportInfrastructureService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Information point"@en ;
+  skos:prefLabel "Punto de información"@es .
+
+estur-additionaltransportinfrastructureservice:ParkingFacility a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTransportInfrastructureService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Parking facility"@en ;
+  skos:prefLabel "Aparcamiento"@es .
+
+estur-additionaltransportinfrastructureservice:SmokingRooms a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTransportInfrastructureService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Smoking rooms"@en ;
+  skos:prefLabel "Salas para fumadores"@es .
+
+estur-additionaltransportinfrastructureservice:VipRooms a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTransportInfrastructureService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "VIP rooms"@en ;
+  skos:prefLabel "Salas VIP"@es .
+
+estur-additionaltransportinfrastructureservice:Wifi a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTransportInfrastructureService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:prefLabel "Wifi"@en ;
+  skos:prefLabel "Wifi"@es .
+
+estur-additionaltransportinfrastructureservice:PetRecreationArea a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTransportInfrastructureService;
+  skos:prefLabel "Pet recreation area"@en ;
+  skos:prefLabel "Zona de recreo para mascotas"@es .
+
+estur-additionaltransportinfrastructureservice:PetRestingPoint a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTransportInfrastructureService;
+  skos:prefLabel "Pet resting point"@en ;
+  skos:prefLabel "Área de descanso para mascotas"@es .
+
+estur-additionaltransportinfrastructureservice:PetFriendlySpace a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTransportInfrastructureService;
+  skos:prefLabel "Pet friendly space"@en ;
+  skos:prefLabel "Espacio habilitado para mascotas"@es .
