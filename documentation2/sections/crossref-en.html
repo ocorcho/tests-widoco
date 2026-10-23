@@ -1,0 +1,844 @@
+<h2 id="crossreference" class="list">Cross-reference for censovehiculos classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+This section provides details for each class and property defined by censovehiculos.
+<div xmlns:era="http://data.europa.eu/949/"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     id="classes">
+   <h3 id="classes-headline" class="list">Classes</h3>
+   <ul class="hlist">
+      <li>
+         <a href="#https://schema.org/Organization" title="https://schema.org/Organization">Organization</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#Owner" title="https://edint.es/def/censo-vehiculos#Owner">Owner</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+      </li>
+      <li>
+         <a href="#https://schema.org/Person" title="https://schema.org/Person">Person</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/zona-regulatoria#RegulatedZone"
+            title="https://edint.es/def/zona-regulatoria#RegulatedZone">Regulated Zone</a>
+      </li>
+      <li>
+         <a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo"
+            title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo">Tramo</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#Vehicle" title="https://edint.es/def/censo-vehiculos#Vehicle">Vehicle</a>
+      </li>
+      <li>
+         <a href="#https://saref.etsi.org/saref4auto/Vehicle/Vehicle"
+            title="https://saref.etsi.org/saref4auto/Vehicle/Vehicle">Vehicle</a>
+      </li>
+   </ul>
+   <div class="entity" id="https://schema.org/Organization">
+      <h3>Organization<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://schema.org/Organization</p>
+      <div class="comment">
+         <span class="markdown">An organization such as a school, NGO, corporation, club, etc.</span>
+      </div>
+      <dl class="definedBy">
+         <dt>Is defined by</dt>
+         <dd>
+            <a href="https://schema.org/">https://schema.org/</a>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#Owner">
+      <h3>Owner<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#Owner</p>
+      <div class="comment">
+         <span class="markdown">Person or organisation that is registered as the owner of a vehicle or of a vehicle permit</span>
+      </div>
+      <dl class="description">
+         <dt>has super-classes</dt>
+         <dd/>
+         <dt>is in range of</dt>
+         <dd>
+            <a href="#https://edint.es/def/censo-vehiculos#permitOwner" title="https://edint.es/def/censo-vehiculos#permitOwner">permit owner</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/censo-vehiculos#registeredOwner"
+               title="https://edint.es/def/censo-vehiculos#registeredOwner">registered owner</a>
+            <sup class="type-op" title="object property">op</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#Permit">
+      <h3>Permit<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#Permit</p>
+      <div class="comment">
+         <span class="markdown">Official permit, usually issued by the city council or the traffic authority, that allows a particular vehicle to access, drive through, or park in an area where entry is restricted or regulated</span>
+      </div>
+      <dl class="description">
+         <dt>is in domain of</dt>
+         <dd>
+            <a href="#https://edint.es/def/censo-vehiculos#beginningDate"
+               title="https://edint.es/def/censo-vehiculos#beginningDate">Beginning Date</a>
+            <sup class="type-dp" title="data property">dp</sup>, <a href="#https://edint.es/def/censo-vehiculos#activationDate"
+               title="https://edint.es/def/censo-vehiculos#activationDate">Date of Activation</a>
+            <sup class="type-dp" title="data property">dp</sup>, <a href="#https://edint.es/def/censo-vehiculos#endingDate" title="https://edint.es/def/censo-vehiculos#endingDate">Ending date</a>
+            <sup class="type-dp" title="data property">dp</sup>, <a href="#https://edint.es/def/censo-vehiculos#authorisesInSegment"
+               title="https://edint.es/def/censo-vehiculos#authorisesInSegment">authorises in segment</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/censo-vehiculos#authorisesVehicle"
+               title="https://edint.es/def/censo-vehiculos#authorisesVehicle">authorises vehicle</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/censo-vehiculos#permitOwner" title="https://edint.es/def/censo-vehiculos#permitOwner">permit owner</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/censo-vehiculos#permitPeriodicity"
+               title="https://edint.es/def/censo-vehiculos#permitPeriodicity">permit periodicity</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/censo-vehiculos#permitStatus"
+               title="https://edint.es/def/censo-vehiculos#permitStatus">permit status</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/censo-vehiculos#permitType" title="https://edint.es/def/censo-vehiculos#permitType">permit type</a>
+            <sup class="type-op" title="object property">op</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://schema.org/Person">
+      <h3>Person<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://schema.org/Person</p>
+      <div class="comment">
+         <span class="markdown">A person (alive, dead, undead, or fictional).</span>
+      </div>
+      <dl class="definedBy">
+         <dt>Is defined by</dt>
+         <dd>
+            <a href="https://schema.org/">https://schema.org/</a>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/def/zona-regulatoria#RegulatedZone">
+      <h3>Regulated Zone<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/zona-regulatoria#RegulatedZone</p>
+      <div class="comment">
+         <span class="markdown">Area to which a particular regulation or policy applies.</span>
+      </div>
+   </div>
+   <div class="entity" id="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo">
+      <h3>Tramo<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo</p>
+      <div class="comment">
+         <span class="markdown">Tramo definido por un punto de inicio y fin que puede pertenecer a una o más vías.</span>
+      </div>
+      <dl class="definedBy">
+         <dt>Is defined by</dt>
+         <dd>
+            <a href="http://vocab.ciudadesabiertas.es/def/transporte/trafico">http://vocab.ciudadesabiertas.es/def/transporte/trafico</a>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#Vehicle">
+      <h3>Vehicle<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#Vehicle</p>
+      <div class="comment">
+         <span class="markdown">Self-propelled transport device, along with any attachments, e.g. trailers, that is a legal user of the transportation network (Source: ISO/TS 19091:2019(en)).</span>
+      </div>
+      <dl class="description">
+         <dt>has super-classes</dt>
+         <dd>
+            <a href="#https://saref.etsi.org/saref4auto/Vehicle/Vehicle"
+               title="https://saref.etsi.org/saref4auto/Vehicle/Vehicle">Vehicle</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+         <dt>is in domain of</dt>
+         <dd>
+            <a href="#https://edint.es/def/censo-vehiculos#licensePlateNumber"
+               title="https://edint.es/def/censo-vehiculos#licensePlateNumber">License Plate Number</a>
+            <sup class="type-dp" title="data property">dp</sup>, <a href="#https://edint.es/def/censo-vehiculos#environmentalBadge"
+               title="https://edint.es/def/censo-vehiculos#environmentalBadge">environmental badge</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/censo-vehiculos#propulsionType"
+               title="https://edint.es/def/censo-vehiculos#propulsionType">propulsion type</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/censo-vehiculos#registeredOwner"
+               title="https://edint.es/def/censo-vehiculos#registeredOwner">registered owner</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/censo-vehiculos#vehicleType" title="https://edint.es/def/censo-vehiculos#vehicleType">vehicle type</a>
+            <sup class="type-op" title="object property">op</sup>
+         </dd>
+         <dt>is in range of</dt>
+         <dd>
+            <a href="#https://edint.es/def/censo-vehiculos#authorisesVehicle"
+               title="https://edint.es/def/censo-vehiculos#authorisesVehicle">authorises vehicle</a>
+            <sup class="type-op" title="object property">op</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://saref.etsi.org/saref4auto/Vehicle/Vehicle">
+      <h3>Vehicle<sup class="type-c" title="class">c</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://saref.etsi.org/saref4auto/Vehicle/Vehicle</p>
+      <div class="comment">
+         <span class="markdown">Self-propelled transport device, along with any attachments, e.g. trailers, that is a legal user of the transportation network (Source: ISO/TS 19091:2019(en)).</span>
+      </div>
+      <dl class="definedBy">
+         <dt>Is defined by</dt>
+         <dd>
+            <a href="https://saref.etsi.org/saref4auto/">https://saref.etsi.org/saref4auto/</a>
+         </dd>
+      </dl>
+      <dl class="description">
+         <dt>has sub-classes</dt>
+         <dd>
+            <a href="#https://edint.es/def/censo-vehiculos#Vehicle" title="https://edint.es/def/censo-vehiculos#Vehicle">Vehicle</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
+</div><div xmlns:era="http://data.europa.eu/949/"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     id="objectproperties">
+   <h3 id="properties" class="list">Object Properties</h3>
+   <ul class="hlist">
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#authorisesInSegment"
+            title="https://edint.es/def/censo-vehiculos#authorisesInSegment">authorises in segment</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#authorisesVehicle"
+            title="https://edint.es/def/censo-vehiculos#authorisesVehicle">authorises vehicle</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#environmentalBadge"
+            title="https://edint.es/def/censo-vehiculos#environmentalBadge">environmental badge</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#permitOwner" title="https://edint.es/def/censo-vehiculos#permitOwner">permit owner</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#permitPeriodicity"
+            title="https://edint.es/def/censo-vehiculos#permitPeriodicity">permit periodicity</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#permitStatus"
+            title="https://edint.es/def/censo-vehiculos#permitStatus">permit status</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#permitType" title="https://edint.es/def/censo-vehiculos#permitType">permit type</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#propulsionType"
+            title="https://edint.es/def/censo-vehiculos#propulsionType">propulsion type</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#registeredOwner"
+            title="https://edint.es/def/censo-vehiculos#registeredOwner">registered owner</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#vehicleType" title="https://edint.es/def/censo-vehiculos#vehicleType">vehicle type</a>
+      </li>
+   </ul>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#authorisesInSegment">
+      <h3>authorises in segment<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#authorisesInSegment</p>
+      <div class="comment">
+         <span class="markdown">It identifies a segment where the permit authorises the vehicle to go through or park</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="https://edint.es/def/trafico#StreetSection"
+                  target="_blank"
+                  title="https://edint.es/def/trafico#StreetSection">street section</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#authorisesVehicle">
+      <h3>authorises vehicle<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#authorisesVehicle</p>
+      <div class="comment">
+         <span class="markdown">It identifies the vehicle for which the permit is issued</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Vehicle" title="https://edint.es/def/censo-vehiculos#Vehicle">Vehicle</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#environmentalBadge">
+      <h3>environmental badge<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#environmentalBadge</p>
+      <div class="comment">
+         <span class="markdown">Environmental badge assigned to a vehicle. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., ECO, B, C, etc.).</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Vehicle" title="https://edint.es/def/censo-vehiculos#Vehicle">Vehicle</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2004/02/skos/core#Concept"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
+               <sup class="type-op" title="object property">op</sup> 
+               <span class="logic">value</span> 
+               <a href="#https://edint.es/kos/VehicleEnvironmentalBadge" title="https://edint.es/kos/VehicleEnvironmentalBadge">vehicle environmental badge</a>)</dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#permitOwner">
+      <h3>permit owner<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#permitOwner</p>
+      <div class="comment">
+         <span class="markdown">It identifies the person or organisation for which the permit has been issued</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Owner" title="https://edint.es/def/censo-vehiculos#Owner">Owner</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#permitPeriodicity">
+      <h3>permit periodicity<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#permitPeriodicity</p>
+      <div class="comment">
+         <span class="markdown">It identifies the periodicity of a vehicle permit. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., monhtly, annual, etc.).</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2004/02/skos/core#Concept"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
+               <sup class="type-op" title="object property">op</sup> 
+               <span class="logic">value</span> 
+               <a href="#https://edint.es/kos/VehiclePermitPeriodicity" title="https://edint.es/kos/VehiclePermitPeriodicity">vehicle permit periodicity</a>)</dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#permitStatus">
+      <h3>permit status<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#permitStatus</p>
+      <div class="comment">
+         <span class="markdown">It identifies the status of a vehicle permit. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., active, inactive, rejected, etc.).</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2004/02/skos/core#Concept"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
+               <sup class="type-op" title="object property">op</sup> 
+               <span class="logic">value</span> 
+               <a href="#https://edint.es/kos/VehiclePermitStatus" title="https://edint.es/kos/VehiclePermitStatus">vehicle permit status</a>)</dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#permitType">
+      <h3>permit type<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#permitType</p>
+      <div class="comment">
+         <span class="markdown">It identifies the type of vehicle permit. The range is a SKOS concept that belongs to a controlled list of permit types.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2004/02/skos/core#Concept"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
+               <sup class="type-op" title="object property">op</sup> 
+               <span class="logic">value</span> 
+               <a href="#https://edint.es/kos/VehiclePermitType" title="https://edint.es/kos/VehiclePermitType">vehicle permit type</a>)</dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#propulsionType">
+      <h3>propulsion type<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#propulsionType</p>
+      <div class="comment">
+         <span class="markdown">Propulsion type of a vehicle. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., Diesel, Petrol, Electrical, etc.).</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Vehicle" title="https://edint.es/def/censo-vehiculos#Vehicle">Vehicle</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2004/02/skos/core#Concept"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
+               <sup class="type-op" title="object property">op</sup> 
+               <span class="logic">value</span> 
+               <a href="#https://edint.es/kos/VehiclePropulsionType" title="https://edint.es/kos/VehiclePropulsionType">vehicle propulsion type</a>)</dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#registeredOwner">
+      <h3>registered owner<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#registeredOwner</p>
+      <div class="comment">
+         <span class="markdown">It identifies the person or organisation who owns the vehicle</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Vehicle" title="https://edint.es/def/censo-vehiculos#Vehicle">Vehicle</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Owner" title="https://edint.es/def/censo-vehiculos#Owner">Owner</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#vehicleType">
+      <h3>vehicle type<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#vehicleType</p>
+      <div class="comment">
+         <span class="markdown">Type of vehicle. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., van, truck, caravan, etc.).</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Vehicle" title="https://edint.es/def/censo-vehiculos#Vehicle">Vehicle</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2004/02/skos/core#Concept"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
+               <sup class="type-op" title="object property">op</sup> 
+               <span class="logic">value</span> 
+               <a href="#https://edint.es/kos/VehicleType" title="https://edint.es/kos/VehicleType">vehicle type</a>)</dd>
+         </dl>
+      </div>
+   </div>
+</div><div xmlns:era="http://data.europa.eu/949/"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     id="dataproperties">
+   <h3 id="dataproperties-headline" class="list">Data Properties</h3>
+   <ul class="hlist">
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#beginningDate"
+            title="https://edint.es/def/censo-vehiculos#beginningDate">Beginning Date</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#activationDate"
+            title="https://edint.es/def/censo-vehiculos#activationDate">Date of Activation</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#endingDate" title="https://edint.es/def/censo-vehiculos#endingDate">Ending date</a>
+      </li>
+      <li>
+         <a href="#https://edint.es/def/censo-vehiculos#licensePlateNumber"
+            title="https://edint.es/def/censo-vehiculos#licensePlateNumber">License Plate Number</a>
+      </li>
+   </ul>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#beginningDate">
+      <h3>Beginning Date<sup class="type-dp" title="data property">dp</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#beginningDate</p>
+      <div class="comment">
+         <span class="markdown">Starting date of the authorization period.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#date"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#date">date</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#activationDate">
+      <h3>Date of Activation<sup class="type-dp" title="data property">dp</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#activationDate</p>
+      <div class="comment">
+         <span class="markdown">The date on which the authorization is activated.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#date"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#date">date</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#endingDate">
+      <h3>Ending date<sup class="type-dp" title="data property">dp</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#endingDate</p>
+      <div class="comment">
+         <span class="markdown">Permit expiration date</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Permit" title="https://edint.es/def/censo-vehiculos#Permit">Permit</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#date"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#date">date</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="https://edint.es/def/censo-vehiculos#licensePlateNumber">
+      <h3>License Plate Number<sup class="type-dp" title="data property">dp</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/def/censo-vehiculos#licensePlateNumber</p>
+      <div class="comment">
+         <span class="markdown">Alphanumeric identifier assigned to a vehicle for registration and identification purposes.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#https://edint.es/def/censo-vehiculos#Vehicle" title="https://edint.es/def/censo-vehiculos#Vehicle">Vehicle</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#string"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#string">string</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+</div><div xmlns:era="http://data.europa.eu/949/"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     id="namedindividuals">
+   <h3 id="namedindividuals" class="list">Named Individuals</h3>
+   <ul class="hlist">
+      <li>
+         <a href="#https://oeg.fi.upm.es/" title="https://oeg.fi.upm.es/">
+            <span>https://oeg.fi.upm.es/</span>
+         </a>
+      </li>
+      <li>
+         <a href="#https://edint.es/kos/VehicleEnvironmentalBadge" title="https://edint.es/kos/VehicleEnvironmentalBadge">
+            <span>vehicle environmental badge</span>
+         </a>
+      </li>
+      <li>
+         <a href="#https://edint.es/kos/VehiclePermitPeriodicity" title="https://edint.es/kos/VehiclePermitPeriodicity">
+            <span>vehicle permit periodicity</span>
+         </a>
+      </li>
+      <li>
+         <a href="#https://edint.es/kos/VehiclePermitStatus" title="https://edint.es/kos/VehiclePermitStatus">
+            <span>vehicle permit status</span>
+         </a>
+      </li>
+      <li>
+         <a href="#https://edint.es/kos/VehiclePermitType" title="https://edint.es/kos/VehiclePermitType">
+            <span>vehicle permit type</span>
+         </a>
+      </li>
+      <li>
+         <a href="#https://edint.es/kos/VehiclePropulsionType" title="https://edint.es/kos/VehiclePropulsionType">
+            <span>vehicle propulsion type</span>
+         </a>
+      </li>
+      <li>
+         <a href="#https://edint.es/kos/VehicleType" title="https://edint.es/kos/VehicleType">
+            <span>vehicle type</span>
+         </a>
+      </li>
+   </ul>
+   <div class="entity" id="https://oeg.fi.upm.es/">
+      <h3>https://oeg.fi.upm.es/<sup class="type-ni" title="named individual">ni</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://oeg.fi.upm.es/</p>
+      <dl class="description">
+         <dt>belongs to</dt>
+         <dd>
+            <a href="http://xmlns.com/foaf/0.1/Organization"
+               target="_blank"
+               title="http://xmlns.com/foaf/0.1/Organization">organization</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/kos/VehicleEnvironmentalBadge">
+      <h3>vehicle environmental badge<sup class="type-ni" title="named individual">ni</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/kos/VehicleEnvironmentalBadge</p>
+      <dl class="description">
+         <dt>belongs to</dt>
+         <dd>
+            <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme"
+               target="_blank"
+               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/kos/VehiclePermitPeriodicity">
+      <h3>vehicle permit periodicity<sup class="type-ni" title="named individual">ni</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/kos/VehiclePermitPeriodicity</p>
+      <dl class="description">
+         <dt>belongs to</dt>
+         <dd>
+            <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme"
+               target="_blank"
+               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/kos/VehiclePermitStatus">
+      <h3>vehicle permit status<sup class="type-ni" title="named individual">ni</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/kos/VehiclePermitStatus</p>
+      <dl class="description">
+         <dt>belongs to</dt>
+         <dd>
+            <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme"
+               target="_blank"
+               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/kos/VehiclePermitType">
+      <h3>vehicle permit type<sup class="type-ni" title="named individual">ni</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/kos/VehiclePermitType</p>
+      <dl class="description">
+         <dt>belongs to</dt>
+         <dd>
+            <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme"
+               target="_blank"
+               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/kos/VehiclePropulsionType">
+      <h3>vehicle propulsion type<sup class="type-ni" title="named individual">ni</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/kos/VehiclePropulsionType</p>
+      <dl class="description">
+         <dt>belongs to</dt>
+         <dd>
+            <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme"
+               target="_blank"
+               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://edint.es/kos/VehicleType">
+      <h3>vehicle type<sup class="type-ni" title="named individual">ni</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://edint.es/kos/VehicleType</p>
+      <dl class="description">
+         <dt>belongs to</dt>
+         <dd>
+            <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme"
+               target="_blank"
+               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
+            <sup class="type-c" title="class">c</sup>
+         </dd>
+      </dl>
+   </div>
+</div><div id="legend">
+<h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<div   class="entity">
+<sup class="type-c" title="Classes">c</sup>: Classes <br/>
+<sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
+<sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
+<sup class="type-ni" title="Named Individuals">ni</sup>: Named Individuals
+</div>
+</div>

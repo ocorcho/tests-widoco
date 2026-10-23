@@ -1,0 +1,526 @@
+@prefix : <https://edint.es/def/censo-vehiculos#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <https://edint.es/def/censo-vehiculos#> .
+
+<https://edint.es/def/censo-vehiculos> rdf:type owl:Ontology ;
+                                        owl:versionIRI <https://edint.es/def/censo-vehiculos/0.2.1> ;
+                                        <http://purl.org/dc/terms/abstract> "El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de las entidades y datos principales del censo o registro de vehículos. Su alcance se limita a los datos que pueden ser utilizados con los propósitos de cobro de impuestos por parte de las entidades locales o de gestión de la movilidad (permisos de aparcamiento, permisos de acceso a zonas específicas, etc.), que son parte de las funciones habituales de las entidades locales. Quedan fuera del alcance de la ontología otros aspectos relacionados con los vehículos, como pueden ser los datos de sus permisos de circulación, inspecciones técnicas, etc., que podrían ser objeto de una extensión de esta ontología o de su evolución en el futuro, si se considera relevante."@es ,
+                                                                            "The purpose of this ontology is to provide a common vocabulary for representing the key entities and data associated with vehicle registration or vehicle census records. Its scope is limited to data used for local government functions such as tax collection and mobility management (e.g., parking permits, access permits for specific zones). Aspects such as vehicle registration certificates and technical inspection records fall outside the scope of this ontology, though they could be addressed through future extensions or updates if deemed relevant."@en ;
+                                        <http://purl.org/dc/terms/bibliographicCitation> "EDINT Vehicle Census Ontology. EDINT. Revision: v0.2.1."@en ,
+                                                                                         "Ontología EDINT del Censo de Vehículos. EDINT. Revisión: v0.2.1."@es ;
+                                        <http://purl.org/dc/terms/created> "2026-01-29"^^xsd:date ;
+                                        <http://purl.org/dc/terms/creator> _:genid1 ,
+                                                                           _:genid2 ,
+                                                                           _:genid3 ,
+                                                                           _:genid4 ,
+                                                                           _:genid5 ;
+                                        <http://purl.org/dc/terms/description> "El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de las entidades y datos principales del censo o registro de vehículos. Su alcance se limita a los datos que pueden ser utilizados con los propósitos de cobro de impuestos por parte de las entidades locales o de gestión de la movilidad (permisos de aparcamiento, permisos de acceso a zonas específicas, etc.), que son parte de las funciones habituales de las entidades locales. Quedan fuera del alcance de la ontología otros aspectos relacionados con los vehículos, como pueden ser los datos de sus permisos de circulación, inspecciones técnicas, etc., que podrían ser objeto de una extensión de esta ontología o de su evolución en el futuro, si se considera relevante."@es ,
+                                                                               "The purpose of this ontology is to provide a common vocabulary for representing the main entities and data of the vehicle census or registry. Its scope is limited to the data that may be used for purposes such as tax collection by local authorities or mobility management (parking permits, access permits to specific zones, etc.), which are part of the usual functions of local entities. Other aspects related to vehicles, such as data concerning driving permits, technical inspections, and similar information, are outside the scope of this ontology. These could be addressed through an extension of this ontology or through its future evolution, if considered relevant."@en ;
+                                        <http://purl.org/dc/terms/issued> "2026-09-10"^^xsd:date ;
+                                        <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
+                                        <http://purl.org/dc/terms/modified> "2026-09-10"^^xsd:date ;
+                                        <http://purl.org/dc/terms/publisher> _:genid6 ;
+                                        <http://purl.org/dc/terms/title> "EDINT Vehicle Census Ontology"@en ,
+                                                                         "Ontología EDINT del Censo de Vehículos"@es ;
+                                        <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintveh" ;
+                                        <http://purl.org/vocab/vann/preferredNamespaceUri> : ;
+                                        rdfs:label "Censo de Vehículos"@es ,
+                                                   "Vehicle Census"@en ;
+                                        owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-censo-vehiculos/releases/tag/v0.2.0> ;
+                                        owl:versionInfo "0.2.1" ;
+                                        <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-censo-vehiculos> ;
+                                        <https://schema.org/creativeWorkStatus> "Ontology Specification"@en ;
+                                        <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" ;
+                                        <https://w3id.org/widoco/vocab#jsonldSerialization> "ontology.jsonld" ;
+                                        <https://w3id.org/widoco/vocab#ntSerialization> "ontology.nt" ;
+                                        <https://w3id.org/widoco/vocab#rdfxmlSerialization> "ontology.rdf" ;
+                                        <https://w3id.org/widoco/vocab#turtleSerialization> "ontology.ttl" ;
+                                        <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid7 ,
+                                                                                        _:genid8 .
+
+_:genid1 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" ;
+          <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid2 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" ;
+          <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid3 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" ;
+          <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid4 <http://xmlns.com/foaf/0.1/name> "Maria del Socorro Bernardos" ;
+          <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid5 <http://xmlns.com/foaf/0.1/name> "Oscar Corcho" ;
+          <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> ;
+          <http://xmlns.com/foaf/0.1/name> "FEMP" ;
+          <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
+
+_:genid7 rdfs:label "SAREF4AUTO"@en ,
+                     "SAREF4AUTO"@es ;
+          <https://w3id.org/widoco/vocab#vocabularyIRI> <https://saref.etsi.org/saref4auto/Vehicle> .
+
+_:genid8 rdfs:label "Traffic (edinttraf)"@en ,
+                     "Tráfico (edinttraf)"@es ;
+          <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/trafico> .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/abstract
+<http://purl.org/dc/terms/abstract> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/bibliographicCitation
+<http://purl.org/dc/terms/bibliographicCitation> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/hasFormat
+<http://purl.org/dc/terms/hasFormat> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/issued
+<http://purl.org/dc/terms/issued> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/publisher
+<http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2002/07/owl#versionIRI
+owl:versionIRI rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2002/07/owl#versionInfo
+owl:versionInfo rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/homepage
+<http://xmlns.com/foaf/0.1/homepage> rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/affiliation
+<https://schema.org/affiliation> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/codeRepository
+<https://schema.org/codeRepository> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/creativeWorkStatus
+<https://schema.org/creativeWorkStatus> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/funding
+<https://schema.org/funding> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/mod#createdWith
+<https://w3id.org/mod#createdWith> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/widoco/vocab#jsonldSerialization
+<https://w3id.org/widoco/vocab#jsonldSerialization> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/widoco/vocab#ntSerialization
+<https://w3id.org/widoco/vocab#ntSerialization> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/widoco/vocab#rdfxmlSerialization
+<https://w3id.org/widoco/vocab#rdfxmlSerialization> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/widoco/vocab#turtleSerialization
+<https://w3id.org/widoco/vocab#turtleSerialization> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/widoco/vocab#vocabularyIRI
+<https://w3id.org/widoco/vocab#vocabularyIRI> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/widoco/vocab#vocabularyLabel
+<https://w3id.org/widoco/vocab#vocabularyLabel> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+###  http://www.w3.org/2001/XMLSchema#dateTime
+xsd:dateTime owl:equivalentClass xsd:date .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.w3.org/2004/02/skos/core#inScheme
+<http://www.w3.org/2004/02/skos/core#inScheme> rdf:type owl:ObjectProperty .
+
+
+###  https://edint.es/def/censo-vehiculos#authorisesInSegment
+:authorisesInSegment rdf:type owl:ObjectProperty ;
+                     rdfs:domain :Permit ;
+                     rdfs:range <https://edint.es/def/trafico#StreetSection> ;
+                     rdfs:comment "Identifica el segmento de vía para el cual la autorización da permiso para pasar o aparcar"@es ,
+                                  "It identifies a segment where the permit authorises the vehicle to go through or park"@en ;
+                     rdfs:label "authorises in segment"@en ,
+                                "autoriza en tramo"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#authorisesVehicle
+:authorisesVehicle rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Permit ;
+                   rdfs:range :Vehicle ;
+                   rdfs:comment "Identifica el vehículo al que se refiere la autorización"@es ,
+                                "It identifies the vehicle for which the permit is issued"@en ;
+                   rdfs:label "authorises vehicle"@en ,
+                              "autoriza vehículo"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#environmentalBadge
+:environmentalBadge rdf:type owl:ObjectProperty ;
+                    rdfs:domain :Vehicle ;
+                    rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
+                                                        owl:hasValue <https://edint.es/kos/VehicleEnvironmentalBadge>
+                                                      ]
+                                                    ) ;
+                                 rdf:type owl:Class
+                               ] ;
+                    rdfs:comment "Distintivo ambiental asignado a un vehículo. Los valores son conceptos SKOS que pertenecen a una lista controlada de tipos de autorización (por ejemplo, ECO, B, C, etc.)"@es ,
+                                 "Environmental badge assigned to a vehicle. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., ECO, B, C, etc.)."@en ;
+                    rdfs:label "distintivo ambiental del vehículo"@es ,
+                               "environmental badge"@en .
+
+
+###  https://edint.es/def/censo-vehiculos#permitOwner
+:permitOwner rdf:type owl:ObjectProperty ;
+             rdfs:domain :Permit ;
+             rdfs:range :Owner ;
+             rdfs:comment "Identifica al titular (persona u organización) para el cual la autorización está expedida"@es ,
+                          "It identifies the person or organisation for which the permit has been issued"@en ;
+             rdfs:label "permit owner"@en ,
+                        "titular autorización"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#permitPeriodicity
+:permitPeriodicity rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Permit ;
+                   rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
+                                                     [ rdf:type owl:Restriction ;
+                                                       owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
+                                                       owl:hasValue <https://edint.es/kos/VehiclePermitPeriodicity>
+                                                     ]
+                                                   ) ;
+                                rdf:type owl:Class
+                              ] ;
+                   rdfs:comment "Identifica la periodicidad de la autorización para un vehículo. Los valores son conceptos SKOS que pertenecen a una lista controlada de tipos de autorización (por ejemplo, mensual, anual, etc.)"@es ,
+                                "It identifies the periodicity of a vehicle permit. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., monhtly, annual, etc.)."@en ;
+                   rdfs:label "periodicidad de la autorización"@es ,
+                              "permit periodicity"@en .
+
+
+###  https://edint.es/def/censo-vehiculos#permitStatus
+:permitStatus rdf:type owl:ObjectProperty ;
+              rdfs:domain :Permit ;
+              rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
+                                                  owl:hasValue <https://edint.es/kos/VehiclePermitStatus>
+                                                ]
+                                              ) ;
+                           rdf:type owl:Class
+                         ] ;
+              rdfs:comment "Identifica el estado de la autorización para un vehículo. Los valores son conceptos SKOS que pertenecen a una lista controlada de tipos de autorización (por ejemplo, activo, inactivo, rechazado, etc.)"@es ,
+                           "It identifies the status of a vehicle permit. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., active, inactive, rejected, etc.)."@en ;
+              rdfs:label "estado de autorización"@es ,
+                         "permit status"@en .
+
+
+###  https://edint.es/def/censo-vehiculos#permitType
+:permitType rdf:type owl:ObjectProperty ;
+            rdfs:domain :Permit ;
+            rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
+                                              [ rdf:type owl:Restriction ;
+                                                owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
+                                                owl:hasValue <https://edint.es/kos/VehiclePermitType>
+                                              ]
+                                            ) ;
+                         rdf:type owl:Class
+                       ] ;
+            rdfs:comment "Identifica el tipo de autorización para un vehículo. Los valores son conceptos SKOS que pertenecen a una lista controlada de tipos de autorización."@es ,
+                         "It identifies the type of vehicle permit. The range is a SKOS concept that belongs to a controlled list of permit types."@en ;
+            rdfs:label "permit type"@en ,
+                       "tipo de autorizacion"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#propulsionType
+:propulsionType rdf:type owl:ObjectProperty ;
+                rdfs:domain :Vehicle ;
+                rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
+                                                    owl:hasValue <https://edint.es/kos/VehiclePropulsionType>
+                                                  ]
+                                                ) ;
+                             rdf:type owl:Class
+                           ] ;
+                rdfs:comment "Propulsion type of a vehicle. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., Diesel, Petrol, Electrical, etc.)."@en ,
+                             "Tipo de propulsión de un vehículo. Los valores son conceptos SKOS que pertenecen a una lista controlada de tipos de autorización (por ejemplo, diésel, gasolina, eléctrico, etc.)"@es ;
+                rdfs:label "propulsion type"@en ,
+                           "tipo de propulsión"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#registeredOwner
+:registeredOwner rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Vehicle ;
+                 rdfs:range :Owner ;
+                 rdfs:comment "Identifica al titular (persona u organización) del vehículo"@es ,
+                              "It identifies the person or organisation who owns the vehicle"@en ;
+                 rdfs:label "registered owner"@en ,
+                            "titular registrado"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#vehicleType
+:vehicleType rdf:type owl:ObjectProperty ;
+             rdfs:domain :Vehicle ;
+             rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
+                                               [ rdf:type owl:Restriction ;
+                                                 owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
+                                                 owl:hasValue <https://edint.es/kos/VehicleType>
+                                               ]
+                                             ) ;
+                          rdf:type owl:Class
+                        ] ;
+             rdfs:comment "Tipo de vehículo. Los valores son conceptos SKOS que pertenecen a una lista controlada de tipos de autorización (por ejemplo, turismo, furgoneta, caravana, etc.)"@es ,
+                          "Type of vehicle. The range is a SKOS concept that belongs to a controlled list of permit types (e.g., van, truck, caravan, etc.)."@en ;
+             rdfs:label "tipo de vehículo"@es ,
+                        "vehicle type"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://edint.es/def/censo-vehiculos#activationDate
+:activationDate rdf:type owl:DatatypeProperty ;
+                rdfs:domain :Permit ;
+                rdfs:range xsd:date ;
+                rdfs:comment "La fecha de activación de la autorización."@es ,
+                             "The date on which the authorization is activated."@en ;
+                rdfs:label "Date of Activation"@en ,
+                           "Fecha de activación"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#beginningDate
+:beginningDate rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Permit ;
+               rdfs:range xsd:date ;
+               rdfs:comment "Fecha de inicio del periodo de la autorización."@es ,
+                            "Starting date of the authorization period."@en ;
+               rdfs:label "Beginning Date"@en ,
+                          "Fecha de inicio"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#endingDate
+:endingDate rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Permit ;
+            rdfs:range xsd:date ;
+            rdfs:comment "Fecha de finalización de vigencia de la autorización"@es ,
+                         "Permit expiration date"@en ;
+            rdfs:label "Ending date"@en ,
+                       "Fecha de finalización"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#licensePlateNumber
+:licensePlateNumber rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :Vehicle ;
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Alphanumeric identifier assigned to a vehicle for registration and identification purposes."@en ,
+                                 "Identificador alfanumérico asignado a un vehículo para su registro e identificación"@es ;
+                    rdfs:label "License Plate Number"@en ,
+                               "Número de matrícula"@es .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo
+<http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> rdf:type owl:Class ;
+                                                                rdfs:comment "Tramo definido por un punto de inicio y fin que puede pertenecer a una o más vías."@es ;
+                                                                rdfs:isDefinedBy <http://vocab.ciudadesabiertas.es/def/transporte/trafico> ;
+                                                                rdfs:label "Tramo"@es .
+
+
+###  http://www.w3.org/2004/02/skos/core#Concept
+<http://www.w3.org/2004/02/skos/core#Concept> rdf:type owl:Class .
+
+
+###  http://www.w3.org/2004/02/skos/core#ConceptScheme
+<http://www.w3.org/2004/02/skos/core#ConceptScheme> rdf:type owl:Class .
+
+
+###  http://xmlns.com/foaf/0.1/Organization
+<http://xmlns.com/foaf/0.1/Organization> rdf:type owl:Class .
+
+
+###  https://edint.es/def/censo-vehiculos#Owner
+:Owner rdf:type owl:Class ;
+       rdfs:subClassOf [ rdf:type owl:Class ;
+                         owl:unionOf ( <https://schema.org/Organization>
+                                       <https://schema.org/Person>
+                                     )
+                       ] ;
+       rdfs:comment "Person or organisation that is registered as the owner of a vehicle or of a vehicle permit"@en ,
+                    "Persona u organización que está registrada como titular de un vehículo o como titular de una autorización para un vehículo"@es ;
+       rdfs:label "Owner"@en ,
+                  "Titular"@es .
+
+
+###  https://edint.es/def/censo-vehiculos#Permit
+:Permit rdf:type owl:Class ;
+        rdfs:comment "Official permit, usually issued by the city council or the traffic authority, that allows a particular vehicle to access, drive through, or park in an area where entry is restricted or regulated"@en ,
+                     "Permiso oficial, emitido normalmente por el ayuntamiento o la autoridad de tráfico, que habilita a un vehículo concreto a acceder, circular o estacionar en un área donde el acceso está restringido o regulado"@es ;
+        rdfs:label "Autorización"@es ,
+                   "Permit"@en .
+
+
+###  https://edint.es/def/censo-vehiculos#Vehicle
+:Vehicle rdf:type owl:Class ;
+         rdfs:subClassOf <https://saref.etsi.org/saref4auto/Vehicle/Vehicle> ;
+         rdfs:comment "Dispositivo de transporte autopropulsado, junto con cualquier accesorio, por ejemplo remolques, que es un usuario legal de la red de transporte (Fuente: ISO/TS 19091:2019(en))"@es ,
+                      "Self-propelled transport device, along with any attachments, e.g. trailers, that is a legal user of the transportation network (Source: ISO/TS 19091:2019(en))."@en ;
+         rdfs:label "Vehicle"@en ,
+                    "Vehículo"@es .
+
+
+###  https://edint.es/def/trafico#StreetSection
+<https://edint.es/def/trafico#StreetSection> rdf:type owl:Class .
+
+
+###  https://edint.es/def/zona-regulatoria#RegulatedZone
+<https://edint.es/def/zona-regulatoria#RegulatedZone> rdf:type owl:Class ;
+                                                      rdfs:comment "Area a la que se aplica una regulacion o normativa particular."@es ,
+                                                                   "Area to which a particular regulation or policy applies."@en ;
+                                                      rdfs:label "Regulated Zone"@en ,
+                                                                 "Zona regulatoria"@es .
+
+
+###  https://saref.etsi.org/saref4auto/Vehicle/Vehicle
+<https://saref.etsi.org/saref4auto/Vehicle/Vehicle> rdf:type owl:Class ;
+                                                    rdfs:comment "Self-propelled transport device, along with any attachments, e.g. trailers, that is a legal user of the transportation network (Source: ISO/TS 19091:2019(en))." ;
+                                                    rdfs:isDefinedBy <https://saref.etsi.org/saref4auto/> ;
+                                                    rdfs:label "Vehicle"@en .
+
+
+###  https://schema.org/Organization
+<https://schema.org/Organization> rdf:type owl:Class ;
+                                  rdfs:comment "An organization such as a school, NGO, corporation, club, etc."@en ,
+                                               "Una organización como una escuela, una ONG, una corporación, un club, etc."@es ;
+                                  rdfs:isDefinedBy <https://schema.org/> ;
+                                  rdfs:label "Organization"@en .
+
+
+###  https://schema.org/Person
+<https://schema.org/Person> rdf:type owl:Class ;
+                            rdfs:comment "A person (alive, dead, undead, or fictional)."@en ,
+                                         "Una persona (viva, muerta, no muerta o ficticia)."@es ;
+                            rdfs:isDefinedBy <https://schema.org/> ;
+                            rdfs:label "Person" .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://edint.es/kos/VehicleEnvironmentalBadge
+<https://edint.es/kos/VehicleEnvironmentalBadge> rdf:type owl:NamedIndividual ,
+                                                          <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+
+
+###  https://edint.es/kos/VehiclePermitPeriodicity
+<https://edint.es/kos/VehiclePermitPeriodicity> rdf:type owl:NamedIndividual ,
+                                                         <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+
+
+###  https://edint.es/kos/VehiclePermitStatus
+<https://edint.es/kos/VehiclePermitStatus> rdf:type owl:NamedIndividual ,
+                                                    <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+
+
+###  https://edint.es/kos/VehiclePermitType
+<https://edint.es/kos/VehiclePermitType> rdf:type owl:NamedIndividual ,
+                                                  <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+
+
+###  https://edint.es/kos/VehiclePropulsionType
+<https://edint.es/kos/VehiclePropulsionType> rdf:type owl:NamedIndividual ,
+                                                      <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+
+
+###  https://edint.es/kos/VehicleType
+<https://edint.es/kos/VehicleType> rdf:type owl:NamedIndividual ,
+                                            <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+
+
+###  https://oeg.fi.upm.es/
+<https://oeg.fi.upm.es/> rdf:type owl:NamedIndividual ,
+                                  <http://xmlns.com/foaf/0.1/Organization> ;
+                         <http://xmlns.com/foaf/0.1/name> "Ontology Engineering Group, UPM" .
+
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
