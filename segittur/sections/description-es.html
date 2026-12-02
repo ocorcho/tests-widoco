@@ -350,9 +350,113 @@ ex:AlmazaraUbedaMarcaQ a estur:Certification ;
 
 <p>El <a href="#AccommodationEstablishment">Establecimiento alojativo</a> se describe con varias propiedades o atributos: <a href="#autonomousCheckIn">check-in autónomo</a>, <a href="#checkInTime">hora de llegada</a>, <a href="#checkOutTime">hora de salida</a>, <a href="#numberOfAccommodationUnits">número de unidades de alojamiento</a> y <a href="#numberOfBeds">número de camas</a>. Asimismo, tiene varias propiedades que toman como valor un valor de una lista normalizada de valores, para representar distintos aspectos del establecimiento: <a href="#hasPriceClass">gama de precios</a>, <a href="#accommodationRateType">tipo de tarifa de alojamiento</a>, <a href="#accommodationRating">clasificación del alojamiento</a>, <a href="#accommodationUnitCategory">tipo de unidad de alojamiento</a> y <a href="#hasAdditionalAccommodationService">tiene servicio adicional de alojamiento</a>. 
 
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de un <a href="#Hotel">Hotel</a> en Peñafiel. El hotel no tiene <a href="#autonomousCheckIn">check-in autónomo</a>, su <a href="#checkInTime">hora de llegada</a> es a las 15:00 y su <a href="#checkOutTime">hora de salida</a> a las 12:00, y tiene 20 habitaciones (<a href="#numberOfAccommodationUnits">número de unidades de alojamiento</a>) y 30 camas (<a href="#numberOfBeds">número de camas</a>). Su <a href="#accommodationRating">clasificación del alojamiento</a> es de 3 estrellas y su <a href="#hasPriceClass">gama de precios</a> es media. Además, se indican los <a href="#accommodationRateType">tipos de tarifa de alojamiento</a> y los <a href="#accommodationUnitCategory">tipos de unidad de alojamiento</a> disponibles, varios servicios adicionales (<a href="#hasAdditionalAccommodationService">tiene servicio adicional del alojamiento</a>), los <a href="#paymentMethod">métodos de pago</a> aceptados, el <a href="#touristType">tipo de turista</a> al que se dirige (turismo del vino, al estar en la Ribera del Duero) y su <a href="#Location">Localización</a>. Como en los ejemplos anteriores, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codeaccommodationestablishment" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-accommodationratingsystem: &lt;https://ontologia.segittur.es/turismo/kos/AccommodationRatingSystem/&gt; .
+@prefix estur-accommodationratetype: &lt;https://ontologia.segittur.es/turismo/kos/AccommodationRateType/&gt; .
+@prefix estur-accommodationunitcategory: &lt;https://ontologia.segittur.es/turismo/kos/AccommodationUnitCategory/&gt; .
+@prefix estur-additionalaccommodationservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalAccommodationService/&gt; .
+@prefix estur-priceclass: &lt;https://ontologia.segittur.es/turismo/kos/PriceClass/&gt; .
+@prefix estur-paymentmethod: &lt;https://ontologia.segittur.es/turismo/kos/PaymentMethod/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:HotelVinasPenafiel a estur:Hotel ;
+  estur:name "Hotel Las Viñas de Peñafiel"@es ;
+  estur:hasLocation ex:HotelVinasPenafielLocalizacion ;
+  estur:parador false ;
+  estur:autonomousCheckIn false ;
+  estur:checkInTime "15:00" ;
+  estur:checkOutTime "12:00" ;
+  estur:numberOfAccommodationUnits "20"^^xsd:int ;
+  estur:numberOfBeds "30"^^xsd:int ;
+  estur:accommodationRating estur-accommodationratingsystem:ThreeStars ;
+  estur:hasPriceClass estur-priceclass:MidRange ;
+  estur:accommodationRateType
+    estur-accommodationratetype:AccommodationOnly ,
+    estur-accommodationratetype:AccommodationWithBreakfast ;
+  estur:accommodationUnitCategory
+    estur-accommodationunitcategory:SingleRoom ,
+    estur-accommodationunitcategory:DoubleRoom ,
+    estur-accommodationunitcategory:TwinRoom ;
+  estur:hasAdditionalAccommodationService
+    estur-additionalaccommodationservice:Reception ,
+    estur-additionalaccommodationservice:Restaurant ,
+    estur-additionalaccommodationservice:Bar ,
+    estur-additionalaccommodationservice:ParkingFacility ,
+    estur-additionalaccommodationservice:AirConditioning ,
+    estur-additionalaccommodationservice:Heating ;
+  estur:paymentMethod estur-paymentmethod:BankCard , estur-paymentmethod:Cash ;
+  estur:touristType estur-touristtype:WineTourism .
+
+# Localización del hotel (dirección ficticia)
+
+ex:HotelVinasPenafielLocalizacion a estur:Location ;
+  estur:streetAddress "Calle de la Ribera, 5"@es ;
+  estur:postalCode "47300" ;
+  estur:municipality "Peñafiel"@es ;
+  estur:province "Valladolid"@es ;
+  estur:autonomousCommunity "Castilla y León"@es ;
+  estur:country "España"@es .
+</textarea></pre>
+    <script>
+      var editor6 = CodeMirror.fromTextArea(document.getElementById("codeaccommodationestablishment"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 <p><center><img src="images/fig5-3-food-establishment.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 5.3. La clase Establecimiento de restauración y sus propiedades y relaciones</figcaption></center></p> 
  
 <p>Con respecto al <a href="#FoodEstablishment">Establecimiento de restauración</a>, también tiene una serie de propiedades o atributos (<a href="#averagePricePerPerson">precio medio por persona</a>), y relaciones cuyos valores son otras instancias (<a href="#hasPriceSpecification">especificación de precio</a> y <a href="#offersGastronomicResource">ofrece recurso gastronómico</a>) o listas normalizadas de valores: <a href="#hasPriceClass">gama de precios</a>, <a href="#servesCuisine">sirve tipo de cocina</a>, <a href="#foodEstablishmentRating">clasificación del establecimiento de restauración</a>, <a href="#menuOptions">opciones de menú</a> y <a href="#hasAdditionalFoodEstablishmentService">tiene servicio adicional del establecimiento de restauración</a>.</p>
+
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de un <a href="#Restaurant">Restaurante</a> en Segovia, con un <a href="#averagePricePerPerson">precio medio por persona</a> de 40 euros y una <a href="#hasPriceClass">gama de precios</a> media. El restaurante <a href="#offersGastronomicResource">ofrece</a> como <a href="#GastronomicResource">Recurso gastronómico</a> el cochinillo asado, <a href="#servesCuisine">sirve</a> cocina española y de asador, y su <a href="#foodEstablishmentRating">clasificación del establecimiento de restauración</a> es de dos tenedores. Además, se indican algunas <a href="#menuOptions">opciones de la carta</a>, varios servicios adicionales (<a href="#hasAdditionalFoodEstablishmentService">tiene servicio adicional del establecimiento de restauración</a>) y su <a href="#Location">Localización</a>. Como en los ejemplos anteriores, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codefoodestablishment" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-cuisinetype: &lt;https://ontologia.segittur.es/turismo/kos/CuisineType/&gt; .
+@prefix estur-foodestablishmentratingsystem: &lt;https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem/&gt; .
+@prefix estur-menuoptions: &lt;https://ontologia.segittur.es/turismo/kos/MenuOptions/&gt; .
+@prefix estur-additionalfoodestablishmentservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalFoodEstablishmentService/&gt; .
+@prefix estur-priceclass: &lt;https://ontologia.segittur.es/turismo/kos/PriceClass/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:RestauranteHornoSegovia a estur:Restaurant ;
+  estur:name "Restaurante El Horno de Segovia"@es ;
+  estur:hasLocation ex:RestauranteHornoSegoviaLocalizacion ;
+  estur:averagePricePerPerson "40.0"^^xsd:float ;
+  estur:hasPriceClass estur-priceclass:MidRange ;
+  estur:offersGastronomicResource ex:CochinilloAsado ;
+  estur:servesCuisine estur-cuisinetype:SpanishCuisine , estur-cuisinetype:Steakhouse ;
+  estur:foodEstablishmentRating estur-foodestablishmentratingsystem:TwoForks ;
+  estur:menuOptions estur-menuoptions:WineMenu , estur-menuoptions:KidsMenu ;
+  estur:hasAdditionalFoodEstablishmentService
+    estur-additionalfoodestablishmentservice:Terrace ,
+    estur-additionalfoodestablishmentservice:HighChairs .
+
+# Recurso gastronómico que ofrece el restaurante
+
+ex:CochinilloAsado a estur:GastronomicResource ;
+  estur:name "Cochinillo asado"@es .
+
+# Localización del restaurante (dirección ficticia)
+
+ex:RestauranteHornoSegoviaLocalizacion a estur:Location ;
+  estur:streetAddress "Calle del Acueducto, 10"@es ;
+  estur:postalCode "40001" ;
+  estur:municipality "Segovia"@es ;
+  estur:province "Segovia"@es ;
+  estur:autonomousCommunity "Castilla y León"@es ;
+  estur:country "España"@es .
+</textarea></pre>
+    <script>
+      var editor7 = CodeMirror.fromTextArea(document.getElementById("codefoodestablishment"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
 
 <h4>3.3.4. Recurso turístico</h4>
 <p>Un <a href="#TourismResource">Recurso turístico</a> representa un recurso con un valor significativo y atractivo para los turistas y que es capaz de motivar su desplazamiento. Suelen ser destacados por su belleza escénica, importancia histórica, singularidad cultural o valor recreativo. Ejemplos de recursos turísticos son las <a href="#Route">Rutas</a>, los <a href="#GastronomicResource">Recursos gastronómicos</a>, los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a> o los <a href="#NaturalResource">Recursos naturales</a>. La jerarquía de clases principal, así como los atributos principales, se presentan en la figura 6.1.</p>

@@ -138,11 +138,3 @@ estur-additionaltourismorrelatedfacilityservice:WiredInternet a skos:Concept;
   skos:prefLabel "Internet por cable"@gl ;
   skos:prefLabel "Kable bidezko Internet"@eu .
 
-estur-additionaltourismorrelatedfacilityservice:Wifi a skos:Concept;
-  skos:inScheme estur-kos:AdditionalTourismOrRelatedFacilityService;
-  skos:prefLabel "Wifi"@en ;
-  skos:prefLabel "Wifi"@es ;
-  skos:prefLabel "Wifi"@ca ;
-  skos:prefLabel "Wifi"@ca-valencia ;
-  skos:prefLabel "Wifi"@gl ;
-  skos:prefLabel "Wifi"@eu .
