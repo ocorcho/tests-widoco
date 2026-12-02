@@ -60,7 +60,7 @@ estur-destinationtype:CoastalDestination a skos:Concept;
   skos:prefLabel "Destino de costa"@gl ;
   skos:prefLabel "Kostaldeko helmuga"@eu .
 
-estur-destinationtype:enotourismDestination a skos:Concept;
+estur-destinationtype:EnotourismDestination a skos:Concept;
   skos:inScheme estur-kos:DestinationType;
   skos:note "Value generated from the original SEGITTUR ontology"@en;
   skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
