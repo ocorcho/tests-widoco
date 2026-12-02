@@ -717,7 +717,114 @@ ex:Trujillo a estur:TourismDestination ;
     
 <p>La Figura 9.1 muestra esta clase con sus subclases, indicando algunas propiedades y relaciones específicas en algunas de ellas (concretamente en las que tienen que ver con puestos de información turística, donde se especifica el <a href="#availableLanguage">idioma disponible</a> y en las instalaciones deportivas, donde se pueden especificar los <a href="#hasAdditionalSportFacilityService">servicios adicionales de instalaciones deportivas</a>).</p>
 
-<p><center><img src="images/fig9-1-public-service.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 9.1. La clase Servicio público, sus propiedades y relaciones, y sus subclases.</figcaption></center></p> 
+<p><center><img src="images/fig9-1-public-service.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 9.1. La clase Servicio público, sus propiedades y relaciones, y sus subclases.</figcaption></center></p>
+
+<p>A continuación se muestra un ejemplo de <a href="#TouristInformationOffice">Oficina de turismo</a>, una de las subclases de <a href="#PublicService">Servicio público</a>: la oficina de turismo de Trujillo, situada en la Plaza Mayor. Además de su <a href="#Location">Localización</a> y su <a href="#ContactPoint">Punto de contacto</a>, se indican una <a href="#additionalClassification">clasificación adicional</a> en texto libre y los idiomas en los que atiende (<a href="#availableLanguage">idioma disponible</a>: español, inglés y francés). Su <a href="#OpeningHours">Horario de apertura</a> es de 10:00 a 14:00 y de 16:00 a 19:00 todos los días, por lo que cada <a href="#DailyOpeningHours">Horario de apertura diario</a> tiene dos <a href="#TimeSlot">Franjas horarias</a>, que se reutilizan para todos los días. La oficina está <a href="#nearTo">cerca de</a> la Plaza Mayor, está <a href="#relatedTo">relacionada con</a> la Feria Nacional del Queso descrita en el ejemplo de la sección anterior y tiene como <a href="#relatedTourismDestination">destino turístico asociado</a> Trujillo. Al ser una <a href="#TourismEntity">Entidad turística</a>, la oficina debería tener también al menos una <a href="#Description">Descripción</a> y un elemento <a href="#Multimedia">Multimedia</a>, que se han omitido para simplificar el ejemplo.</p>
+
+<pre><textarea style="resize:none" readonly id="codetouristinformationoffice" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-language: &lt;https://ontologia.segittur.es/turismo/kos/Language/&gt; .
+@prefix estur-dayoftheweek: &lt;https://ontologia.segittur.es/turismo/kos/DayOfTheWeek/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+# Oficina de turismo de Trujillo (Plaza Mayor)
+
+ex:OficinaTurismoTrujillo a estur:TouristInformationOffice ;
+  estur:name "Oficina de Turismo de Trujillo"@es ;
+  estur:additionalClassification "Oficina de turismo municipal"@es ;
+  estur:availableLanguage estur-language:spa , estur-language:eng , estur-language:fra ;
+  estur:hasLocation ex:OficinaTurismoTrujilloLocalizacion ;
+  estur:hasContactPoint ex:OficinaTurismoTrujilloContacto ;
+  estur:hasOpeningHours ex:OficinaTurismoTrujilloHorario ;
+  estur:nearTo ex:PlazaMayorTrujillo ;
+  estur:relatedTo ex:FeriaQuesoTrujillo2026 ;
+  estur:relatedTourismDestination ex:Trujillo .
+
+ex:OficinaTurismoTrujilloLocalizacion a estur:Location ;
+  estur:streetAddress "Plaza Mayor, s/n"@es ;
+  estur:postalCode "10200" ;
+  estur:municipality "Trujillo"@es ;
+  estur:province "Cáceres"@es ;
+  estur:autonomousCommunity "Extremadura"@es ;
+  estur:country "España"@es .
+
+ex:OficinaTurismoTrujilloContacto a estur:ContactPoint ;
+  estur:telephone "+34 927 322 677" ;
+  estur:email "turismo@trujillo.es" ;
+  estur:web "https://trujilloturismo.org/"@es .
+
+# Horario: todos los días, de 10:00 a 14:00 y de 16:00 a 19:00
+
+ex:OficinaTurismoTrujilloHorario a estur:OpeningHours ;
+  rdfs:label "Horario de apertura de la oficina de turismo de Trujillo"@es ;
+  estur:open24Hours false ;
+  estur:temporaryClosure false ;
+  estur:hasDailyOpeningHours
+    ex:OficinaTurismoTrujilloHorarioLunes ,
+    ex:OficinaTurismoTrujilloHorarioMartes ,
+    ex:OficinaTurismoTrujilloHorarioMiercoles ,
+    ex:OficinaTurismoTrujilloHorarioJueves ,
+    ex:OficinaTurismoTrujilloHorarioViernes ,
+    ex:OficinaTurismoTrujilloHorarioSabado ,
+    ex:OficinaTurismoTrujilloHorarioDomingo .
+
+ex:OficinaTurismoTrujilloHorarioLunes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Monday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioMartes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Tuesday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioMiercoles a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Wednesday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioJueves a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Thursday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioViernes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Friday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioSabado a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Saturday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioDomingo a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Sunday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:Franja1000a1400 a estur:TimeSlot ;
+  rdfs:label "De 10:00 a 14:00"@es ;
+  estur:opensAt "10:00:00"^^xsd:time ;
+  estur:closesAt "14:00:00"^^xsd:time .
+
+ex:Franja1600a1900 a estur:TimeSlot ;
+  rdfs:label "De 16:00 a 19:00"@es ;
+  estur:opensAt "16:00:00"^^xsd:time ;
+  estur:closesAt "19:00:00"^^xsd:time .
+
+# Recursos ya descritos en el ejemplo del evento (sección 3.3.6)
+
+ex:PlazaMayorTrujillo a estur:Square ;
+  estur:name "Plaza Mayor de Trujillo"@es .
+
+ex:FeriaQuesoTrujillo2026 a estur:Event ;
+  estur:name "XXXIX Feria Nacional del Queso de Trujillo"@es .
+
+ex:Trujillo a estur:TourismDestination ;
+  estur:name "Trujillo"@es .
+</textarea></pre>
+    <script>
+      var editor11 = CodeMirror.fromTextArea(document.getElementById("codetouristinformationoffice"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+ 
 
 <h4>3.3.8. Propuesta especial</h4>
 <p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
