@@ -1,0 +1,86 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
+
+@prefix estur-additionaleventattendancefacilityservice: <https://ontologia.segittur.es/turismo/kos/AdditionalEventAttendanceFacilityService/> .
+
+#################################################################
+#
+#    Concept Scheme
+#
+#################################################################
+
+estur-kos:AdditionalEventAttendanceFacilityService a skos:ConceptScheme ; 
+    dct:issued "2024-05-24"^^xsd:date ;
+    dct:modified "2026-03-06"^^xsd:date ;
+    cc:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
+    rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
+    rdfs:comment "Aquest esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca ;
+    rdfs:comment "Este esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca-valencia ;
+    rdfs:comment "Este esquema de conceptos pertence ao conxunto de tesauros SKOS empregados pola ontoloxía de turismo de SEGITTUR."@gl ;
+    rdfs:comment "Kontzeptu-eskema hau SEGITTURen turismo-ontologiak erabiltzen dituen SKOS tesauroen multzokoa da."@eu ;
+    rdfs:label "Additional event attendance facility service"@en ;
+    rdfs:label "Servicio adicional de la instalación para eventos"@es ;
+    rdfs:label "Servei addicional de la instal·lació per a esdeveniments"@ca ;
+    rdfs:label "Servici addicional de la instal·lació per a esdeveniments"@ca-valencia ;
+    rdfs:label "Servizo adicional da instalación para eventos"@gl ;
+    rdfs:label "Ekitaldietarako instalazioaren zerbitzu gehigarria"@eu ;
+    dct:title "Concept scheme grouping additional event attendance facility services"@en ;
+    dct:title "Esquema de conceptos agrupando servicios adicionales de instalaciones para eventos"@es ;
+    dct:title "Esquema de conceptes que agrupa serveis addicionals d'instal·lacions per a esdeveniments"@ca ;
+    dct:title "Esquema de conceptes que agrupa servicis addicionals d'instal·lacions per a esdeveniments"@ca-valencia ;
+    dct:title "Esquema de conceptos que agrupa servizos adicionais de instalacións para eventos"@gl ;
+    dct:title "Ekitaldietarako instalazioen zerbitzu gehigarriak biltzen dituen kontzeptu-eskema"@eu .
+
+#################################################################
+#
+#    Concepts
+#
+#################################################################
+
+estur-additionaleventattendancefacilityservice:ChildrenGames a skos:Concept;
+  skos:inScheme estur-kos:AdditionalEventAttendanceFacilityService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
+  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
+  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
+  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
+  skos:prefLabel "Children games"@en ;
+  skos:prefLabel "Juegos para niños"@es ;
+  skos:prefLabel "Jocs per a nens"@ca ;
+  skos:prefLabel "Jocs per a xiquets"@ca-valencia ;
+  skos:prefLabel "Xogos para nenos"@gl ;
+  skos:prefLabel "Haurrentzako jolasak"@eu .
+
+estur-additionaleventattendancefacilityservice:CloakRoom a skos:Concept;
+  skos:inScheme estur-kos:AdditionalEventAttendanceFacilityService;
+  skos:note "Value generated from the original SEGITTUR ontology"@en;
+  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
+  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
+  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
+  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
+  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
+  skos:prefLabel "Cloak room"@en ;
+  skos:prefLabel "Guardarropa"@es ;
+  skos:prefLabel "Guarda-roba"@ca ;
+  skos:prefLabel "Guarda-roba"@ca-valencia ;
+  skos:prefLabel "Gardarroupa"@gl ;
+  skos:prefLabel "Arropazaindegia"@eu .
+
+estur-additionaleventattendancefacilityservice:WiredInternet a skos:Concept;
+  skos:inScheme estur-kos:AdditionalEventAttendanceFacilityService;
+  skos:prefLabel "Wired Internet"@en ;
+  skos:prefLabel "Internet por cable"@es ;
+  skos:prefLabel "Internet per cable"@ca ;
+  skos:prefLabel "Internet per cable"@ca-valencia ;
+  skos:prefLabel "Internet por cable"@gl ;
+  skos:prefLabel "Kable bidezko Internet"@eu .
+

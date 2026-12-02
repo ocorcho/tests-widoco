@@ -1,0 +1,145 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
+
+@prefix estur-foodestablishmentratingsystem: <https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem/> .
+
+#################################################################
+#
+#    Concept Scheme
+#
+#################################################################
+
+estur-kos:FoodEstablishmentRatingSystem a skos:ConceptScheme ; 
+    dct:issued "2026-11-27"^^xsd:date ;
+    dct:modified "2026-11-27"^^xsd:date ;
+    cc:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
+    rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
+    rdfs:comment "Aquest esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca ;
+    rdfs:comment "Este esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca-valencia ;
+    rdfs:comment "Este esquema de conceptos pertence ao conxunto de tesauros SKOS empregados pola ontoloxía de turismo de SEGITTUR."@gl ;
+    rdfs:comment "Kontzeptu-eskema hau SEGITTURen turismo-ontologiak erabiltzen dituen SKOS tesauroen multzokoa da."@eu ;
+    rdfs:label "Food establishment rating system"@en ;
+    rdfs:label "Sistema de clasificación de establecimientos de restauración"@es ;
+    rdfs:label "Sistema de classificació d'establiments de restauració"@ca ;
+    rdfs:label "Sistema de classificació d'establiments de restauració"@ca-valencia ;
+    rdfs:label "Sistema de clasificación de establecementos de restauración"@gl ;
+    rdfs:label "Ostalaritza-establezimenduak sailkatzeko sistema"@eu ;
+    dct:title "Concept scheme grouping food establishment rating systems"@en ;
+    dct:title "Esquema de conceptos agrupando sistemas de clasificación de establecimientos de restauración"@es ;
+    dct:title "Esquema de conceptes que agrupa sistemes de classificació d'establiments de restauració"@ca ;
+    dct:title "Esquema de conceptes que agrupa sistemes de classificació d'establiments de restauració"@ca-valencia ;
+    dct:title "Esquema de conceptos que agrupa sistemas de clasificación de establecementos de restauración"@gl ;
+    dct:title "Ostalaritza-establezimenduak sailkatzeko sistemak biltzen dituen kontzeptu-eskema"@eu .
+
+#################################################################
+#
+#    Concepts
+#
+#################################################################
+
+estur-foodestablishmentratingsystem:Forks a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:prefLabel "Forks"@en ;
+  skos:prefLabel "Tenedores"@es ;
+  skos:prefLabel "Forquilles"@ca ;
+  skos:prefLabel "Forquetes"@ca-valencia ;
+  skos:prefLabel "Garfos"@gl ;
+  skos:prefLabel "Sardexka"@eu .
+
+estur-foodestablishmentratingsystem:OneFork a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:broader estur-accommodationratingsystem:Forks;
+  skos:prefLabel "1 fork"@en ;
+  skos:prefLabel "1 tenedor"@es ;
+  skos:prefLabel "1 forquilla"@ca ;
+  skos:prefLabel "1 forqueta"@ca-valencia ;
+  skos:prefLabel "1 garfo"@gl ;
+  skos:prefLabel "Sardexka 1"@eu .
+
+estur-foodestablishmentratingsystem:TwoForks a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:broader estur-accommodationratingsystem:Forks;
+  skos:prefLabel "2 forks"@en ;
+  skos:prefLabel "2 tenedores"@es ;
+  skos:prefLabel "2 forquilles"@ca ;
+  skos:prefLabel "2 forquetes"@ca-valencia ;
+  skos:prefLabel "2 garfos"@gl ;
+  skos:prefLabel "2 sardexka"@eu .
+
+estur-foodestablishmentratingsystem:ThreeForks a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:broader estur-accommodationratingsystem:Forks;
+  skos:prefLabel "3 forks"@en ;
+  skos:prefLabel "3 tenedores"@es ;
+  skos:prefLabel "3 forquilles"@ca ;
+  skos:prefLabel "3 forquetes"@ca-valencia ;
+  skos:prefLabel "3 garfos"@gl ;
+  skos:prefLabel "3 sardexka"@eu .
+
+estur-foodestablishmentratingsystem:FourForks a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:broader estur-accommodationratingsystem:Forks;
+  skos:prefLabel "4 forks"@en ;
+  skos:prefLabel "4 tenedores"@es ;
+  skos:prefLabel "4 forquilles"@ca ;
+  skos:prefLabel "4 forquetes"@ca-valencia ;
+  skos:prefLabel "4 garfos"@gl ;
+  skos:prefLabel "4 sardexka"@eu .
+
+estur-foodestablishmentratingsystem:FiveForks a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:broader estur-accommodationratingsystem:Forks;
+  skos:prefLabel "5 forks"@en ;
+  skos:prefLabel "5 tenedores"@es ;
+  skos:prefLabel "5 forquilles"@ca ;
+  skos:prefLabel "5 forquetes"@ca-valencia ;
+  skos:prefLabel "5 garfos"@gl ;
+  skos:prefLabel "5 sardexka"@eu .
+
+estur-foodestablishmentratingsystem:Cups a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:prefLabel "Cups"@en ;
+  skos:prefLabel "Tazas"@es ;
+  skos:prefLabel "Tasses"@ca ;
+  skos:prefLabel "Tasses"@ca-valencia ;
+  skos:prefLabel "Cuncas"@gl ;
+  skos:prefLabel "Katilu"@eu .
+
+estur-foodestablishmentratingsystem:OneCup a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:broader estur-accommodationratingsystem:Cups;
+  skos:prefLabel "1 cup"@en ;
+  skos:prefLabel "1 taza"@es ;
+  skos:prefLabel "1 tassa"@ca ;
+  skos:prefLabel "1 tassa"@ca-valencia ;
+  skos:prefLabel "1 cunca"@gl ;
+  skos:prefLabel "Katilu 1"@eu .
+
+estur-foodestablishmentratingsystem:TwoCups a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:broader estur-accommodationratingsystem:Cups;
+  skos:prefLabel "2 cups"@en ;
+  skos:prefLabel "2 tazas"@es ;
+  skos:prefLabel "2 tasses"@ca ;
+  skos:prefLabel "2 tasses"@ca-valencia ;
+  skos:prefLabel "2 cuncas"@gl ;
+  skos:prefLabel "2 katilu"@eu .
+
+estur-foodestablishmentratingsystem:ThreeCups a skos:Concept;
+  skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
+  skos:broader estur-accommodationratingsystem:Cups;
+  skos:prefLabel "3 cups"@en ;
+  skos:prefLabel "3 tazas"@es ;
+  skos:prefLabel "3 tasses"@ca ;
+  skos:prefLabel "3 tasses"@ca-valencia ;
+  skos:prefLabel "3 cuncas"@gl ;
+  skos:prefLabel "3 katilu"@eu .
+

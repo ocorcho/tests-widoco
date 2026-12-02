@@ -3,26 +3,26 @@
 <span class="markdown">
 <p>En esta sección se describen las dos clases principales de esta ontología de referencia, que permiten organizar la representación del dominio del turismo y que se pueden agrupar en la representación de <a href="#TourismEntity">entidades turísticas</a> y de <a href="#Place">lugares</a>. Posteriormente se describen el resto de clases relevantes.</p>
 
-<h3>Clases principales: Entidad turística y Lugar</h3>
+<h3>3.1. Clases principales: Entidad turística y Lugar</h3>
     
-<h4>Entidad turística</h4>
+<h4>3.1.1. Entidad turística</h4>
 <p>Una de las clases principales de la ontología es la <a href="#TourismEntity">Entidad turística</a>, un concepto general que permite agrupar servicios turísticos, organizaciones relacionadas con el turismo, recursos turísticos, destinos turísticos, instalaciones turísticas o vinculadas con el turismo, eventos, servicios públicos, infraestructuras de transporte y propuestas especiales. En la Figura 1 se puede ver una conceptualización general con esta clase como elemento central, y a continuación se proporciona una descripción general de cada una de sus subclases, que luego será elaborada con mayor detalle más adelante.</p>
     
 <p>La Figura 1.1 muestra la jerarquía de <a href="#TourismEntity">Entidad turística</a> con sus subclases.</p>
 
-<p><center><img src="images/fig1-1-general-tourism-entity-hierarchy.png"/><figcaption>
+<p><center><img src="images/fig1-1-tourism-entity-hierarchy.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.1. Clase Entidad Turística y sus subclases.</figcaption></center></p> 
     
 <p>Las relaciones entre las subclases de la <a href="#TourismEntity">Entidad turística</a> se presentan en las Figuras 1.2, 1.3 y 1.4.</p>
    
-<p><center><img src="images/fig1-2-general-tourism-entiy-classes.png"/><figcaption>
+<p><center><img src="images/fig1-2-tourism-entity-classes.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.2. Relaciones entre las clases Entidad turística y sus subclases Servicio turístico, Organización turística, Recurso turístico, Destino turístico e Instalación turística o vinculada.</figcaption></center></p> 
 
-<p>La Figura 1.2 ilustra varias de las subclases de <a href="#TourismEntity">Entidad turística</a> y las principales relaciones entre ellas: <a href="#TourismService">Servicio turístico</a>, <a href="#TourismOrganization">Organización turística</a>, <a href="#TourismResource">Recurso turístico</a>, <a href="#TourismDestination">Destino turístico</a> e <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>.</p>  
+<p>La Figura 1.2 ilustra varias de las subclases de <a href="#TourismEntity">Entidad turística</a> y las principales relaciones entre ellas: <a href="#TourismService">Servicio turístico</a>, <a href="#TourismOrganisation">Organización turística</a>, <a href="#TourismResource">Recurso turístico</a>, <a href="#TourismDestination">Destino turístico</a> e <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>.</p>  
 
-<p>El <a href="#TourismService">Servicio turístico</a> agrupa de manera general los servicios relevantes para el sector turístico. Esto incluye, por ejemplo, visitas guiadas, experiencias agroturísticas, servicios de comida y bebida, etc. Un <a href="#TourismService">Servicio turístico</a> puede ser ofrecido por una <a href="#TourismOrganization">Organización turística</a> y/o por un <a href="#TourismDestination">Destino turístico</a>. Asimismo, un <a href="#TourismService">Servicio turístico</a> puede tener asociada una o varias <a href="#TourismOrRelatedFacility">Instalaciones turísticas o vinculadas</a> (mediante la relación <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>), y puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
+<p>El <a href="#TourismService">Servicio turístico</a> agrupa de manera general los servicios relevantes para el sector turístico. Esto incluye, por ejemplo, visitas guiadas, experiencias agroturísticas, servicios de comida y bebida, etc. Un <a href="#TourismService">Servicio turístico</a> puede ser ofrecido por una <a href="#TourismOrganisation">Organización turística</a> y/o por un <a href="#TourismDestination">Destino turístico</a>. Asimismo, un <a href="#TourismService">Servicio turístico</a> puede tener asociada una o varias <a href="#TourismOrRelatedFacility">Instalaciones turísticas o vinculadas</a> (mediante la relación <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>), y puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
     
-<p>La clase <a href="#TourismOrganization">Organización turística</a> representa al conjunto de organizaciones que gestionan y coordinan actividades relacionadas con el turismo, incluyendo la oferta de servicios, la comercialización y la atención al cliente, entre otras. La <a href="#TourismOrganization">Organización turística</a> puede tener <a href="#TourismOrRelatedFacility">Instalaciones turísticas o vinculadas</a>, puede <a href="#offers">ofrecer</a> <a href="#TourismService">Servicios turísticos</a> y también puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
+<p>La clase <a href="#TourismOrganisation">Organización turística</a> representa al conjunto de organizaciones que gestionan y coordinan actividades relacionadas con el turismo, incluyendo la oferta de servicios, la comercialización y la atención al cliente, entre otras. La <a href="#TourismOrganisation">Organización turística</a> puede tener <a href="#TourismOrRelatedFacility">Instalaciones turísticas o vinculadas</a>, puede <a href="#offers">ofrecer</a> <a href="#TourismService">Servicios turísticos</a> y también puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
     
 <p>Un <a href="#TourismResource">Recurso turístico</a> representa un recurso con un valor significativo y atractivo para los turistas y que es capaz de motivar su desplazamiento. Suelen ser destacados por su belleza escénica, importancia histórica, singularidad cultural o valor recreativo. Ejemplos de recursos turísticos son las <a href="#Route">Rutas</a>, los <a href="#GastronomicResource">Recursos gastronómicos</a>, los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a> o los <a href="#NaturalResource">Recursos naturales</a>. Un <a href="#TourismResource">Recurso turístico</a> puede tener un <a href="#relatedTourismDestination">destino turístico asociado</a>.</p>
     
@@ -30,14 +30,14 @@ Figura 1.2. Relaciones entre las clases Entidad turística y sus subclases Servi
 
 <p>La clase <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a> representa el conjunto de infraestructuras y servicios que están diseñados tanto para satisfacer las necesidades de los turistas como para brindar beneficios a los residentes locales. Una <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a> puede ser <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a></p>
     
-<p>Como se ha comentado anteriormente, además de ser subclases de <a href="#TourismEntity">Entidad turística</a>, tanto el <a href="#TourismService">Servicio turístico</a> como la <a href="#TourismOrganization">Organización turística</a> pueden estar relacionados con una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
+<p>Como se ha comentado anteriormente, además de ser subclases de <a href="#TourismEntity">Entidad turística</a>, tanto el <a href="#TourismService">Servicio turístico</a> como la <a href="#TourismOrganisation">Organización turística</a> pueden estar relacionados con una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
 
 <p>La Figura 1.3 ilustra algunas otras subclases más particulares de la clase <a href="#TourismEntity">Entidad turística</a>: <a href="#Event">Evento</a>, <a href="#PublicService">Servicio público</a> e <a href="#TransportInfrastructure">Infraestructura de transporte</a>. Se mantienen en la figura algunas de las subclases anteriores, para mostrar algunas de sus relaciones principales con las mismas. </p> 
     
-<p><center><img src="images/fig1-3-general-tourism-entity-classes.png"/><figcaption>
+<p><center><img src="images/fig1-3-tourism-entity-classes.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.3. Relaciones entre la clase Entidad turística y sus subclases Evento, Servicio público e Infraestructura de transporte.</figcaption></center></p> 
     
-<p>Un <a href="#Event">Evento</a> se define como un acontecimiento planificado o programado que tiene un propósito específico y reúne a un grupo de personas para participar en actividades, celebraciones o experiencias compartidas. Puede ser ofrecido por un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganization">Organización turística</a>. Asimismo, un <a href="#TourismService">Servicio turístico</a> puede tener uno o varios <a href="#relatedEvent">eventos relacionados</a>. Un <a href="#Event">Evento</a> puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
+<p>Un <a href="#Event">Evento</a> se define como un acontecimiento planificado o programado que tiene un propósito específico y reúne a un grupo de personas para participar en actividades, celebraciones o experiencias compartidas. Puede ser ofrecido por un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>. Asimismo, un <a href="#TourismService">Servicio turístico</a> puede tener uno o varios <a href="#relatedEvent">eventos relacionados</a>. Un <a href="#Event">Evento</a> puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
     
 <p>Un <a href="#PublicService">Servicio público</a> es una actividad o función proporcionada por la administración local con el propósito de satisfacer las necesidades básicas de la sociedad y promover el bienestar común (por ejemplo, <a href="#PoliceStation">Comisarías de policía</a>, <a href="#PublicHospital">Hospitales públicos</a>, etc.). Puede tener un <a href="#relatedTourismDestination">destino turístico asociado</a>. </p>
     
@@ -45,29 +45,35 @@ Figura 1.3. Relaciones entre la clase Entidad turística y sus subclases Evento,
     
 <p>Finalmente, la Figura 1.4 ilustra la subclase <a href="#SpecialOffer">Propuesta especial</a> y sus relaciones con otras subclases de la clase <a href="#TourismEntity">Entidad turística</a>.</p>
    
-<p><center><img src="images/fig1-4-general-tourism-entity-classes.png"/><figcaption>
+<p><center><img src="images/fig1-4-tourism-entity-classes.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.4. Relaciones entre la clase Entidad turística, su subclase Propuesta especial y algunas otras de sus subclases.</figcaption></center></p> 
    
-<p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganization">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
+<p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
     
-<h4>Lugar</h4>
+<p>Finalmente, en la Figura 1.5 se muestran las propiedades principales aplicables a los recursos de la clase <a href="#TourismEntity">Entidad turística</a>: <a href="#hasAdditionalInformation">tiene información adicional</a>, <a href="hasDescription">tiene descripción</a>, <a href="#hasMultimedia">tiene multimedia</a>, y <a href="#isVisible">es visible</a>. Para los tres primeros también se muestran las propiedades aplicables a las clases de destino <a href="#AdditionalInformation">Información adicional</a>, <a href="#Description">Descripción</a> y <a href="#Multimedia">Multimedia</a>. Esta clase también está relacionada con la clase <a href="#Visibility">Visibilidad</a>, que no se muestra en la figura y se describe en la Sección 3.4.
+    
+<p><center><img src="images/fig1-5-tourism-entity-with-data-properties.png" style="max-width: 100%; height: auto;"/><figcaption>
+Figura 1.5. Propiedades y relaciones de la clase Entidad turística.</figcaption></center></p> 
+
+    
+<h4>3.1.2. Lugar</h4>
     
 <p>La clase <a href="#Place">Lugar</a> es también una clase muy relevante dentro de este dominio y representa cualquier punto de interés, que normalmente tiene una <a href="#Location">Localización</a> asociada (enlazada mediante la relación <a href="#hasLocation">tiene localización</a>). La Figura 2.1 proporciona una representación más detallada de la clase <a href="#Place">Lugar</a> y sus subclases, así como de algunas relaciones entre ellas (por ejemplo, un <a href="#Place">Lugar</a> puede estar <a href="#nearTo">cerca de</a> otro <a href="#Place">Lugar</a>), y con la clase <a href="#TourismEntity">Entidad turística</a> (con quien puede estar <a href="#relatedTo">relacionada</a>.</p>   
     
-<p><center><img src="images/fig2-1-place-hierarchy.png"/><figcaption>
+<p><center><img src="images/fig2-1-place-hierarchy.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 2.1. La clase Lugar, sus subclases y relaciones con Entidad turística.</figcaption></center></p> 
 
-<p>Varias de las subclases de <a href="#TourismEntity">Entidad turística</a> son también subclases de <a href="#Place">Lugar</a> (<a href="#TourismDestination">Destino turístico</a>, <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>, <a href="#PublicService">Servicio público</a> e <a href="#TransportInfrastructure">Infraestructura de transporte</a>). Asimismo, varias subclases de la clase <a href="#TourismResource">Recurso turístico</a>, tales como los <a href="#HistoricalAndCulturalResource">Recursos históricos y culturales</a>, <a href="#NaturalResource">Recursos Naturales</a> y <a href="#Route">Rutas</a>, son también subclases de <a href="#Place">Lugar</a>. Estas tres clases se describirán con más detalle en la sección 3, junto con la clase <a href="#GastronomicResource">Recurso Gastronómico</a>, que es la única que no se considera como un tipo de <a href="#Place">Lugar</a>. El <a href="#Place">Lugar</a> puede estar relacionado con una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
+<p>Varias de las subclases de <a href="#TourismEntity">Entidad turística</a> son también subclases de <a href="#Place">Lugar</a> (<a href="#TourismDestination">Destino turístico</a>, <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>, <a href="#PublicService">Servicio público</a> e <a href="#TransportInfrastructure">Infraestructura de transporte</a>). Asimismo, varias subclases de la clase <a href="#TourismResource">Recurso turístico</a>, tales como los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a>, <a href="#NaturalResource">Recursos Naturales</a> y <a href="#Route">Rutas</a>, son también subclases de <a href="#Place">Lugar</a>. Estas tres clases se describirán con más detalle en la sección 3.3, junto con la clase <a href="#GastronomicResource">Recurso Gastronómico</a>, que es la única que no se considera como un tipo de <a href="#Place">Lugar</a>. El <a href="#Place">Lugar</a> puede estar relacionado con una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
     
 <p>Un aspecto relevante de la clase <a href="#Place">Lugar</a> es el hecho de que puede tener como mucho una <a href="#Location">Localización</a> asociada (mediante la relación <a href="#hasLocation">tiene localización</a>). Esta clase permite representar la dirección postal y/o sus coordenadas geográficas. Esta relación también se puede aplicar a las instancias de las clases <a href="#DestinationExperience">Experiencia en destino</a> y <a href="#Event">Evento</a>. </p>
     
-<p>La Figura 2.2 ilustra algunos detalles de la clase <a href="#Location">Localización</a>. Por un lado, una <a href="#Location">Localización</a> proporciona información, a través de sus atributos, sobre la dirección postal de una ubicación física. Asimismo, reutiliza un patrón de diseño ampliamente utilizado para la representación de geometrías, reutilizando la ontología <a href="http://www.opengis.net/ont/geosparql#">geosparql</a>. Así, la clase <a href="#Location">Localización</a> es subclase de la clase <a href="#http://www.opengis.net/ont/geosparql#Feature">geosparql:Feature</a>, lo que permite relacionarla con una o varias representaciones espaciales (geometrías), <a href="#http://www.opengis.net/ont/geosparql#Geometry">geosparql:Geometry</a>, a través de la propiedad <a href="#http://www.opengis.net/ont/geosparql#hasGeometry">geosparql:hasGeometry</a> y posteriormente de las propiedades <a href="#http://www.opengis.net/ont/geosparql#asWKT">geosparql:asWKT</a> o <a href="#http://www.opengis.net/ont/geosparql#asGeoJSON">geosparql:asGeoJSON</a> para representar las geometrías en WKT o GeoJSON, respectivamente. También se puede utilizar, en el caso de puntos, las propiedades <a href="#http://www.w3.org/2003/01/geo/wgs84_pos#lat">geo:lat</a> y <a href="#http://www.w3.org/2003/01/geo/wgs84_pos#long">geo:long</a> para representar la latitud y longitud del punto geográfico.</p>    
+<p>La Figura 2.2 ilustra algunos detalles de la clase <a href="#Location">Localización</a>. Por un lado, una <a href="#Location">Localización</a> proporciona información, a través de sus atributos, sobre la dirección postal de una ubicación física. Asimismo, reutiliza un patrón de diseño ampliamente utilizado para la representación de geometrías, reutilizando la ontología <a href="http://www.opengis.net/ont/geosparql#">geosparql</a>. Así, la clase <a href="#Location">Localización</a> es subclase de la clase <a href="#http://www.opengis.net/ont/geosparql#Feature">geosparql:Feature</a>, lo que permite relacionarla con una o varias representaciones espaciales (geometrías), <a href="http://www.opengis.net/ont/geosparql#Geometry">geosparql:Geometry</a>, a través de la propiedad <a href="http://www.opengis.net/ont/geosparql#hasGeometry">geosparql:hasGeometry</a> y posteriormente de las propiedades <a href="http://www.opengis.net/ont/geosparql#asWKT">geosparql:asWKT</a> o <a href="http://www.opengis.net/ont/geosparql#asGeoJSON">geosparql:asGeoJSON</a> para representar las geometrías en WKT o GeoJSON, respectivamente. También se puede utilizar, en el caso de puntos, las propiedades <a href="http://www.w3.org/2003/01/geo/wgs84_pos#lat">geo:lat</a> y <a href="http://www.w3.org/2003/01/geo/wgs84_pos#long">geo:long</a> para representar la latitud y longitud del punto geográfico. Finalmente, en el caso de que la geometría se encuentre disponible en una URL externa, también se puede utilizar la propiedad <a href="http://www.opengis.net/ont/geosparql#hasSerialization">geosparql:hasSerialization</a> apuntando a la URL con tipo xsd:anyURI.</p>    
     
-<p><center><img src="images/fig2-2-place-location-geosparql.png"/><figcaption>Figura 2.2. La clase Localización con sus propiedades principales y la reutilización del vocabulario geosparql para representar datos geoespaciales.</figcaption></center></p> 
+<p><center><img src="images/fig2-2-place-location-geosparql.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 2.2. La clase Localización con sus propiedades principales y la reutilización del vocabulario geosparql para representar datos geoespaciales.</figcaption></center></p> 
 
 <p>A continuación se muestra un ejemplo de una instancia de la clase <a href="#Place">Lugar</a>, concretamente una churrería, con su <a href="#Location">Localización</a> correspondiente, que contiene la dirección y el punto geográfico correspondiente.</p>
 
-<pre><textarea style="resize:none" readonly id="code1" name="code" rows="25" cols="100">
+<pre><textarea style="resize:none" readonly id="code1" name="code" rows="35" cols="100">
 @prefix geosparql: &lt;http://www.opengis.net/ont/geosparql#&gt; .
 @prefix geo: &lt;http://www.w3.org/2003/01/geo/wgs84_pos#&gt; .
 @prefix ex: &lt;https://example.org/resource/&gt; .
@@ -90,7 +96,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
   geo:lat "40.57562"^^xsd:double ;
   geo:long "-4.011616"^^xsd:double ;
   geosparql:asWKT "POINT (-4.011616 40.57562)"^^geosparql:wktLiteral ;
-  geosparql:asGeoJSON "{
+  geosparql:asGeoJSON """{
   "type": "FeatureCollection",
   "features": [
     {"type": "Feature", 
@@ -99,7 +105,8 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
         "coordinates": [-4.011616,40.57562] }
     }
    ]
-  }"^^geosparql:geoJSONLiteral .
+  }"""^^geosparql:geoJSONLiteral ;
+  geosparql:hasSerialization "https://example.org/resource/ChurreriaSanLorenzoGeometry/data"^^xsd:anyURI .
 </textarea></pre>
     <script>
       var editor2 = CodeMirror.fromTextArea(document.getElementById("code1"), {
@@ -108,21 +115,21 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
       });
  </script>
     
-<h3>Descripciones detalladas de clases relevantes</h3>    
+<h3>3.3. Descripciones detalladas de clases relevantes</h3>    
     
 <p>A continuación se describen de forma más detallada las clases más relevantes de la ontología, incluyendo referencias a sus atributos y relaciones principales, y a sus subclases.</p>
     
-<p>Para cada clase se presenta en primer lugar su jerarquía de subclases y sus relaciones. En segundo lugar, se muestra el modelo con las propiedades y relaciones que se consideran más relevantes.</p>
+<p>En general, para cada clase se presenta en primer lugar su jerarquía de subclases y sus relaciones. En segundo lugar, se muestran las propiedades de todas estas clases, así como las relaciones que se consideran más relevantes. En aquellos casos en que se puede utilizar una única imagen, se presentan todas las clases, subclases, propiedades y relaciones de manera única.</p>
     
 <p>Cuando el rango de una relación es un <a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a> perteneciente a una lista normalizada de valores (representada como un <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme">skos:ConceptScheme</a>), estos se representan con una caja azul donde se indica el nombre de la lista correspondiente.</p>
 
-<h4>Servicio turístico</h4>
+<h4>3.3.1. Servicio turístico</h4>
 
 <p>Un <a href="#TourismService">Servicio turístico</a> es una prestación destinada a satisfacer las necesidades del turista en el destino. Puede ser de varios tipos (subclases), tal como se ilustra en la Figura 3.1: <a href="#AdventureActivity">Actividad de aventura</a>, <a href="#AgrotourismExperience">Experiencia agroturística</a>, <a href="#DestinationExperience">Experiencia en destino</a>, <a href="#FoodAndBeverageService">Servicio de comidas y bebidas</a>, <a href="#HolidayPackage">Paquete turístico</a>, <a href="#LodgingService">Servicio de hospedaje</a>,  <a href="#TicketOrEntrance">Ticket o Entrada</a>, <a href="#Tour">Visita guiada</a>, <a href="#TransportService">Servicio de transporte</a> y <a href="#VehicleExperience">Experiencia en vehículo</a>. </p> 
 
-<p><center><img src="images/fig3-1-tourism-service-hierarchy.png"/><figcaption>Figura 3.1. La clase Servicio turístico, sus subclases directas y sus relaciones.</figcaption></center></p> 
+<p><center><img src="images/fig3-1-tourism-service-hierarchy.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 3.1. La clase Servicio turístico, sus subclases directas y sus relaciones.</figcaption></center></p> 
 
-<p>Un <a href="#TourismService">Servicio turístico</a> puede tener reconocimientos asociados. Un <a href="#Acknowledgement">Reconocimiento</a> representa los logros o distinciones otorgadas a personas, empresas o productos por cumplir con ciertos estándares o criterios específicos. Ejemplos de reconocimientos pueden ser el número de estrellas de un hotel, la consideración de que una playa tiene bandera azul, etc.</p>
+<p>Un <a href="#TourismService">Servicio turístico</a> puede tener reconocimientos asociados. Un <a href="#Acknowledgement">Reconocimiento</a> representa los logros o distinciones otorgadas a personas, empresas o productos por cumplir con ciertos estándares o criterios específicos. Ejemplos de reconocimientos pueden ser el número de estrellas de un hotel, la consideración de que una playa tiene bandera azul, una estrella Michelín para un restaurante, etc.</p>
     
 <p>Un servicio tiene una <a href="#PriceSpecification">Especificación de precio</a>. La Especificación de precio consiste en el coste total del producto o servicio, que puede incluir impuestos, cargos o reducciones en las tarifas.</p>
     
@@ -134,402 +141,217 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
     
 <p>En la Figura 3.2 se presentan los atributos de la clase principal y los atributos y relaciones de algunas de sus subclases: <a href="#AdventureActivity">Actividad de aventura</a>, <a href="#AgrotourismExperience">Experiencia agroturística</a>, <a href="#Tour">Visita guiada</a>y <a href="#VehicleExperience">Experiencia en vehículo</a>. Se han elegido clases que tienen distintos tipos de atributos y relaciones, para de esta manera ilustrar el tipo de información que se puede almacenar para cada una de ellas.</p>
     
-<p><center><img src="images/fig3-2-tourism-service-with-data-properties.png"/><figcaption>Figura 3.2. La clase Servicio turístico y algunas de sus subclases con relaciones y atributos</figcaption></center></p> 
+<p><center><img src="images/fig3-2-tourism-service-with-data-properties.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 3.2. La clase Servicio turístico y algunas de sus subclases con relaciones y atributos</figcaption></center></p> 
     
 <p>La clase <a href="#AdventureActivity">Actividad de aventura</a> es <a href="#offeredBy">ofrecida por</a> una <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a>. Tiene como <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a> al menos un <a href="#AdventureActivityCentre">Centro de actividades de aventura</a>, donde se realiza la actividad. También puede tener una <a href="#technicalDifficulty">dificultad técnica</a>, cuyos valores se encuentran disponibles en una lista controlada de valores. Asimismo, puede <a href="#includes">incluir</a> determinados tipos de características, y tiene una <a href="#hasPriceClass">gama de precios</a> asociada, que también se define mediante una lista controlada de valores.</p>
 
-<p>La clase <a href="#AgrotourismExperience">Experiencia agroturística</a> tiene un <a href="#experienceRelatedProduct">producto relacionado con experiencia agroturística</a>. También tiene un <a href="#agrotourismExperienceType">tipo de experiencia agroturística</a> y tiene una <a href="#hasPriceClass">gama de precios</a>. Los valores de estas propiedades se encuentran definidos en listas normalizadas de valores. Además se relaciona con un <a href="#Place">Lugar</a> a través de la relación <a href="#refPointOfInterest">punto de interés de referencia</a>. Puede <a href="#includes">incluir</a> o <a href="#notIncludes">no incluir</a> determinados tipos de características, y se puede desarrollar en un determinado <a href="#timeOfTheDay">momento del día</a>.</p>
+<p>La clase <a href="#AgrotourismExperience">Experiencia agroturística</a> tiene un <a href="#agrotourismExperienceRelatedProduct">producto relacionado con experiencia agroturística</a>. También tiene un <a href="#agrotourismExperienceType">tipo de experiencia agroturística</a> y tiene una <a href="#hasPriceClass">gama de precios</a>. Los valores de estas propiedades se encuentran definidos en listas normalizadas de valores. Además se relaciona con un <a href="#Place">Lugar</a> a través de la relación <a href="#refPointOfInterest">punto de interés de referencia</a>. Puede <a href="#includes">incluir</a> o <a href="#notIncluded">no incluir</a> determinados tipos de características, y se puede desarrollar en un determinado <a href="#timeOfTheDay">momento del día</a>.</p>
     
 <p>Una <a href="#VehicleExperience">Experiencia en vehículo</a> se caracteriza por su <a href="#vehicleExperienceType">tipo de experiencia en vehículo</a>, y tiene también una <a href="#hasPriceClass">gama de precios</a>
     
-<p>Finalmente, una <a href="#Tour">Visita guiada</a> tiene un <a href="#meetingPoint">punto de encuentro</a>, que es un <a href="#Place">Lugar</a>. Además tiene una <a href="#hasPriceClass">gama de precios</a>, como todas las clases anteriores, y puede ofrecer <a href="#hasAdditionalRouteService">servicios adicionales de visita guiada</a> (que se encuentran descritos en una lista normalizada de valores). Puede ser <a href="offeredBy">ofrecida por</a> una <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a> o un <a href="#TourGuide">Guía turístico</a>. Con respecto a sus propiedades, puede incluir o no determinadas caracerísticas, y ser con <a href="#isAllInclusive">todo incluido</a>, tener una o varias <a href="#category">categorías</a>, puede ser una <a href="#dramatisedTour">visita teatralizada</a>, y se pueden especificar los <a href="#timeOfTheDay">momentos del día</a> .</p>
+<p>Finalmente, una <a href="#Tour">Visita guiada</a> tiene un <a href="#meetingPoint">punto de encuentro</a>, que es un <a href="#Place">Lugar</a>. Además tiene una <a href="#hasPriceClass">gama de precios</a>, como todas las clases anteriores, y puede ofrecer <a href="#hasAdditionalTourService">servicios adicionales de visita guiada</a> (que se encuentran descritos en una lista normalizada de valores). Puede ser <a href="#offeredBy">ofrecida por</a> una <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a> o un <a href="#TourGuide">Guía turístico</a>. Con respecto a sus propiedades, puede incluir o no determinadas caracerísticas, y ser con <a href="#isAllinclusive">todo incluido</a>, tener una o varias <a href="#tourSpecialty">especialidades</a>, puede ser un <a href="#dramatisedTour">tour teatralizado</a>, y se pueden especificar los <a href="#timeOfTheDay">momentos del día</a> .</p>
     
 <p>Como se ha comentado anteriormente, existen más subclases de la clase <a href="#TourismService">Servicio turístico</a>, cada una de las cuales tiene sus propiedades correspondientes, que no se especifican en esta documentación.</p>
 
-<h4>Organización turística</h4>
+<h4>3.3.2. Organización turística</h4>
 
 <p>Una <a href="#TourismOrganisation">Organización turística</a> tiene una jerarquía de subclases que está representada, junto con las relaciones de la clase principal, en la Figura 4.1.</p>
     
-<p><center><img src="images/fig4-1-tourism-organisation-hierarchy.png"/><figcaption>Figura 4.1. La clase Organización turística, sus subclases y algunas de sus propiedades y relaciones.
+<p><center><img src="images/fig4-1-tourism-organization-hierarchy.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 4.1. La clase Organización turística, sus subclases y algunas de sus propiedades y relaciones.
 </figcaption></center></p> 
  
-<p>Una <a href="#TourismOrganisation">Organización turística</a> puede ser una <a href="#AccommodationCompany">Empresa de alojamiento</a>, una <a href="#PassengerTransportCompany">Empresa de transporte de pasajeros</a> que a su vez se divide en las clases correspondientes a diferentes tipos de transporte (<a href="#BusOperator">Operador de autocares</a>, <a href="#FerryOperator">Operador de ferries</a>, <a href="#PrivateHireCompany">Empresa VTC</a> y <a href="#VehicleRentalCompany">Empresa de alquiler de vehículos</a>), una <a href="#ComplementaryActivitiesCompany">Empresa que ofrece actividades complementarias</a>, una <a href="#EventOrganisationCompany">Empresa de organización de eventos</a>, una <a href="#RestaurantCompany">Empresa de servicios de restauración</a>, un <a href="#TourGuide">Guía turístico</a>, o un <a href="#TourismIntermediary">Intermediario turístico</a> que puede ser una <a href="#TravelAgency">Agencia de viajes</a> o un <a href="#DestinationManagementCompany">Operador receptivo</a>.</p>
+<p>Una <a href="#TourismOrganisation">Organización turística</a> puede ser una <a href="#AccommodationCompany">Empresa de alojamiento</a>, una <a href="#PassengerTransportCompany">Compañía de transporte de viajeros</a> que a su vez se divide en las clases correspondientes a diferentes tipos de transporte (<a href="#BusOperator">Operador de autocares</a>, <a href="#FerryOperator">Operador de ferries</a>, <a href="#PrivateHireCompany">Empresa VTC</a> y <a href="#VehicleRentalCompany">Empresa de alquiler de vehículos</a>), una <a href="#ComplementaryActivitiesCompany">Empresa que ofrece actividades complementarias</a>, una <a href="#EventOrganisationCompany">Empresa de organización de eventos</a>, una <a href="#RestaurantCompany">Empresa de servicios de restauración</a>, un <a href="#TourGuide">Guía turístico</a>, o un <a href="#TourismIntermediary">Intermediario turístico</a> que puede ser una <a href="#TravelAgency">Agencia de viajes</a> o un <a href="#DestinationManagementCompany">Operador receptivo</a>.</p>
 
-<p>Tal y como ocurría con los Servicios turísticos, las organizaciones también pueden tener <a href="Acknowledgement">Reconocimientos</a>, un <a href="#BookingChannel">Canal de reserva</a> y varios <a href="#ContactPoint">Puntos de contacto</a>. También pueden tener <a href="#SocialMediaProfile">perfil en redes sociales</a>. </p>
+<p>Tal y como ocurría con los Servicios turísticos, las organizaciones también pueden tener <a href="#Acknowledgement">Reconocimientos</a>, un <a href="#BookingChannel">Canal de reserva</a> y varios <a href="#ContactPoint">Puntos de contacto</a>. También pueden tener <a href="#SocialMediaProfile">perfil en redes sociales</a>. </p>
 
 <p>Algunas otras propiedades y relaciones relevantes son la de <a href="#additionalClassification">clasificación adicional</a>, que ya se ha descrito en secciones anteriores, y la de <a href="#offers">ofrecer</a> distintos tipos de servicios turísticos, eventos, experiencias en destino o promociones especiales.</p> 
 
 <p>En la Figura 4.2 se presentan los atributos de la clase principal y los atributos y relaciones de algunas de sus subclases.</p>
 
-<p><center><img src="images/fig4-2-tourism-organisation-with-data-properties.png"/><figcaption>Figura 4.2. La clase Organización turística y algunas de sus subclases, con relaciones y atributos relevantes.</figcaption></center></p>  
+<p><center><img src="images/fig4-2-tourism-organisation-with-data-properties.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 4.2. La clase Organización turística y algunas de sus subclases, con relaciones y atributos relevantes.</figcaption></center></p>  
 
 <p>Una <a href="#VehicleRentalCompany">Empresa de alquiler de vehículos</a> puede ofrecer distintos <a href="#vehicleType">tipos de vehículo</a>, que están codificados en una lista normalizada de valores. Un <a href="#TourismIntermediary">Intermediario turístico</a> atiende a distintos <a href="#touristType">tipos de turista</a> y <a href="#travelUnit">unidades de viaje</a>. Estas propiedades están también relacionadas con listas normalizadas de valores.</p>
 
-<h4>Instalación turística o vinculada</h4> 
+<h4>3.3.3. Instalación turística o vinculada</h4> 
 
-<p>Una Instalación turística o vinculada puede ser de varios tipos tal como se puede ver en la Figura 11. Puede ser un Establecimiento alojativo, una Instalación agroturítica, una Instalación educativa, una Instalación para eventos, un Establecimiento de restauración, una Instalación de salud y bienestar, una Instalación de cultura y ocio, un Negocio local, una Instalación para fiestas y entretenimiento o una Instalación deportiva. Los negocios locales a su vez pueden ser de varios tipos.</p>
+<p>La clase <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a> se utiliza para referirse a las infraestructuras y servicios que están diseñados tanto para satisfacer las necesidades de los turistas como para brindar beneficios a los residentes locales. Esta clase se divide en varias subclases, como se muestra en la figura 5.1: <a href="#AccommodationEstablishment">Establecimiento alojativo</a>, <a href="#AgrotourismFacility">Instalación agroturística</a>, <a href="#EducationalFacility">Instalación educativa</a>, <a href="#EventAttendanceFacility">Instalación para eventos</a>,<a href="#FoodEstablishment">Establecimiento de restauración</a>, <a href="#HealthAndWellnessFacility">Instalación de salud y bienestar</a>, <a href="#LeisureAndCultureFacility">Instalación de cultura y ocio</a>, <a href="#LocalBusiness">Negocio local</a> (que en la figura aparece también con sus subclases), <a href="#PartyAndEntertainmentFacility">Instalación para fiestas y entretenimiento</a>, <a href="#SportFacility">Instalación deportiva</a> y <a href="#VehicleRentalAgency">Agencia de alquiler de vehículos</a>. Todas estas subclases tienen a su vez una jerarquía de subclases adicional, de uno o dos niveles de profundidad.</p>
  
-<p><center><img src="images/fig5-1-Place-tourism-or-related-facility.png"/><figcaption>Figura 11. La clase Instalación turística o vinculada</figcaption></center></p> 
-
-<p>Una Instalación turística o vinculada puede tener reconocimiento y puede tener un perfil en redes sociales.  
-Adicionalmente, la instalación turística puede atender distintas unidades de viaje y tipos de turista, puede tener un método de pago (por ejemplo “Bizum”, “Metálico”), y ofrece servicio adicional de la instalación turística o vinculada (por ejemplo, “Acceso para personas de movilidad reducida”). Estas relaciones corresponden a listas normalizadas de valores.</p>
+<p><center><img src="images/fig5-1-tourism-or-related-facility.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 5.1. La clase Instalación turística o vinculada y su jerarquía de subclases, propiedades y relaciones principales.</figcaption></center></p> 
     
-<p>En la Figura 12 se presentan los atributos de la clase principal y los atributos y relaciones de sus subclases.</p>
- 
-<p><center><img src="images/fig6-Place-tourism-or-related-facility-with-data-properties.png"/><figcaption>Figura 12. La clase Instalación turística o vinculada y sus subclases con atributos y relaciones</figcaption></center></p> 
+<p>Un aspecto importante es que una <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a> es también un <a href="#Place">Lugar</a>, por lo que podrá estar conectado con una <a href="#Location">Localización</a>, como se mostró más arriba en esta documentación.</p>
+
+<p>Una <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a> puede <a href="#hasAcknowledgement">tener uno o varios reconocimientos</a> y puede <a href="#hasSocialMediaProfile">tener perfiles en redes sociales</a>. Adicionalmente, la instalación turística puede atender distintas <a href="#travelUnit">unidades de viaje</a> y <a href="#touristType">tipos de turista</a>, puede tener un <a href="#paymentMethod">método de pago</a> (por ejemplo “Bizum”, “Metálico”), y ofrecer varios <a href="#hasAdditionalTourismOrRelatedFacilityService">servicios adicionales de la instalación turística o vinculada</a> (por ejemplo, “Acceso para personas de movilidad reducida”). Todas estas relaciones se corresponden con listas normalizadas de valores.</p>
+        
+<p>Como se muestra en la parte baja de la figura, con puntos suspensivos, la mayor parte de las subclases de <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a> tienen una propiedad que permite indicar los servicios adicionales que ofrecen, cuyos valores pertenecen a listas normalizadas de valores.</p> 
     
-<p>La Instalación agroturística, Instalación educativa, Instalación para eventos, Instalación de salud y bienestar, Instalación deportiva, Instalación de cultura y ocio y el Negocio local pueden ofrecer servicios adicionales. Por ejemplo, la Instalación deportiva ofrece servicio adicional de la instalación deportiva. Todas estas propiedades corresponden a listas normalizadas de valores. La Instalación agroturística además ofrece una gama de precios.</p> 
+<p>Las conceptualizaciones detalladas de <a href="#AccommodationEstablishment">Establecimiento alojativo</a> y de <a href="#FoodEstablishment">Establecimiento de restauración</a> pueden verse en las Figuras 5.2 y 5.3 respectivamente.</p>
+ 
+<p><center><img src="images/fig5-2-accommodation-establishment.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 5.2. La clase Instalación alojativa y sus propiedades y relaciones</figcaption></center></p> 
+
+<p>El <a href="#AccommodationEstablishment">Establecimiento alojativo</a> se describe con varias propiedades o atributos: <a href="#autonomousCheckIn">check-in autónomo</a>, <a href="#checkInTime">hora de llegada</a>, <a href="#checkOutTime">hora de salida</a>, <a href="#numberOfAccommodationUnits">número de unidades de alojamiento</a> y <a href="#numberOfBeds">número de camas</a>. Asimismo, tiene varias propiedades que toman como valor un valor de una lista normalizada de valores, para representar distintos aspectos del establecimiento: <a href="#hasPriceClass">gama de precios</a>, <a href="#accommodationRateType">tipo de tarifa de alojamiento</a>, <a href="#accommodationRating">clasificación del alojamiento</a>, <a href="#accommodationUnitCategory">tipo de unidad de alojamiento</a> y <a href="#hasAdditionalAccommodationService">tiene servicio adicional de alojamiento</a>. 
+
+<p><center><img src="images/fig5-3-food-establishment.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 5.3. La clase Establecimiento de restauración y sus propiedades y relaciones</figcaption></center></p> 
+ 
+<p>Con respecto al <a href="#FoodEstablishment">Establecimiento de restauración</a>, también tiene una serie de propiedades o atributos (<a href="#averagePricePerPerson">precio medio por persona</a>), y relaciones cuyos valores son otras instancias (<a href="#hasPriceSpecification">especificación de precio</a> y <a href="#offersGastronomicResource">ofrece recurso gastronómico</a>) o listas normalizadas de valores: <a href="#hasPriceClass">gama de precios</a>, <a href="#servesCuisine">sirve tipo de cocina</a>, <a href="#foodEstablishmentRating">clasificación del establecimiento de restauración</a>, <a href="#menuOptions">opciones de menú</a> y <a href="#hasAdditionalFoodEstablishmentService">tiene servicio adicional del establecimiento de restauración</a>.</p>
+
+<h4>3.3.4. Recurso turístico</h4>
+<p>Un <a href="#TourismResource">Recurso turístico</a> representa un recurso con un valor significativo y atractivo para los turistas y que es capaz de motivar su desplazamiento. Suelen ser destacados por su belleza escénica, importancia histórica, singularidad cultural o valor recreativo. Ejemplos de recursos turísticos son las <a href="#Route">Rutas</a>, los <a href="#GastronomicResource">Recursos gastronómicos</a>, los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a> o los <a href="#NaturalResource">Recursos naturales</a>. La jerarquía de clases principal, así como los atributos principales, se presentan en la figura 6.1.</p>
+
+<p><center><img src="images/fig6-1-tourism-resource.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 6.1. La clase Recurso turístico y su jerarquía de subclases, propiedades y relaciones principales.</figcaption></center></p> 
     
-<p>Las conceptualizaciones detaladas de Establecimiento alojativo y del Establecimiento de restauración pueden verse en las Figuras 13 y 14 respectivamente.</p>
- 
-<p><center><img src="images/fig5-Accommodation.png"/><figcaption>Figura 13. La clase Instalación alojativa</figcaption></center></p> 
-
-<p><center><img src="images/fig6-Place-food-establishment.png"/><figcaption>Figura 14. La clase Establecimiento de restauración</figcaption></center></p> 
- 
-<p>La Instalación alojativa se relaciona con listas normalizadas de valores para la categoría de unidad de alojamiento, la gama de precios, el tipo de tarifa de alojamiento y ofrece servicio adicional de alojamiento. Además tiene clasificación de alojamiento.</p>
-
-<p>El Establecimiento de restauración tiene un tipo de cocina, opciones de la carta, gama de precios y ofrece servicio adicional de restauracion. Todas estas propiedades corresponden a listas normalizadas de valores.</p>
-
-<h4>Recurso turístico</h4>
-<p>Un Recurso turístico puede ser un Recurso gastronómico, Recursos histórico o cultural, Recursos natural o una Ruta tal como puede verse en la Figura 15.</p>
- 
-<p><center><img src="images/fig8-TourismResource-tourism-resource.png"/><figcaption>Figura 15. <p>La clase Recurso turístico</figcaption></center></p> 
-
-<p>Un recurso turístico tiene reconocimiento y puede tener un perfil en redes sociales. El recurso puede tener además un canal de reserva.</p>
+<p>Es importante destacar que, excepto la clase <a href="#GastronomicResource">Recurso gastronómico</a>, todas las demás son también subclases de la clase <a href="#Place">Lugar</a>, por lo que serán aplicables todas las propiedades de esta clase, como por ejemplo las que se muestran en la figura: <a href="#hasOpeningHours">tiene horario de apertura</a>, <a href="#hasLocation">tiene localización</a> y <a href="#hasContactPoint">tiene punto de contacto</a>. En este último caso, para las tres subclases correspondientes se establece en un máximo de uno el <a href="#BookingChannel">Canal de reservas</a>.</p>
     
-<p>En la Figura 16 se presentan los atributos de la clase principal y los atributos y relaciones de sus subclases.</p>
- 
-<p><center><img src="images/fig8-TourismResource-tourism-resource-with-datatype-properties.png"/><figcaption>Figura 16. La clase Recurso turístico y sus subclases con atributos y relaciones</figcaption></center></p> 
-
-<p>Las clases Recurso hisórico o cultural, Recurso natural y Ruta tienen un método de pago, una unidad de viaje,  y ofrece un servicio adicional de recurso turístico. En particular, el Recurso hisórico o cultural ofrece servicio adicional del recurso histórico o cultural.</p> 
+<p>En la figura también se muestra que estas tres clases tienen propiedades específicas que no son aplicables a <a href="#GastronomicResource">Recurso gastronómico</a>: <a href="#travelUnit">unidad de viaje</a>, <a href="#touristType">tipo de turista</a> y <a href="#paymentMethod">método de pago</a>.</p>
     
-<p>La conceptualización de la Ruta se ilustra en la Figura 17.</p>
- 
-<p><center><img src="images/fig8-TourismResource-route.png"/><figcaption>Figura 17. La clase Ruta</figcaption></center></p> 
+<p>Finalmente, aunque no se presenta en la figura, es importante destacar que las clases <a href="#HistoricalOrCulturalResource">Recurso histórico o cultural</a> y <a href="#NaturalResource">Recurso natural</a> tienen a su vez un gran número de subclases, representando tipos de recursos específicos en ambas categorías. Esta relación de subclases podrá ir expandiéndose con el tiempo según se vayan añadiendo nuevos casos de uso al espacio de datos.</p>
 
-<h4>Destino turístico</h4>
-<p>Un Destino turístico tiene varias relaciones como se ilustra en la Figura 18.</p>
- 
-<p><center><img src="images/fig9-TourismDestination.png"/><figcaption>Figura 18. La clase Destino turístico</figcaption></center></p> 
-
-<p>Un Destino turístico tiene reconocimiento. También puede tener un perfil en redes sociales y tiene reglas y consejos.</p>
+<h4>3.3.5. Destino turístico</h4>
+<p>Un <a href="#TourismDestination">Destino turístico</a> es un espacio físico, con o sin una delimitación de carácter administrativo o analítico, en el que un visitante puede pernoctar y disfrutar de los servicios y recursos turísticos, y de sus instalaciones.</p>
     
-<p>Adicionalmente, puede tener un tipo de destino (por ejemplo, “destino de costa”), ofrece servicio de destino turístico (por ejemplo, “tarjeta turística”) y se relaciona con determinados tipo de turista. Estas relaciones corresponden a listas normalizadas de valores.</p>
+<p>En las figuras iniciales de esta documentación ya se han documentado varias relaciones entre varias de las clases de la ontología y los destinos turísticos. La Figura 7.1 resume todas aquellas en las que la clase <a href="#TourismDestination">Destino turístico</a> actúa como origen de las relaciones con otros conceptos o listas controladas de términos: <a href="#hasAcknowledgement">tiene reconocimiento</a>, <a href="#hasSocialMediaProfile">tiene perfil en redes sociales</a>, <a href="#hasAlert">tiene alerta</a> (donde la alerta puede tener un <a href="#adversityType">tipo de adversidad</a>, afectando a uno o varios puntos de interés y con una descripción), <a href="#destinationType">tipo de destino</a> (por ejemplo, “destino de costa”), <a href="#touristType">tipo de turista</a>, <a href="#relatedTourismDestination">destino turístico relacionado</a>, <a href="#offeredBy">ofrecido por</a> y <a href="#offers">ofrece</a>. También puede aplicarse la relación <a href="#nearTo">cerca de</a>, que no se recoge en la figura por no hacerla más compleja, y que puede estar enlazado con múltiples clases. No se identifican propiedades específicas para esta clase, más allá de las heredadas de <a href="#TourismEntity">Entidad turística</a>.</p>
 
-<h4>Evento</h4>
-<p>Un Evento tiene relaciones con otros conceptos y con listas normalizadas de valores tal como se representa en la Figura 19.</p>
+<p><center><img src="images/fig7-1-tourism-destination.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 7.1. La clase Destino turístico y sus relaciones.</figcaption></center></p> 
+
+<h4>3.3.6. Evento</h4>
+<p>Un <a href="#Event">Evento</a> se define como un acontecimiento planificado o programado que tiene un propósito específico y reúne a un grupo de personas para participar en actividades, celebraciones o experiencias compartidas. Puede ser ofrecido por un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>, y un <a href="#Event">Evento</a> puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
   
-<p><center><img src="images/fig7-Event-event-with-relations-dp.png"/><figcaption>Figura 19. <p>La clase Evento</figcaption></center></p> 
+<p><center><img src="images/fig8-1-event.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 8.1. La clase Evento, sus propiedades y relaciones.</figcaption></center></p> 
 
-<p>Un Evento tiene agenda asociada. La agenda tiene un sub evento y un evento puede tener un super evento. El Evento tiene especificación de precio y tiene una programación del evento. El evento tiene reconocimiento, tiene punto de contacto y un punto de interés de referencia que es un Lugar.</p>
+<p>Las principales propiedades que describen a los eventos son <a href="#saleStartDate">fecha de comienzo de la venta</a>, <a href="#saleEndDate">fecha de fin de la venta</a>, si es un <a href="#outdoorEvent">evento al aire libre</a>, si tiene <a href="#numberedSeats">entradas numeradas</a> y cuál es la <a href="#maximumAttendeeCapacity">capacidad máxima de asistentes</a>.</p>
     
-<p>Adicionalmente, puede tener un tipo de evento (por ejemplo, “Evento artístico”), ofrece servicio adicional de evento (por ejemplo “Catering”), asiste cierto tipo de turista, se realiza en al menos un idioma disponible y tiene una unidad de viaje. Estas relaciones corresponden a listas normalizadas de valores.</p>
-
-<h4>Servicio Público</h4>
-<p>Un servicio público puede ser de varios tipos tal como se ilustra en la Figura 20.</p>
- 
-<p><center><img src="images/fig10-PublicService.png"/><figcaption>Figura 20. La clase Servicio público</figcaption></center></p> 
-
-<h4>Infraestructura de transporte</h4>
-<p>Existen varios tipos de Infraestructura de transporte. Algunos están ejemplificados en la Figura 21 tales como Aeropuerto, Sistema de bicicleta compartidas, Aparcamiento, Carril bici, Parada de transporte público o Estación de tren.</p>
-
-<p><center><img src="images/fig12-TransportInfrastructure.png"/><figcaption>Figura 21. La clase Infraestructura de transporte</figcaption></center></p> 
-
-<p>La Infraestructura de transporte ofrece servicio adicional de la infraestructura de transporte que es una lista normalizada de valores (por ejemplo, “Parking”). Asimismo, el Aparcamiento ofrece servicio adicional del aparcamiento. La Parada de transporte público tiene un tipo de estación.</p> 
+<p>También hay varias propiedades cuyos valores pertenecen a listas controladas de valores, como <a href="#availableLanguage">idioma disponible</a>, <a href="#eventType">tipo de evento</a> (por ejemplo, “Evento artístico”) y <a href="#hasAdditionalEventService">tiene servicio adicional de evento</a> (por ejemplo “Catering”), y los ya habituales para otras clases: <a href="#touristType">tipo de turista</a> y <a href="#travelUnit">unidad de viaje</a>.</p>
     
-<p>Tanto el Aparcamiento como el Sistema de bicicleta compartidas tiene especificación del precio.</p> 
-
-<h4>Oferta especial</h4>
-<p>Las relaciones de la clase Oferta especial pueden verse en la Figura 22.</p> 
-
-<p><center><img src="images/fig11-SpecialOffer.png"/><figcaption>Figura 22. La clase Oferta especial</figcaption></center></p>
-
-<p>La Oferta especial tiene especificación del precio, unidad de viaje, y tiene programación de la oferta. También puede corresponder a un tipo de turista el cual es una lista normalizada de valores.</p>
+<p>Los eventos también pueden estar relacionados con la clase <a href="#Place">Lugar</a> mediante tres relaciones: <a href="#venue">lugar de celebración</a>, <a href="#nearTo">cerca de</a> y <a href="#refPointOfInterest">punto de interés de referencia</a>.</p>
     
-<h4>Lugar</h4>
-<p>La Figura 23 ilustra las relaciones de la clase Lugar.</p>
- 
-<p><center><img src="images/fig6-Place-place-with-relation.png"/><figcaption>Figura 23. La clase Lugar y sus relaciones</figcaption></center></p>
+<p>Finalmente, un Evento puede ser parte de otro o contener otros eventos. Esto se modela con las relaciones <a href="#hasSuperEvent">tiene superevento</a> y <a href="#hasSubEvent">tiene subevento</a>. Y tiene una <a href="#Schedule">Programación</a> asociada, donde se dan diversas indicaciones sobre el momento en el que ocurre.</p>
 
-<p>Un Lugar está relacionado con una Entidad turística. El Lugar tiene horario de apertura, tiene punto de contacto  y tiene información adicional.</p> 
+<h4>3.3.7. Servicio Público</h4>
+<p>Un <a href="#PublicService">Servicio público</a> es una actividad o función proporcionada por la administración pública con el propósito de satisfacer las necesidades básicas de la sociedad y promover el bienestar común (por ejemplo, <a href="#PoliceStation">Comisarías de policía</a>, <a href="#PublicHospital">Hospitales públicos</a>, etc.). Puede tener un <a href="#relatedTourismDestination">destino turístico asociado</a>.</p>
     
-<h4>Entidad turística</h4> 
-<p>La Entidad turística tiene relaciones con varias clases de identificación del negocio tal como se ilustra en la Figura 24.</p>
- 
-<p><center><img src="images/fig1-General-tourism-entity-identifying-business-classes.png"/><figcaption>Figura 24. Relación de Entidad turística con clases de identificación del negocio</figcaption></center></p>
-
-<p>Una Entidad turística tiene información adicional. La clase  Información adicional permite proporcionar  detalles, datos o explicaciones adicionales que complementan o amplían la información principal proporcionada. Es información extra que puede proporcionar aclaraciones, contexto o detalles específicos sobre un tema determinado. La información adicional puede incluir alguna pregunta frecuente. La Pregunta frecuente es una clase que representa preguntas frecuentes y sus respuestas.</p>
-
-<p>Una Entidad turística tiene multimedia. La clase Multimedia representa contenido visual o interactivo utilizados para captar la atención del usuario, transmitir información de manera más visual y atractiva, y proporcionar una experiencia interactiva. Adicionalmente tiene descripción. La Descripción proporciona información concisa y resumida sobre un elemento específico, como un producto, servicio o entidad. Este bloque suele contener detalles clave y destacados que describen las características principales, funciones, beneficios o aspectos destacados del elemento en cuestión.</p>
-
-<p>Otras clases de identificación del negocio se representan en la Figura 25.</p>
-
-<p><center><img src="images/fig1-General-other-identifying-business-classes.png"/><figcaption>Figura 25. Clases de identificación del negocio: Descripción, Especificación de precio, Programación</figcaption></center></p>
-
-<h3>Visibilidad de recursos</h3>
-<p>En esta sección se describe la parte del modelo que se utiliza para la representación de datos relacionados con la visibilidad de los recursos según distintos criterios de ordenación (para evitar problemas de estacionalización, centralización, etc.).</p> 
+<p>Esta clase no tiene muchas propieades o relaciones específicas (únicamente <a href="#additionalClassification">clasificación adicional</a> y <a href="#hasAcknowledgement">tiene reconocimiento</a>). Ambas han sido ya utilizadas en otras clases que han sido descritas en esta documentación. Además de estas propiedades y relaciones, hereda las propiedas y relaciones aplicables a <a href="#TourismEntity">Entidad turística</a> y <a href="#Place">Lugar</a>.</p>
     
+<p>La Figura 9.1 muestra esta clase con sus subclases, indicando algunas propiedades y relaciones específicas en algunas de ellas (concretamente en las que tienen que ver con puestos de información turística, donde se especifica el <a href="#availableLanguage">idioma disponible</a> y en las instalaciones deportivas, donde se pueden especificar los <a href="#hasAdditionalSportFacilityService">servicios adicionales de instalaciones deportivas</a>).</p>
+
+<p><center><img src="images/fig9-1-public-service.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 9.1. La clase Servicio público, sus propiedades y relaciones, y sus subclases.</figcaption></center></p> 
+
+<h4>3.3.8. Propuesta especial</h4>
+<p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
     
-<h3>Propiedades de anotación (para desarrolladores)</h3>    
+<p>En la Figura 1.4 ya se mostraron algunas de estas relaciones. En la figura 10.1 añadimos también algunas otras relaciones para que la representación completa sea exhaustiva.</p>
+
+<p><center><img src="images/fig10-1-special-offer.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 10.1. La clase Propuesta especial y sus relaciones</figcaption></center></p>
+
+<p>Como se puede ver en la figura, una Propuesta especial puede también tener asociada una o varias <a href="#hasPriceSpecification">especificaciones de precio</a>, <a href="#travelUnit">unidades de viaje</a> y <a href="#touristType">tipos de turista</a>, y puede tener una <a href="#offerSchedule">programación</a> de la propuesta.</p>
     
-<p>En esta sección se describen algunas propiedades de anotación que han sido añadidas en la ontología para representar aspectos específicos necesarios para su uso, tales como la organización de la presentación de propiedades y relaciones en formularios, la generación de tooltips, etc. Estas propiedades no son relevantes para los usuarios que deseen generar datos relacionados con esta ontología, sino sólo para desarrolladores.</p> 
+<h4>3.3.9. Descripción de otras clases</h4>
+<p>En este apartado se describen brevemente otras clases de la ontología que complementan a las anteriores y que no se han representado en los diagramas.</p>
+
+<p><b>Reconocimientos: Certificación y Distintivo.</b> Un <a href="#Acknowledgement">Reconocimiento</a> tiene al menos un <a href="#name">nombre</a> y puede indicar la entidad por la que está <a href="#recognizedBy">reconocido</a>. Se especializa en dos clases. La <a href="#Certification">Certificación</a> representa los certificados que indican el cumplimiento de normas, requisitos, características o exigencias; tiene exactamente un <a href="#certificationType">tipo de certificación</a>, tomado de una lista normalizada de valores, y puede tener una <a href="#url">url</a>, fechas de validez (<a href="#validFrom">válido desde</a> y <a href="#validThrough">válido hasta</a>) y una <a href="#Description">Descripción</a>. El <a href="#Label">Distintivo</a> representa aquellos reconocimientos que el propio establecimiento se otorga, o que son obtenidos a través de una membresía; tiene exactamente un <a href="#labelType">tipo de distintivo</a> y puede tener también una <a href="#Description">Descripción</a>. Las entidades turísticas se relacionan con sus reconocimientos mediante la propiedad <a href="#hasAcknowledgement">tiene reconocimiento</a>.</p>
+
+<p><b>Promoción.</b> La <a href="#Promotion">Promoción</a> es una subclase de <a href="#PriceSpecification">Especificación del precio</a> que representa una campaña publicitaria que se hace de un determinado producto o servicio durante un tiempo limitado mediante una oferta atractiva. Tiene exactamente un <a href="#finalPrice">precio final</a> y puede indicar el <a href="#discount">descuento</a> aplicado, además de un <a href="#name">nombre</a> y una <a href="#Description">Descripción</a>.</p>
+
+<p><b>Horarios de apertura.</b> Los lugares pueden tener un <a href="#OpeningHours">Horario de apertura</a> (mediante <a href="#hasOpeningHours">tiene horario de apertura</a>), que representa el período de tiempo durante el cual un negocio, establecimiento o servicio está disponible para atender a clientes o realizar actividades comerciales. El horario puede tener fechas de validez (<a href="#validFrom">válido desde</a> y <a href="#validThrough">válido hasta</a>), indicar si está <a href="#open24Hours">abierto las 24 horas</a> o si hay un <a href="#temporaryClosure">cierre temporal</a>, y tener una <a href="#Description">Descripción</a>. Se detalla mediante un máximo de siete <a href="#DailyOpeningHours">Horarios de apertura diarios</a> (<a href="#hasDailyOpeningHours">tiene horario de apertura diario</a>), cada uno de ellos correspondiente a exactamente un <a href="#dayOfTheWeek">día de la semana</a>. Cada horario diario se compone de una o varias <a href="#TimeSlot">Franjas horarias</a> (<a href="#hasTimeSlot">tiene franja horaria</a>), que son intervalos continuos delimitados por exactamente una <a href="#opensAt">hora de apertura</a> y una <a href="#closesAt">hora de cierre</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codeopeninghour" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-dayoftheweek: &lt;https://ontologia.segittur.es/turismo/kos/DayOfTheWeek/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:ChurreriaSanLorenzo estur:hasOpeningHours ex:ChurreriaSanLorenzoHorario .
+
+# Horario de la churrería San Lorenzo:
+#   - de martes a viernes, de 7:00 a 12:00
+#   - sábados y domingos, de 7:00 a 14:00
+#   - lunes cerrado (no se declara horario diario para ese día)
+
+ex:ChurreriaSanLorenzoHorario a estur:OpeningHours ;
+  rdfs:label "Horario de apertura de la churrería San Lorenzo"@es ;
+  estur:open24Hours false ;
+  estur:temporaryClosure false ;
+  estur:hasDailyOpeningHours
+    ex:ChurreriaSanLorenzoHorarioMartes ,
+    ex:ChurreriaSanLorenzoHorarioMiercoles ,
+    ex:ChurreriaSanLorenzoHorarioJueves ,
+    ex:ChurreriaSanLorenzoHorarioViernes ,
+    ex:ChurreriaSanLorenzoHorarioSabado ,
+    ex:ChurreriaSanLorenzoHorarioDomingo .
+
+# Horarios diarios (uno por día de apertura)
+
+ex:ChurreriaSanLorenzoHorarioMartes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Tuesday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioMiercoles a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Wednesday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioJueves a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Thursday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioViernes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Friday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioSabado a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Saturday ;
+  estur:hasTimeSlot ex:Franja0700a1400 .
+
+ex:ChurreriaSanLorenzoHorarioDomingo a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Sunday ;
+  estur:hasTimeSlot ex:Franja0700a1400 .
+
+# Franjas horarias (reutilizadas por varios días)
+
+ex:Franja0700a1200 a estur:TimeSlot ;
+  rdfs:label "De 7:00 a 12:00"@es ;
+  estur:opensAt "07:00:00"^^xsd:time ;
+  estur:closesAt "12:00:00"^^xsd:time .
+
+ex:Franja0700a1400 a estur:TimeSlot ;
+  rdfs:label "De 7:00 a 14:00"@es ;
+  estur:opensAt "07:00:00"^^xsd:time ;
+  estur:closesAt "14:00:00"^^xsd:time .
+</textarea></pre>
+    <script>
+      var editor2 = CodeMirror.fromTextArea(document.getElementById("codeopeninghour"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
 
 
-    
+<p><b>Itinerarios.</b> Un <a href="#Itinerary">Itinerario</a> es una colección de puntos de interés de referencia asociados a la realización de una ruta o servicio turístico, y se asocia a rutas y a varios tipos de servicio turístico (como las visitas guiadas, los paquetes turísticos o las actividades de aventura) mediante la propiedad <a href="#itinerary">itinerario</a>. Está formado por uno o varios <a href="#ItineraryElement">Elementos de un itinerario</a> (<a href="#hasItineraryElement">tiene elemento del itinerario</a>). Cada elemento tiene exactamente un <a href="#refPointOfInterest">punto de interés de referencia</a>, que puede ser un <a href="#Place">Lugar</a> o un <a href="#Event">Evento</a>, su descripción textual (<a href="#refPointOfInterestAsText">punto de interés de referencia (texto)</a>) y, opcionalmente, la <a href="#position">posición</a> u orden numérico que ocupa en la secuencia del itinerario.</p>
 
-    
-    
-    
-<!--<p>Hay un conjunto de propiedades que son aplicables a las instancias de estos tres conceptos:</p>
+<p><b>Alerta.</b> Un <a href="#TourismDestination">Destino turístico</a> puede tener asociadas alertas (<a href="#hasAlert">tiene alerta</a>). Una <a href="#Alert">Alerta</a> es un aviso relativo a una situación de emergencia o a un suceso de fuerza mayor que afecte o pueda afectar a la seguridad de los turistas o al normal desarrollo de la actividad turística en un destino, y que requiera la comunicación de medidas, restricciones o recomendaciones de carácter excepcional. Tiene exactamente una <a href="#Description">Descripción</a> y puede tener un <a href="#name">nombre</a>, fechas de validez (<a href="#validFrom">válido desde</a> y <a href="#validThrough">válido hasta</a>), un <a href="#adversityType">tipo de adversidad</a> y uno o varios <a href="#refPointOfInterest">puntos de interés de referencia</a> afectados (lugares o eventos).</p>
 
+<p><b>Políticas de admisión de mascotas.</b> La <a href="#AdditionalInformation">Información adicional</a> de una entidad turística puede incluir una <a href="#PetAdmissionPolicy">Política de admisión de mascotas</a> (<a href="#petAdmissionPolicy">política de admisión de mascotas</a>), que establece el criterio de permisión o restricción para el ingreso de mascotas a ciertos lugares. Entre otros aspectos, permite indicar la <a href="#species">especie</a> admitida, los <a href="#compulsoryZoosanitaryProduct">productos zoosanitarios obligatorios</a>, la <a href="#minimumPetAge">edad mínima de la mascota</a>, el <a href="#petWeightLimitation">límite de peso de la mascota</a>, las <a href="#disallowedDogBreeds">razas de perros no admitidas</a>, si se <a href="#muzzleWearRequired">exige uso de bozal</a>, si se <a href="#microchipIdentificationRequired">requiere identificación con microchip</a> o si se <a href="#passportOrAnimalHealthCertificatedRequired">requiere pasaporte o certificado zoosanitario</a>, el número de mascotas permitidas (<a href="#numberOfPetsAllowedPerPerson">por persona</a>, <a href="#numberOfPetsAllowedPerService">por servicio</a> o <a href="#numberOfPetsAllowedPerEstablishment">por establecimiento</a>) y el <a href="#petAdmissionFee">suplemento por admisión de la mascota</a>. Esta política se especializa en dos clases:</p>
 <ul>
-<li>Propiedades relacionadas con sus descripciones más detalladas o recursos multimedia adicionales (hasDescription, hasAdditionalInformation, hasMultimedia).<br></li>
-<li>Propiedades relacionadas con certificaciones, puntuaciones y distintivos de las entidades (hasAcknowledgement).<br></li>
-<li>Propiedades relacionadas con datos de contacto y de redes sociales (hasContactPoint, hasBookingChannel, hasSocialMediaProfile).<br></li>
-<li>Propiedades relacionadas con localización y disponibilidad (hasLocation, hasOpeningHours).<br></li>
-<li>Propiedades relacionadas con sus precios (hasPriceInformation).<br></li>
+<li>La <a href="#PetAccommodationPolicy">Política de alojamiento con mascotas</a>, para las empresas que ofrecen alojamiento, que añade información sobre las <a href="#allowedPetFreeRoamingAreas">zonas permitidas para mascotas en libertad</a>, las <a href="#allowedPetAreasOnANonStrechtableLeash">zonas permitidas para mascotas con correa no extensible</a>, las <a href="#notPetFriendlyAreas">zonas no habilitadas para mascotas</a> y el <a href="#petAdmissionDeposit">depósito de garantía por admisión de la mascota</a>.</li>
+<li>La <a href="#PetTransportPolicy">Política de transporte con mascotas</a>, para las empresas de transporte de viajeros, que añade información sobre el <a href="#travelContainerType">tipo de contenedor de viaje</a> y sus <a href="#travelContainerSize">dimensiones</a>, el <a href="#numberOfPetsAllowedPerTravelContainer">número de mascotas por contenedor de viaje</a>, el <a href="#minimumBookingTime">tiempo mínimo de reserva</a> y si <a href="#brachycephalicPetsAllowed">admite mascotas braquicéfalos</a> o <a href="#petsInHeatAllowed">admite mascotas en celo</a>.</li>
 </ul>
 
-<p>Todas estas propiedades tienen como rango un concepto específico para cada una de ellas, con sus propiedades correspondientes.</p>
+<p><b>Pregunta frecuente.</b> La <a href="#AdditionalInformation">Información adicional</a> también puede incluir una o varias <a href="#FrequentlyAskedQuestion">Preguntas frecuentes</a> (<a href="#frequentlyAskedQuestion">pregunta frecuente</a>), que recopilan y aclaran las dudas más habituales planteadas por los usuarios. Cada una tiene exactamente una <a href="#question">pregunta</a> y una <a href="#answer">respuesta</a>.</p>
 
-<p>A continuación se ofrecerán más detalles sobre algunos de estos conceptos (Organización, Servicio turístico y Recurso turístico) y sus jerarquías, así como ejemplos en RDF asociados a una organización, un servicio turístico y un recurso turístico imaginarios.</p>
--->
+<p><b>Palabra clave.</b> Muchas de las clases principales (eventos, recursos turísticos, rutas, propuestas especiales, destinos, intermediarios, instalaciones y servicios turísticos) pueden tener asociadas una o varias <a href="#Keyword">Palabras clave</a> (<a href="#hasKeyword">tiene palabra clave</a>), utilizadas para describirlas y facilitar su búsqueda. Cada palabra clave tiene exactamente un <a href="#name">nombre</a>.</p>
 
-<!--<p>Comenzando con las organizaciones, estas están clasificadas, tal y como se muestra en la figura 2, en siete clases principales: organizaciones que ofrecen servicios de <a href="#Accommodation">Alojamiento</a>, <a href="#PassengerTransportCompany">Compañías de transporte de pasajeros</a>, organizaciones que ofrecen <a href="#RestaurantService">Servicios de restauración</a>, <a href="#TourGuide">Guías turísticos</a>, <a href="#TouristIntermediary">Intermediarios turísticos</a> y <a href="#EventOrganisationCompany">Empresas de organización de eventos</a> y <a href="#ComplementaryActivitiesCompany">Empresas de actividades complementarias</a>. Tanto las compañías de transporte de pasajeros como los intermediarios turísticos están subclasificados en otros conceptos, como también se puede ver en la figura 2.</p>  
-
-<p><center><img src="images/fig2-Organisation.png"/><figcaption>Figura 2. Clasificación de Organizaciones.</figcaption></center></p>-->
-
-<!--<p>A continuación se muestra un ejemplo en RDF, usando la notación Turtle, que describe a una empresa <a href="#BusOperator">operadora de autobuses</a>, que ofrece como servicio adicional la posibilidad de llevar equipaje adicional. La empresa está localizada en el municipio de Galapagar, en Madrid, tiene una certificación UNE 170001, varios perfiles en redes sociales, y un canal de reservas online. El resto de propiedades aplicables a una organización como esta se rellenarían de manera similar.</p>
-
-<pre><textarea style="resize:none" readonly id="code1" name="code" rows="25" cols="100">
-@prefix ex: &lt;http://example.org/recurso/&gt; .
-@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
-@prefix estur-busoperatorservice: &lt;https://ontologia.segittur.es/turismo/kos/busoperatorservice/&gt; .
-
-ex:OperadorBus1 a estur:BusOperator ;
-  dct:identifier "OperadorBus1" ;
-  rdfs:label "Operador de Autobuses 1" ;
-  estur:offersAdditionalBusOperatorService estur-busoperatorservice:AdditionalLuggage ;
-  estur:hasLocation ex:OperadorBus1Location ;
-  estur:hasAcknowledgement ex:certifUNE170001 ;
-  estur:hasSocialMediaProfile ex:OperadorBus1SocialMediaProfile1 ;
-  estur:hasSocialMediaProfile ex:OperadorBus1SocialMediaProfile2 ;
-  estur:hasBookingChannel ex:OperadorBus1Web .
-
-ex:certifUNE170001 a estur:Certification ;
-  rdfs:label "Certificación UNE 170001".
-  
-ex:OperadorBus1SocialMediaProfile1 a estur:SocialMediaProfile ;
-  rdfs:label "Perfil de Instagram del operador de autobús 1" ;
-  estur:socialMediaUser "operadorbus1-galapagar" ;
-  estur:socialMediaPlatform estur-socialmediaplatform:Instagram .
-
-ex:OperadorBus1SocialMediaProfile2 a estur:SocialMediaProfile ;
-  rdfs:label "Perfil de Facebook del operador de autobús 1" ;
-  estur:socialMediaUser "operadorbus1-galapag" ;
-  estur:socialMediaPlatform estur-socialmediaplatform:Facebook .
-
-ex:OperadorBus1Web a estur:BookingChannel ;
-  rdfs:label "Canales de contratación del operador de autobús 1" ;
-  estur:url "https://example.org/BusOperator1/compra" .
-</textarea></pre>
-    <script>
-      var editor1 = CodeMirror.fromTextArea(document.getElementById("code1"), {
-        mode: "text/turtle",
-        matchBrackets: true
-      });
- </script>
- 
-
-<p>En este contexto, también se destaca el uso de la clase <a href="#Location">Location</a> para describir la localización de cualquier recurso, indicando no sólo sus propiedades relacionadas con la dirección postal, sino también su geometría, utilizando el estándar <a href="http://www.opengis.net/ont/geosparql" target="_blank">GeoSPARQL</a>. El modelo conceptual que corresponde a esta clase se muestra en la figura 3, y a continuación se incluye un ejemplo de su uso, que completa el ejemplo anterior.</p>
-
-<p><center><img src="images/fig3-Location.png"/><figcaption>
-Figura 3. Modelo conceptual de la clase Location</figcaption></center></p>
-
-<pre><textarea style="resize:none" readonly id="code2" name="code" rows="25" cols="100">
-@prefix geosparql: &lt;http://www.opengis.net/ont/geosparql#&gt; .
-@prefix geo: &lt;http://www.w3.org/2003/01/geo/wgs84_pos#&gt; .
-
-ex:OperadorBus1Location a estur:Location ;
-  rdfs:label "Localización del operador de autobuses 1" ;
-  estur:streetAddress "C/ Ejemplo, 1" ;
-  estur:city "Galapagar" ;
-  estur:autonomousCommunity "Madrid" ;
-  estur:country "España" ;
-  geosparql:hasGeometry ex:OperadorBus1LocationGeometry .
-  
-ex:OperadorBus1LocationGeometry a geosparql:Geometry, geo:Point ;
-  rdfs:label "Posición geográfica de la sede del operador de autobuses 1" ;
-  geo:lat "40.574807"^^xsd:double ;
-  geo:long "-4.007874"^^xsd:double .
-</textarea></pre>
-    <script>
-      var editor2 = CodeMirror.fromTextArea(document.getElementById("code2"), {
-        mode: "text/turtle",
-        matchBrackets: true
-      });
- </script>
-
-<p>Con respecto a los <a href="#TourismService">Servicios Turísticos</a>, estos se clasifican, tal y como se muestra en la figura 4, como <a href="#DestinationExperience">Experiencias de Destino Turístico</a>, que a su vez pueden ser <a href="#SingularExperience">Experiencias Singulares</a>, <a href="#AgritourismExperience">Experiencias agroturísticas</a>, <a href="#HolidayPackage">Paquetes de Vacaciones</a> y <a href="Tour">Visitas Guiadas</a></p>
-
-<p><center><img src="images/fig4-TourismService.png"/><figcaption>Figura 4. Clasificación de Servicios Turísticos.</figcaption></center></p>
-
-<p>A continuación se muestra un ejemplo en RDF, usando la notación Turtle, que describe un tipo de servicio de alojamiento (de acuerdo con el modelo que presenta la figura 4 para alojamientos), específicamente un hotel de tres estrellas de precio medio, con 98 habitaciones y una capacidad máxima para 258 clientes. El hotel está localizado en Mérida y ofrece algunos servicios adicionales (restaurante y piscina), así como cuatro opciones de alojamiento (sólo alojamiento, alojamiento y desayuno, media pensión y pensión completa). Se omiten los prefijos que ya han sido utilizados con anterioridad en otros ejemplos. Como en el caso anterior, otras propiedades aplicables se incluirían de manera similar a las utilizadas como ejemplo.</p>
-
-<p><center><img src="images/fig5-Accommodation.png"/><figcaption>Figura 4. Modelo conceptual de los Establecimientos alojativos.</figcaption></center></p>
-
-<pre><textarea style="resize:none" readonly id="code3" name="code" rows="25" cols="100">
-@prefix estur-priceclass: &lt;https://ontologia.segittur.es/turismo/kos/priceclass/&gt; .
-@prefix estur-accommodationservice: &lt;https://ontologia.segittur.es/turismo/kos/accommodationservice/&gt; .
-@prefix estur-accommodationratetype: &lt;https://ontologia.segittur.es/turismo/kos/accomodationratetype/&gt; .
-
-ex:Hotel1 a estur:Hotel ;
-  rdfs:label "Hotel 1" ;
-  estur:numberOfBeds "258"^^xsd:int ;
-  estur:numberOfAccommodationUnits "98"^^xsd:int ;
-  estur:checkinHours "15:00" ;
-  estur:checkoutHours "12:00" ;
-  estur:autonomousCheckIn "true"^^xsd:boolean ;
-  estur:accommodationRating ex:Hotel1Stars ;
-  estur:hasPriceClass estur-priceclass:MidRange ;
-  estur:offersAdditionalAccommodationService estur-accommodationservice:Restaurant ;
-  estur:offersAdditionalAccommodationService estur-accommodationservice:Pool ;
-  estur:offersAccommodationRateType estur-accommodationratetype:Accommodation ;
-  estur:offersAccommodationRateType estur-accommodationratetype:Breakfast ;
-  estur:offersAccommodationRateType estur-accommodationratetype:HalfBoard ;
-  estur:offersAccommodationRateType estur-accommodationratetype:FullBoard ;  
-  estur:hasLocation ex:Hotel11Location ;
-  estur:hasBookingChannel ex:Hotel1Web. 
-
-ex:Hotel1Stars a estur:Rating ;
-  estur:ratingValue "stars" ;
-  estur:ratingUnit "3".
+<h3>3.4. Visibilidad de recursos</h3>
+<p>En esta sección se describe la parte del modelo que se utiliza para la representación de datos relacionados con la visibilidad de los recursos según distintos criterios de ordenación (para evitar problemas de estacionalización, centralización, etc.).</p> 
     
-estur:Hotel11Location a estur:Location ;
-  rdfs:label "Localización del hotel 1" ;
-  estur:streetAddress "C/ Ejemplo, 2" ;
-  estur:city "Mérida" ;
-  estur:autonomousCommunity "Extremadura" ;
-  estur:country "España".
-
-ex:Hotel1Web a estur:BookingChannel ;
-  rdfs:label "Canales de contratación del hotel 1" ;
-  estur:url "https://example.org/Hotel1/compra" ;
-  estur:url "https://example.org/CentralReservas1/".
-</textarea></pre>
-    <script>
-      var editor3 = CodeMirror.fromTextArea(document.getElementById("code3"), {
-        mode: "text/turtle",
-        matchBrackets: true
-      });
- </script>
-        
-<p>Con respecto a los <a href="#Place">Lugares</a>, estos se organizan en siete grandes grupos (tal y como se presenta en la figura 6): <a href="#TourismDestination">Destinos turísticos</a>,<a href="#TourismOrRelatedFacility">Instalaciones turísticas  vinculadas</a>, <a href="#HistoricalAndCulturalResource">Recursos históricos y culturales</a>, <a href="#NaturalResource">Recursos Naturales</a>, <a href="#Route">Rutas</a>, <a href="#PublicService">Servicios Públicos</a> e <a href="#TransportInfrastructure">Infraestructuras de transportes</a>. Cada una de estas clases se divide en otras subclases. </p>
+<p>La clase <a href="#Visibility">Visibilidad</a> es la que define criterios de visibilidad para cualquier entidad, que se pueden especificar mediante la relación <a href="#isVisible">es visible</a>. Esta clase tiene dos propiedades y una relación, que están fuertemente relacionadas: <a href="#visibilityCriteria">criterio de visibilidad</a> es una propiedad que apunta a una lista normalizada de valores, que pueden tomar los valores desaturación, desestacionalización, decentralización u otro. Si toma el valor otro, entonces la propiedad <a href="#additionalVisibilityCriteria">criterio adicional de visibilidad</a> especificará el criterio a utilizar, que no es ninguno de los tres primeros. En cualquier caso, el valor de la propiedad <a href="#visibilityLevel">nivel de visibilidad</a>, que es un valor entero entre 0 y 10, determinará el nivel de visibilidad de acuerdo con ese criterio, de la lista de valores predeterminada o del criterio especial descrito en el caso de otro.</p>
     
-<p>Por ejemplo, las <a href="#TourismOrRelatedFacility">Instalaciones turísticas o vinculadas</a> se dividen en <a href="#AgrotourismFacility">Instalaciones Agroturísticas</a>, <a href="#AccommodationEstablishment">Establecimientos alojativos</a>, <a href="#FoodEstablishment">Establecimientos de restauración</a>,  <a href="#Educational Facility">Instalaciones Educativas</a>, <a href="#EventAttendanceFacility">Instalaciones para Eventos</a>, <a href="#HealthAndWellnessFacility">Instalaciones de Salud y Bienestar</a>, <a href="#LeisureAndCultureFacility">Instalaciones de Ocio y Cultura</a>, <a href="#PartyAndEntertainmentFacility">Instalaciones para Fiestas y Entretenimiento</a>, <a href="#SportFacility">Instalaciones Deportivas</a> y <a href="#LocalBusiness">Negocios Locales</a>.</p>
-
-<p><center><img src="images/fig6-Place.png"/><figcaption>Figura 6. Clasificación de Lugares.</figcaption></center></p>
-
-<p>A continuación se muestra un ejemplo en RDF, usando la notación Turtle, que describe un recurso turístico, específicamente un <a href="#CongressCentre">Centro de Congresos</a> situado en Málaga, con capacidad para 2000 personas, gestionado por una agencia de eventos, con varios perfiles de redes sociales, dos tipos de horarios de apertura durante el año 2025 (en días de diario y de fin de semana), con servicio de guardarropa, con acceso para personas de movilidad reducida, organización de eventos y parking.</p>
-
-<pre><textarea style="resize:none" readonly id="code4" name="code" rows="25" cols="100">
-@prefix estur-eventattendanceservice: &lt;https://ontologia.segittur.es/turismo/kos/eventattendanceservice/&gt; .
-@prefix estur-touristorrelatedfacilityservice: &lt;https://ontologia.segittur.es/turismo/kos/touristorrelatedfacilityservice/&gt; .
-
-ex:CongressCentre1 a estur:CongressCentre ;
-  rdfs:label "Centro de congresos 1" ;
-  estur:hasLocation ex:CongressCentre1Location ;  
-  estur:capacity "2000"^^xsd:int ;
-  estur:managementEntity "Agencia de eventos 1" ;
-  estur:hasSocialMediaProfile ex:CongressCentre1SocialMediaProfile ;
-  estur:hasOpeningHours ex:CongressCentre1OpeningHoursWeekday ;
-  estur:hasOpeningHours ex:CongressCentre1OpeningHoursWeekend ;
-  estur:offersAdditionalEventAttendanceService estur-eventattendanceservice:CloakRoom ;
-  estur:offersAdditionalTouristOrRelatedFacility estur-touristorrelatedfacilityservice:AccessForDisabled ; 
-  estur:offersAdditionalTouristOrRelatedFacility estur-touristorrelatedfacilityservice:Event ;
-  estur:offersAdditionalTouristOrRelatedFacility estur-touristorrelatedfacilityservice:ParkingFacility .
-  
-ex:CongressCentre1Location a estur:Location ;
-  rdfs:label "Localización del centro de congresos 1" ;
-  estur:streetAddress "C/ Ejemplo, 3" ;
-  estur:city "Málaga" ;
-  estur:autonomousCommunity "Andalucía" ;
-  estur:country "España".
-
-ex:CongressCentre1SocialMediaProfile a estur:SocialMediaProfile ;
-  rdfs:label "Perfiles de redes sociales del centro de congresos 1" ;
-  estur:instagram "centrocongresos1" ;
-  estur:youtube "centrocongresos1" .
-
-ex:CongressCentre1OpeningHoursWeekday a estur:OpeningHours ;
-  rdfs:label "Horarios de apertura en días de diario del Centro de Congresos 1" ;
-  estur:validFrom "2025-01-01"^^xsd:date ;
-  estur:validTo "2025-12-31"^^xsd:date ;
-  estur:opensAt "09:00" ;
-  estur:closesAt "20:00" ;
-  estur:dayOfTheWeek estur:monday, estur:tuesday, estur:wednesday, estur:thursday, estur:friday .
-
-ex:CongressCentre1OpeningHoursWeekend a estur:OpeningHours ;
-  rdfs:label "Horarios de apertura en días de fin de semana del Centro de Congresos 1" ;
-  estur:validFrom "2025-01-01"^^xsd:date ;
-  estur:validTo "2025-12-31"^^xsd:date ;
-  estur:opensAt "10:00" ;
-  estur:closesAt "22:00" ;
-  estur:dayOfTheWeek estur:saturday, estur:sunday .
-</textarea></pre>
-    <script>
-      var editor4 = CodeMirror.fromTextArea(document.getElementById("code4"), {
-        mode: "text/turtle",
-        matchBrackets: true
-      });
- </script>
+<h3>3.5. Propiedades de anotación (para desarrolladores)</h3>    
     
-<p>A continuación se presentan algunos ejemplos adicionales de conceptos que tienen también relevancia en esta ontología.</p> 
+<p>En esta sección se describen algunas propiedades de anotación que han sido añadidas en la ontología para representar aspectos específicos necesarios para su uso, tales como la organización de la presentación de propiedades y relaciones en formularios, la generación de tooltips, etc. Estas propiedades no son relevantes para los usuarios que deseen generar datos relacionados con esta ontología, sino sólo para desarrolladores.</p> 
+    
+<p>La propiedad <a href="#https://ontologia.segittur.es/turismo/def/annot#visibleResource">recurso visible</a> se utiliza para determinar si una clase o propiedad será visible en los formularios de introducción de datos que se utilizarán en las aplicaciones principales de uso de la ontología.</p>
 
-<p>Se comienza con la clase <a href="#Event">Evento</a>, cuyas propiedades y relaciones principales con otros conceptos y tesauros se muestran en la figura 7. Los eventos pueden ser organizados por <a href="#TourismOrganisation">Organizaciones turísticas</a> o <a href="#TourismDestination">Destinos turísticos</a>. Tienen una serie de propiedades aplicables, como el tipo de evento o servicios adicionales que se ofrecen, si se trata de un evento al aire libre o no, el aforo máximo, y las fechas en las que está disponible. Asimismo, los eventos tienen una <a href="#Schedule">programación</a> y una <a href="#Agenda">agenda</a>. Todo esto se une a las propiedades ya indicadas para entidades turísticas.</p>
-<!--<p>A continuación se muestra un ejemplo de un evento musical (un concierto) que se celebra en dos días consecutivos, y que ofrece como servicio adicional el uso de taquillas. Este evento está relacionado (contenido) en otro evento (en una semana cultural) y se celebra en el centro de congresos CongressCentre1, ya utilizado como ejemplo anteriormente.</p>
-
-<p><center><img src="images/fig7-Event.png"/><figcaption>Figura 7. Modelo conceptual de los Eventos.</figcaption></center></p>
-
-<pre><textarea style="resize:none" readonly id="code5" name="code" rows="25" cols="100">
-@prefix estur-event: &lt;https://ontologia.segittur.es/turismo/kos/event/&gt; .
-@prefix estur-eventservice: &lt;https://ontologia.segittur.es/turismo/kos/eventservice/&gt; .
-
-ex:Event1 a estur:Event ;
-  rdfs:label "Evento 1" ;
-  estur:performer "Music band 1" ;
-  estur:outdoorEvent "false"^^xsd:boolean ;
-  estur:maximumAttendeeCapacity "1500"^^xsd:int ;
-  estur:availabilityStarts "2024-12-07"^^xsd:date ;
-  estur:availabilityEnds "2025-01-31"^^xsd:date ;
-  estur:subEvent ex:Event1Session1, ex:Event1Session2 ;
-  estur:eventType estur-event:Music ;
-  estur:offersAdditionalEventService estur-eventservice:Lockers ;
-  estur:containedIn ex:Event2 ;
-  estur:offeredBy ex:CongressCentre1 .
-  
-ex:Event2 a estur:Event ;
-  rdfs:label "Evento 2 - semana cultural" .
-  
-ex:Event1Session1 a estur:Event ;
-  rdfs:label "Sesión 1 del Evento 1" ;
-  estur:eventDate "2025-03-24"^^xsd:date ;
-  estur:startsAt "20:30" ;
-  estur:endsAt "22:30" .
-
-ex:Event1Session1 a estur:Event ;
-  rdfs:label "Sesión 2 del Evento 1" ;
-  estur:eventDate "2025-03-25"^^xsd:date ;
-  estur:startsAt "20:30" ;
-  estur:endsAt "22:30" .
-</textarea></pre>
-    <script>
-      var editor5 = CodeMirror.fromTextArea(document.getElementById("code5"), {
-        mode: "text/turtle",
-        matchBrackets: true
-      });
- </script>
--->    
+<p>La propiedad <a href="#https://ontologia.segittur.es/turismo/def/annot#tooltip">tooltip</a> se utiliza para proporcionar información adicional sobre el uso una clase o propiedad, que pueda ser mostrada en herramientas.</p>
+    
+<p>Las propiedades <a href="#https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory">categoría para el orden de presentación</a> y <a href="#https://ontologia.segittur.es/turismo/def/annot#orderInCategory">orden en la categoría</a> para el orden de presentación se utilizan de manera conjunta. Su rol es el de determinar la pestaña en la que una propiedad se presentará cuando se creen los formularios de introducción y visualización de datos que se utilizarán en las aplicaciones principales de uso de la ontología. Sus valores permitidos serán generalInfo, location, multimedia, contact, acknowledgement, other. En el caso de que no sea other, entonces se puede rellenar el valor de la propiedad <a href="#https://ontologia.segittur.es/turismo/def/annot#orderInCategory">orden en la categoría</a> para especificar el orden en el que aparecerá en esa pestaña (por ejemplo, el orden de una propiedad en la pestaña de multimedia).</p>
+    
+<p>Finalmente, existen dos propiedades que se han definido, pero cuyo uso aún no ha sido establecido completamente, como <a href="#https://ontologia.segittur.es/turismo/def/annot#publicationStatus">estado de publicación</a> y <a href="#https://ontologia.segittur.es/turismo/def/annot#version">versión</a>. Ambas se refieren a la publicación de un item dentro de cualquier grafo de conocimientos.</p>
 
 </span>
 

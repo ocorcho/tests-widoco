@@ -69,7 +69,7 @@
             <!-- 
       SELECT DISTINCT ?skosConcept ?label_en ?label_es WHERE
       {
-      ?skosConcept skos:inScheme <https://ontologia.segittur.es/turismo/kos/AccommodationRate> .
+      ?skosConcept skos:inScheme <https://ontologia.segittur.es/turismo/kos/AccommodationRateType> .
       ?skosConcept skos:label ?label_en .
       FILTER(lang(?label_en) = "en") .
       ?skosConcept skos:label ?label_es .
@@ -98,8 +98,13 @@
             <td><a href="./skos-AdditionalEducationalFacilityService.ttl" target="_blank">skos-AdditionalEducationalFacilityService.ttl</a></td>
           </tr>
           <tr>
-            <td>skos-AdditionalEventAttendanceService</td>
-            <td><a href="./skos-AdditionalEventAttendanceService.ttl" target="_blank">skos-AdditionalEventAttendanceService.ttl</a></td>
+            <td>skos-AdditionalEventAttendanceFacilityService</td>
+            <td><a href="./skos-AdditionalEventAttendanceFacilityService.ttl" target="_blank">skos-AdditionalEventAttendanceFacilityService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-AdditionalEventService</td>
+            <td><a href="./skos-AdditionalEventService.ttl" target="_blank">skos-AdditionalEventService.ttl</a>
+            </td>
           </tr>
           <tr>
             <td>skos-AdditionalFoodEstablishmentService</td>
@@ -206,12 +211,8 @@
             <td><a href="./skos-CertificationType.ttl" target="_blank">skos-CertificationType.ttl</a></td>
           </tr>
           <tr>
-            <td>skos-CivicBuildingType</td>
-            <td><a href="./skos-CivicBuildingType.ttl" target="_blank">skos-CivicBuildingType.ttl</a></td>
-          </tr>
-          <tr>
-            <td>skos-CompulsorySanitaryProduct</td>
-            <td><a href="./skos-CompulsorySanitaryProduct.ttl" target="_blank">skos-CompulsorySanitaryProduct.ttl</a></td>
+            <td>skos-CompulsoryZoosanitaryProduct</td>
+            <td><a href="./skos-CompulsoryZoosanitaryProduct.ttl" target="_blank">skos-CompulsoryZoosanitaryProduct.ttl</a></td>
           </tr>
           <tr>
             <td>skos-CuisineType</td>
@@ -230,13 +231,12 @@
             <td><a href="./skos-EventType.ttl" target="_blank">skos-EventType.ttl</a></td>
           </tr>
           <tr>
-            <td>skos-EventService</td>
-            <td><a href="./skos-EventService.ttl" target="_blank">skos-EventService.ttl</a>
-            </td>
+            <td>skos-FoodEstablishmentRatingSystem</td>
+            <td><a href="./skos-FoodEstablishmentRatingSystem.ttl" target="_blank">skos-FoodEstablishmentRatingSystem.ttl</a></td>
           </tr>
           <tr>
-            <td>skos-HandiCraftsType</td>
-            <td><a href="./skos-HandiCraftsType.ttl" target="_blank">skos-HandiCraftsType.ttl</a>
+            <td>skos-HandicraftsType</td>
+            <td><a href="./skos-HandicraftsType.ttl" target="_blank">skos-HandicraftsType.ttl</a>
             </td>
           </tr>
           <tr>
@@ -246,6 +246,10 @@
           <tr>
             <td>skos-LakeService</td>
             <td><a href="./skos-LakeService.ttl" target="_blank">skos-LakeService.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-Language</td>
+            <td><a href="./skos-Language.ttl" target="_blank">skos-Language.ttl</a></td>
           </tr>
           <tr>
             <td>skos-LocomotionMode</td>
@@ -276,20 +280,20 @@
             <td><a href="./skos-RiverService.ttl" target="_blank">skos-RiverService.ttl</a></td>
           </tr>
           <tr>
-            <td>skos-SocialMediaPlatform</td>
-            <td><a href="./skos-SocialMediaPlatform.ttl" target="_blank">skos-SocialMediaPlatform.ttl</a></td>
-          </tr>
-          <tr>
             <td>skos-SingularTreeType</td>
             <td><a href="./skos-SingularTreeType.ttl" target="_blank">skos-SingularTreeType.ttl</a></td>
           </tr>
           <tr>
-            <td>skos-SportsCentrePremise</td>
-            <td><a href="./skos-SportsCentrePremise.ttl" target="_blank">skos-SportsCentrePremise.ttl</a></td>
+            <td>skos-SocialMediaPlatform</td>
+            <td><a href="./skos-SocialMediaPlatform.ttl" target="_blank">skos-SocialMediaPlatform.ttl</a></td>
           </tr>
           <tr>
             <td>skos-Species</td>
             <td><a href="./skos-Species.ttl" target="_blank">skos-Species.ttl</a></td>
+          </tr>
+          <tr>
+            <td>skos-SportsCentrePremise</td>
+            <td><a href="./skos-SportsCentrePremise.ttl" target="_blank">skos-SportsCentrePremise.ttl</a></td>
           </tr>
           <tr>
             <td>skos-StationType</td>
@@ -333,7 +337,7 @@
           </tr>
           <tr>
             <td>skos-VehicleExperienceType</td>
-            <td><a href="./skos-VehicleExperienceTypeType.ttl" target="_blank">skos-VehicleExperienceType.ttl</a></td>
+            <td><a href="./skos-VehicleExperienceType.ttl" target="_blank">skos-VehicleExperienceType.ttl</a></td>
           </tr>
           <tr>
             <td>skos-VehicleType</td>
@@ -347,7 +351,7 @@
         </table>
 
     </span>
-          <span>
+<!--          <span>
       Asimismo, se reutilizan algunas listas de conceptos externas, como se muestra en la siguiente tabla.
 
     <table>
@@ -366,7 +370,7 @@
           </tr>
         </tbody>
     </table>
-    </span>
+    </span> -->
 
     <div id="changelog"></div>
     <div id="acknowledgements">

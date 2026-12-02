@@ -18,14 +18,26 @@
 
 estur-kos:AccommodationRatingSystem a skos:ConceptScheme ; 
     dct:issued "2026-01-24"^^xsd:date ;
-    dct:modified "2026-01-24"^^xsd:date ;
+    dct:modified "2026-11-27"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
+    rdfs:comment "Aquest esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca ;
+    rdfs:comment "Este esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca-valencia ;
+    rdfs:comment "Este esquema de conceptos pertence ao conxunto de tesauros SKOS empregados pola ontoloxía de turismo de SEGITTUR."@gl ;
+    rdfs:comment "Kontzeptu-eskema hau SEGITTURen turismo-ontologiak erabiltzen dituen SKOS tesauroen multzokoa da."@eu ;
     rdfs:label "Accommodation rating system"@en ;
     rdfs:label "Sistema de clasificación de alojamientos"@es ;
+    rdfs:label "Sistema de classificació d'allotjaments"@ca ;
+    rdfs:label "Sistema de classificació d'allotjaments"@ca-valencia ;
+    rdfs:label "Sistema de clasificación de aloxamentos"@gl ;
+    rdfs:label "Ostatuak sailkatzeko sistema"@eu ;
     dct:title "Concept scheme grouping accommodation rating systems"@en ;
-    dct:title "Esquema de conceptos agrupando sistemas de clasificación de alojamientos"@es .
+    dct:title "Esquema de conceptos agrupando sistemas de clasificación de alojamientos"@es ;
+    dct:title "Esquema de conceptes que agrupa sistemes de classificació d'allotjaments"@ca ;
+    dct:title "Esquema de conceptes que agrupa sistemes de classificació d'allotjaments"@ca-valencia ;
+    dct:title "Esquema de conceptos que agrupa sistemas de clasificación de aloxamentos"@gl ;
+    dct:title "Ostatuak sailkatzeko sistemak biltzen dituen kontzeptu-eskema"@eu .
 
 #################################################################
 #
@@ -36,69 +48,284 @@ estur-kos:AccommodationRatingSystem a skos:ConceptScheme ;
 estur-accommodationratingsystem:Stars a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:prefLabel "Stars"@en ;
-  skos:prefLabel "Estrellas"@es .
+  skos:prefLabel "Estrellas"@es ;
+  skos:prefLabel "Estrelles"@ca ;
+  skos:prefLabel "Estrelles"@ca-valencia ;
+  skos:prefLabel "Estrelas"@gl ;
+  skos:prefLabel "Izarrak"@eu .
 
 estur-accommodationratingsystem:OneStar a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Stars;
   skos:prefLabel "1 star"@en ;
-  skos:prefLabel "1 estrella"@es .
+  skos:prefLabel "1 estrella"@es ;
+  skos:prefLabel "1 estrella"@ca ;
+  skos:prefLabel "1 estrella"@ca-valencia ;
+  skos:prefLabel "1 estrela"@gl ;
+  skos:prefLabel "Izar 1"@eu .
 
 estur-accommodationratingsystem:TwoStars a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Stars;
   skos:prefLabel "2 stars"@en ;
-  skos:prefLabel "2 estrellas"@es .
+  skos:prefLabel "2 estrellas"@es ;
+  skos:prefLabel "2 estrelles"@ca ;
+  skos:prefLabel "2 estrelles"@ca-valencia ;
+  skos:prefLabel "2 estrelas"@gl ;
+  skos:prefLabel "2 izar"@eu .
 
 estur-accommodationratingsystem:ThreeStars a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Stars;
   skos:prefLabel "3 stars"@en ;
-  skos:prefLabel "3 estrellas"@es .
+  skos:prefLabel "3 estrellas"@es ;
+  skos:prefLabel "3 estrelles"@ca ;
+  skos:prefLabel "3 estrelles"@ca-valencia ;
+  skos:prefLabel "3 estrelas"@gl ;
+  skos:prefLabel "3 izar"@eu .
 
 estur-accommodationratingsystem:FourStars a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Stars;
   skos:prefLabel "4 stars"@en ;
-  skos:prefLabel "4 estrellas"@es .
+  skos:prefLabel "4 estrellas"@es ;
+  skos:prefLabel "4 estrelles"@ca ;
+  skos:prefLabel "4 estrelles"@ca-valencia ;
+  skos:prefLabel "4 estrelas"@gl ;
+  skos:prefLabel "4 izar"@eu .
 
 estur-accommodationratingsystem:FiveStars a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Stars;
   skos:prefLabel "5 stars"@en ;
-  skos:prefLabel "5 estrellas"@es .
+  skos:prefLabel "5 estrellas"@es ;
+  skos:prefLabel "5 estrelles"@ca ;
+  skos:prefLabel "5 estrelles"@ca-valencia ;
+  skos:prefLabel "5 estrelas"@gl ;
+  skos:prefLabel "5 izar"@eu .
 
 estur-accommodationratingsystem:Keys a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:prefLabel "Keys"@en ;
-  skos:prefLabel "Llaves"@es .
+  skos:prefLabel "Llaves"@es ;
+  skos:prefLabel "Claus"@ca ;
+  skos:prefLabel "Claus"@ca-valencia ;
+  skos:prefLabel "Chaves"@gl ;
+  skos:prefLabel "Giltzak"@eu .
 
 estur-accommodationratingsystem:OneKey a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Keys;
   skos:prefLabel "1 key"@en ;
-  skos:prefLabel "1 llave"@es .
+  skos:prefLabel "1 llave"@es ;
+  skos:prefLabel "1 clau"@ca ;
+  skos:prefLabel "1 clau"@ca-valencia ;
+  skos:prefLabel "1 chave"@gl ;
+  skos:prefLabel "Giltza 1"@eu .
 
 estur-accommodationratingsystem:TwoKeys a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Keys;
   skos:prefLabel "2 keys"@en ;
-  skos:prefLabel "2 llaves"@es .
+  skos:prefLabel "2 llaves"@es ;
+  skos:prefLabel "2 claus"@ca ;
+  skos:prefLabel "2 claus"@ca-valencia ;
+  skos:prefLabel "2 chaves"@gl ;
+  skos:prefLabel "2 giltza"@eu .
 
 estur-accommodationratingsystem:ThreeKeys a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Keys;
   skos:prefLabel "3 keys"@en ;
-  skos:prefLabel "3 llaves"@es .
+  skos:prefLabel "3 llaves"@es ;
+  skos:prefLabel "3 claus"@ca ;
+  skos:prefLabel "3 claus"@ca-valencia ;
+  skos:prefLabel "3 chaves"@gl ;
+  skos:prefLabel "3 giltza"@eu .
 
 estur-accommodationratingsystem:FourKeys a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Keys;
   skos:prefLabel "4 keys"@en ;
-  skos:prefLabel "4 llaves"@es .
+  skos:prefLabel "4 llaves"@es ;
+  skos:prefLabel "4 claus"@ca ;
+  skos:prefLabel "4 claus"@ca-valencia ;
+  skos:prefLabel "4 chaves"@gl ;
+  skos:prefLabel "4 giltza"@eu .
 
 estur-accommodationratingsystem:FiveKeys a skos:Concept;
   skos:inScheme estur-kos:AccommodationRatingSystem;
   skos:broader estur-accommodationratingsystem:Keys;
   skos:prefLabel "5 keys"@en ;
-  skos:prefLabel "5 llaves"@es .
+  skos:prefLabel "5 llaves"@es ;
+  skos:prefLabel "5 claus"@ca ;
+  skos:prefLabel "5 claus"@ca-valencia ;
+  skos:prefLabel "5 chaves"@gl ;
+  skos:prefLabel "5 giltza"@eu .
+
+estur-accommodationratingsystem:EarsOfWheat a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:prefLabel "Ears of wheat"@en ;
+  skos:prefLabel "Espigas"@es ;
+  skos:prefLabel "Claus"@ca ;
+  skos:prefLabel "Claus"@ca-valencia ;
+  skos:prefLabel "Chaves"@gl ;
+  skos:prefLabel "Giltzak"@eu .
+
+estur-accommodationratingsystem:OneEarOfWheat a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:EarsOfWheat;
+  skos:prefLabel "1 ear of wheat"@en ;
+  skos:prefLabel "1 espiga"@es ;
+  skos:prefLabel "1 espiga"@ca ;
+  skos:prefLabel "1 espiga"@ca-valencia ;
+  skos:prefLabel "1 espiga"@gl ;
+  skos:prefLabel "Galburu 1"@eu .
+
+estur-accommodationratingsystem:TwoEarsOfWheat a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:EarsOfWheat;
+  skos:prefLabel "2 ears of wheat"@en ;
+  skos:prefLabel "2 espigas"@es ;
+  skos:prefLabel "2 espigues"@ca ;
+  skos:prefLabel "2 espigues"@ca-valencia ;
+  skos:prefLabel "2 espigas"@gl ;
+  skos:prefLabel "2 galburu"@eu .
+
+estur-accommodationratingsystem:ThreeEarsOfWheat a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:EarsOfWheat;
+  skos:prefLabel "3 ears of wheat"@en ;
+  skos:prefLabel "3 espigas"@es ;
+  skos:prefLabel "3 espigues"@ca ;
+  skos:prefLabel "3 espigues"@ca-valencia ;
+  skos:prefLabel "3 espigas"@gl ;
+  skos:prefLabel "3 galburu"@eu .
+
+estur-accommodationratingsystem:FourEarsOfWheat a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:EarsOfWheat;
+  skos:prefLabel "4 ears of wheat"@en ;
+  skos:prefLabel "4 espigas"@es ;
+  skos:prefLabel "4 espigues"@ca ;
+  skos:prefLabel "4 espigues"@ca-valencia ;
+  skos:prefLabel "4 espigas"@gl ;
+  skos:prefLabel "4 galburu"@eu .
+
+estur-accommodationratingsystem:FiveEarsOfWheat a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:EarsOfWheat;
+  skos:prefLabel "5 ears of wheat"@en ;
+  skos:prefLabel "5 espigas"@es ;
+  skos:prefLabel "5 espigues"@ca ;
+  skos:prefLabel "5 espigues"@ca-valencia ;
+  skos:prefLabel "5 espigas"@gl ;
+  skos:prefLabel "5 galburu"@eu .
+
+estur-accommodationratingsystem:GreenStars a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:prefLabel "Green stars"@en ;
+  skos:prefLabel "Estrellas verdes"@es ;
+  skos:prefLabel "Estrelles verdes"@ca ;
+  skos:prefLabel "Estrelles verdes"@ca-valencia ;
+  skos:prefLabel "Estrelas verdes"@gl ;
+  skos:prefLabel "Izar berde"@eu .
+
+estur-accommodationratingsystem:OneGreenStar a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:GreenStars;
+  skos:prefLabel "1 green star"@en ;
+  skos:prefLabel "1 estrella verde"@es ;
+  skos:prefLabel "1 estrella verda"@ca ;
+  skos:prefLabel "1 estrella verda"@ca-valencia ;
+  skos:prefLabel "1 estrela verde"@gl ;
+  skos:prefLabel "Izar berde 1"@eu .
+
+estur-accommodationratingsystem:TwoGreenStars a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:GreenStars;
+  skos:prefLabel "2 green stars"@en ;
+  skos:prefLabel "2 estrellas verdes"@es ;
+  skos:prefLabel "2 estrelles verdes"@ca ;
+  skos:prefLabel "2 estrelles verdes"@ca-valencia ;
+  skos:prefLabel "2 estrelas verdes"@gl ;
+  skos:prefLabel "2 izar berde"@eu .
+
+estur-accommodationratingsystem:ThreeGreenStars a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:GreenStars;
+  skos:prefLabel "3 green stars"@en ;
+  skos:prefLabel "3 estrellas verdes"@es ;
+  skos:prefLabel "3 estrelles verdes"@ca ;
+  skos:prefLabel "3 estrelles verdes"@ca-valencia ;
+  skos:prefLabel "3 estrelas verdes"@gl ;
+  skos:prefLabel "3 izar berde"@eu .
+
+estur-accommodationratingsystem:FourGreenStars a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:GreenStars;
+  skos:prefLabel "4 green stars"@en ;
+  skos:prefLabel "4 estrellas verdes"@es ;
+  skos:prefLabel "4 estrelles verdes"@ca ;
+  skos:prefLabel "4 estrelles verdes"@ca-valencia ;
+  skos:prefLabel "4 estrelas verdes"@gl ;
+  skos:prefLabel "4 izar berde"@eu .
+
+estur-accommodationratingsystem:FiveGreenStars a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:GreenStars;
+  skos:prefLabel "5 green stars"@en ;
+  skos:prefLabel "5 estrellas verdes"@es ;
+  skos:prefLabel "5 estrelles verdes"@ca ;
+  skos:prefLabel "5 estrelles verdes"@ca-valencia ;
+  skos:prefLabel "5 estrelas verdes"@gl ;
+  skos:prefLabel "5 izar berde"@eu .
+
+estur-accommodationratingsystem:Tents a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:prefLabel "Tents"@en ;
+  skos:prefLabel "Tiendas"@es ;
+  skos:prefLabel "Tendes"@ca ;
+  skos:prefLabel "Tendes"@ca-valencia ;
+  skos:prefLabel "Tendas"@gl ;
+  skos:prefLabel "Kanpin-denda"@eu .
+
+estur-accommodationratingsystem:OneTent a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:Tents;
+  skos:prefLabel "1 tent"@en ;
+  skos:prefLabel "1 tienda"@es ;
+  skos:prefLabel "1 tenda"@ca ;
+  skos:prefLabel "1 tenda"@ca-valencia ;
+  skos:prefLabel "1 tenda"@gl ;
+  skos:prefLabel "Kanpin-denda 1"@eu .
+
+estur-accommodationratingsystem:TwoTents a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:Tents;
+  skos:prefLabel "2 tents"@en ;
+  skos:prefLabel "2 tiendas"@es ;
+  skos:prefLabel "2 tendes"@ca ;
+  skos:prefLabel "2 tendes"@ca-valencia ;
+  skos:prefLabel "2 tendas"@gl ;
+  skos:prefLabel "2 kanpin-denda"@eu .
+
+estur-accommodationratingsystem:ThreeTents a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:Tents;
+  skos:prefLabel "3 tents"@en ;
+  skos:prefLabel "3 tiendas"@es ;
+  skos:prefLabel "3 tendes"@ca ;
+  skos:prefLabel "3 tendes"@ca-valencia ;
+  skos:prefLabel "3 tendas"@gl ;
+  skos:prefLabel "3 kanpin-denda"@eu .
+
+estur-accommodationratingsystem:FourTents a skos:Concept;
+  skos:inScheme estur-kos:AccommodationRatingSystem;
+  skos:broader estur-accommodationratingsystem:Tents;
+  skos:prefLabel "4 tents"@en ;
+  skos:prefLabel "4 tiendas"@es ;
+  skos:prefLabel "4 tendes"@ca ;
+  skos:prefLabel "4 tendes"@ca-valencia ;
+  skos:prefLabel "4 tendas"@gl ;
+  skos:prefLabel "4 kanpin-denda"@eu .

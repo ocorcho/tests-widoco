@@ -1,0 +1,247 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix iso639: <http://id.loc.gov/vocabulary/iso639-2/>
+@prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
+
+@prefix estur-language: <https://ontologia.segittur.es/turismo/kos/Language/> .
+
+#################################################################
+#
+#    Concept Scheme
+#
+#################################################################
+
+estur-kos:Language a skos:ConceptScheme ; 
+    dct:issued "2026-11-27"^^xsd:date ;
+    dct:modified "2026-11-27"^^xsd:date ;
+    cc:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
+    rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
+    rdfs:comment "Aquest esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca ;
+    rdfs:comment "Este esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca-valencia ;
+    rdfs:comment "Este esquema de conceptos pertence ao conxunto de tesauros SKOS empregados pola ontoloxía de turismo de SEGITTUR."@gl ;
+    rdfs:comment "Kontzeptu-eskema hau SEGITTURen turismo-ontologiak erabiltzen dituen SKOS tesauroen multzokoa da."@eu ;
+    rdfs:label "Language"@en ;
+    rdfs:label "Idioma"@es ;
+    rdfs:label "Idioma"@ca ;
+    rdfs:label "Idioma"@ca-valencia ;
+    rdfs:label "Idioma"@gl ;
+    rdfs:label "Hizkuntza"@eu ;
+    dct:title "Concept scheme grouping languages"@en ;
+    dct:title "Esquema de conceptos agrupando idiomas"@es ;
+    dct:title "Esquema de conceptes que agrupa idiomes"@ca ;
+    dct:title "Esquema de conceptes que agrupa idiomes"@ca-valencia ;
+    dct:title "Esquema de conceptos que agrupa idiomas"@gl ;
+    dct:title "hizkuntzak biltzen dituen kontzeptu-eskema"@eu .
+
+#################################################################
+#
+#    Concepts
+#
+#################################################################
+
+estur-language:spa a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:spa ;
+  skos:prefLabel "Spanish"@en ;
+  skos:prefLabel "Español"@es ;
+  skos:prefLabel "Espanyol"@ca ;
+  skos:prefLabel "Espanyol"@ca-valencia ;
+  skos:prefLabel "Español"@gl ;
+  skos:prefLabel "Gaztelania"@eu .
+
+estur-language:cat a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:cat ;
+  skos:prefLabel "Catalan"@en ;
+  skos:prefLabel "Catalán"@es ;
+  skos:prefLabel "Català"@ca ;
+  skos:prefLabel "Català"@ca-valencia ;
+  skos:prefLabel "Catalán"@gl ;
+  skos:prefLabel "Katalana"@eu .
+
+estur-language:cat-valencia a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:cat ;
+  skos:prefLabel "Valencian"@en ;
+  skos:prefLabel "Valenciano"@es ;
+  skos:prefLabel "Valencià"@ca ;
+  skos:prefLabel "Valencià"@ca-valencia ;
+  skos:prefLabel "Valenciano"@gl ;
+  skos:prefLabel "Valentziera"@eu .
+
+estur-language:glg a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:glg ;
+  skos:prefLabel "Galician"@en ;
+  skos:prefLabel "Gallego"@es ;
+  skos:prefLabel "Gallec"@ca ;
+  skos:prefLabel "Gallec"@ca-valencia ;
+  skos:prefLabel "Galego"@gl ;
+  skos:prefLabel "Galiziera"@eu .
+
+estur-language:eus a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:eus ;
+  skos:prefLabel "Basque"@en ;
+  skos:prefLabel "Euskera"@es ;
+  skos:prefLabel "Basc"@ca ;
+  skos:prefLabel "Basc"@ca-valencia ;
+  skos:prefLabel "Éuscaro"@gl ;
+  skos:prefLabel "Euskara"@eu .
+
+estur-language:eng a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:eng ;
+  skos:prefLabel "English"@en ;
+  skos:prefLabel "Inglés"@es ;
+  skos:prefLabel "Anglès"@ca ;
+  skos:prefLabel "Anglés"@ca-valencia ;
+  skos:prefLabel "Inglés"@gl ;
+  skos:prefLabel "Ingelesa"@eu .
+
+estur-language:fra a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:fra ;
+  skos:prefLabel "French"@en ;
+  skos:prefLabel "Francés"@es ;
+  skos:prefLabel "Francès"@ca ;
+  skos:prefLabel "Francés"@ca-valencia ;
+  skos:prefLabel "Francés"@gl ;
+  skos:prefLabel "Frantsesa"@eu .
+
+estur-language:deu a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:deu ;
+  skos:prefLabel "German"@en ;
+  skos:prefLabel "Alemán"@es ;
+  skos:prefLabel "Alemany"@ca ;
+  skos:prefLabel "Alemany"@ca-valencia ;
+  skos:prefLabel "Alemán"@gl ;
+  skos:prefLabel "Alemana"@eu .
+
+estur-language:ita a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:ita ;
+  skos:prefLabel "Italian"@en ;
+  skos:prefLabel "Italiano"@es ;
+  skos:prefLabel "Italià"@ca ;
+  skos:prefLabel "Italià"@ca-valencia ;
+  skos:prefLabel "Italiano"@gl ;
+  skos:prefLabel "Italiera"@eu .
+
+estur-language:nld a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:nld ;
+  skos:prefLabel "Dutch"@en ;
+  skos:prefLabel "Neerlandés"@es ;
+  skos:prefLabel "Neerlandès"@ca ;
+  skos:prefLabel "Neerlandés"@ca-valencia ;
+  skos:prefLabel "Neerlandés"@gl ;
+  skos:prefLabel "Nederlandera"@eu .
+
+estur-language:por a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:por ;
+  skos:prefLabel "Portuguese"@en ;
+  skos:prefLabel "Portugués"@es ;
+  skos:prefLabel "Portuguès"@ca ;
+  skos:prefLabel "Portugués"@ca-valencia ;
+  skos:prefLabel "Portugués"@gl ;
+  skos:prefLabel "Portugesa"@eu .
+
+estur-language:pol a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:pol ;
+  skos:prefLabel "Polish"@en ;
+  skos:prefLabel "Polaco"@es ;
+  skos:prefLabel "Polonès"@ca ;
+  skos:prefLabel "Polonés"@ca-valencia ;
+  skos:prefLabel "Polaco"@gl ;
+  skos:prefLabel "Poloniera"@eu .
+
+estur-language:swe a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:swe ;
+  skos:prefLabel "Swedish"@en ;
+  skos:prefLabel "Sueco"@es ;
+  skos:prefLabel "Suec"@ca ;
+  skos:prefLabel "Suec"@ca-valencia ;
+  skos:prefLabel "Sueco"@gl ;
+  skos:prefLabel "Suediera"@eu .
+
+estur-language:nor a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:nor ;
+  skos:prefLabel "Norwegian"@en ;
+  skos:prefLabel "Noruego"@es ;
+  skos:prefLabel "Noruec"@ca ;
+  skos:prefLabel "Noruec"@ca-valencia ;
+  skos:prefLabel "Noruegués"@gl ;
+  skos:prefLabel "Norvegiera"@eu .
+
+estur-language:dan a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:dan ;
+  skos:prefLabel "Danish"@en ;
+  skos:prefLabel "Danés"@es ;
+  skos:prefLabel "Danès"@ca ;
+  skos:prefLabel "Danés"@ca-valencia ;
+  skos:prefLabel "Dinamarqués"@gl ;
+  skos:prefLabel "Daniera"@eu .
+
+estur-language:fin a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:fin ;
+  skos:prefLabel "Finnish"@en ;
+  skos:prefLabel "Finés"@es ;
+  skos:prefLabel "Finès"@ca ;
+  skos:prefLabel "Finés"@ca-valencia ;
+  skos:prefLabel "Finés"@gl ;
+  skos:prefLabel "Finlandiera"@eu .
+
+estur-language:zho a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:zho ;
+  skos:prefLabel "Chinese"@en ;
+  skos:prefLabel "Chino"@es ;
+  skos:prefLabel "Xinès"@ca ;
+  skos:prefLabel "Xinés"@ca-valencia ;
+  skos:prefLabel "Chinés"@gl ;
+  skos:prefLabel "Txinera"@eu .
+
+estur-language:ara a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:ara ;
+  skos:prefLabel "Arabic"@en ;
+  skos:prefLabel "Árabe"@es ;
+  skos:prefLabel "Àrab"@ca ;
+  skos:prefLabel "Àrab"@ca-valencia ;
+  skos:prefLabel "Árabe"@gl ;
+  skos:prefLabel "Arabiera"@eu .
+
+estur-language:rus a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:rus ;
+  skos:prefLabel "Russian"@en ;
+  skos:prefLabel "Ruso"@es ;
+  skos:prefLabel "Rus"@ca ;
+  skos:prefLabel "Rus"@ca-valencia ;
+  skos:prefLabel "Ruso"@gl ;
+  skos:prefLabel "Errusiera"@eu .
+
+estur-language:jpn a skos:Concept;
+  skos:inScheme estur-kos:Language;
+  skos:closeMatch iso639:jpn ;
+  skos:prefLabel "Japanese"@en ;
+  skos:prefLabel "Japonés"@es ;
+  skos:prefLabel "Japonès"@ca ;
+  skos:prefLabel "Japonés"@ca-valencia ;
+  skos:prefLabel "Xaponés"@gl ;
+  skos:prefLabel "Japoniera"@eu .
