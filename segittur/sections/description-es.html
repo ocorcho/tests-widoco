@@ -294,6 +294,56 @@ ex:AlmazaraXProductoProximidad a estur:Label ;
         
 <p>Como se muestra en la parte baja de la figura, con puntos suspensivos, la mayor parte de las subclases de <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a> tienen una propiedad que permite indicar los servicios adicionales que ofrecen, cuyos valores pertenecen a listas normalizadas de valores.</p> 
     
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de la Almazara de Úbeda, que se ha utilizado en los ejemplos anteriores. Es una <a href="#OliveOilMill">Almazara</a>, una de las subclases de <a href="#AgrotourismFacility">Instalación agroturística</a>, y está <a href="#offeredBy">ofrecida por</a> la empresa Almazara-X. Tiene un <a href="#registrationNumber">número de registro</a>, está dirigida al <a href="#touristType">tipo de turista</a> de turismo del aceite y a la <a href="#travelUnit">unidad de viaje</a> de grupos, y ofrece varios servicios adicionales (<a href="#hasAdditionalTourismOrRelatedFacilityService">tiene servicio adicional de la instalación turística o vinculada</a>): aparcamiento, punto de información y wifi. Además, tiene <a href="#SocialMediaProfile">perfiles en redes sociales</a> en Instagram y TripAdvisor, y una <a href="#Certification">Certificación</a> (<a href="#hasAcknowledgement">tiene reconocimiento</a>) de la Marca Q de Calidad Turística. Como en los ejemplos anteriores, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codeoliveoilmill" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-additionaltourismorrelatedfacilityservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalTourismOrRelatedFacilityService/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix estur-travelunit: &lt;https://ontologia.segittur.es/turismo/kos/TravelUnit/&gt; .
+@prefix estur-socialmediaplatform: &lt;https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/&gt; .
+@prefix estur-certificationtype: &lt;https://ontologia.segittur.es/turismo/kos/CertificationType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:AlmazaraUbeda a estur:OliveOilMill ;
+  estur:name "Almazara de Úbeda"@es ;
+  estur:registrationNumber "RTA-JA-00123" ;
+  estur:offeredBy ex:AlmazaraX ;
+  estur:touristType estur-touristtype:OliveOilTourism ;
+  estur:travelUnit estur-travelunit:Group ;
+  estur:hasAdditionalTourismOrRelatedFacilityService
+    estur-additionaltourismorrelatedfacilityservice:ParkingFacility ,
+    estur-additionaltourismorrelatedfacilityservice:InformationPoint ,
+    estur-additionaltourismorrelatedfacilityservice:Wifi ;
+  estur:hasSocialMediaProfile ex:AlmazaraUbedaInstagram , ex:AlmazaraUbedaTripAdvisor ;
+  estur:hasAcknowledgement ex:AlmazaraUbedaMarcaQ .
+
+# Perfiles en redes sociales (datos ficticios)
+
+ex:AlmazaraUbedaInstagram a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Instagram ;
+  estur:url "https://www.instagram.com/almazara_de_ubeda_ejemplo" .
+
+ex:AlmazaraUbedaTripAdvisor a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:TripAdvisor ;
+  estur:url "https://www.tripadvisor.es/almazara_de_ubeda_ejemplo" .
+
+# Reconocimiento: certificación de calidad turística
+
+ex:AlmazaraUbedaMarcaQ a estur:Certification ;
+  estur:name "Marca Q de Calidad Turística"@es ;
+  estur:certificationType estur-certificationtype:QTourismQualityMark ;
+  estur:recognizedBy "Instituto para la Calidad Turística Española (ICTE)"@es ;
+  estur:validFrom "2026-03-01"^^xsd:date ;
+  estur:validThrough "2029-02-28"^^xsd:date .
+</textarea></pre>
+    <script>
+      var editor5 = CodeMirror.fromTextArea(document.getElementById("codeoliveoilmill"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 <p>Las conceptualizaciones detalladas de <a href="#AccommodationEstablishment">Establecimiento alojativo</a> y de <a href="#FoodEstablishment">Establecimiento de restauración</a> pueden verse en las Figuras 5.2 y 5.3 respectivamente.</p>
  
 <p><center><img src="images/fig5-2-accommodation-establishment.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 5.2. La clase Instalación alojativa y sus propiedades y relaciones</figcaption></center></p> 
