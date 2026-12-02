@@ -153,6 +153,44 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
     
 <p>Como se ha comentado anteriormente, existen más subclases de la clase <a href="#TourismService">Servicio turístico</a>, cada una de las cuales tiene sus propiedades correspondientes, que no se especifican en esta documentación.</p>
 
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de una <a href="#AgrotourismExperience">Experiencia agroturística</a> relacionada con el aceite de oliva. La experiencia tiene una <a href="#hasPriceClass">gama de precios</a> media, <a href="#includes">incluye</a> una cata de aceites y una visita a un olivar, y es <a href="#offeredBy">ofrecida por</a> la <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a> Almazara-X. Tiene como <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a> una <a href="#OliveOilMill">Almazara</a> llamada Almazara de Úbeda. Se ofrece en español e inglés (<a href="#availableLanguage">idioma disponible</a>), tiene una <a href="#maximumAttendeeCapacity">capacidad máxima de asistentes</a> de 10 personas y está dirigida al <a href="#touristType">tipo de turista</a> de turismo del aceite. Para simplificar, el ejemplo omite algunos datos: al ser una <a href="#TourismEntity">Entidad turística</a>, la experiencia debería tener también al menos una <a href="#Description">Descripción</a> (<a href="#hasDescription">tiene descripción</a>) y un elemento <a href="#Multimedia">Multimedia</a> (<a href="#hasMultimedia">tiene multimedia</a>).</p>
+    
+<pre><textarea style="resize:none" readonly id="codeagrotourismexperience" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-agrotourismexperiencetype: &lt;https://ontologia.segittur.es/turismo/kos/AgrotourismExperienceType/&gt; .
+@prefix estur-agrotourismexperiencerelatedproduct: &lt;https://ontologia.segittur.es/turismo/kos/AgrotourismExperienceRelatedProduct/&gt; .
+@prefix estur-priceclass: &lt;https://ontologia.segittur.es/turismo/kos/PriceClass/&gt; .
+@prefix estur-language: &lt;https://ontologia.segittur.es/turismo/kos/Language/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:ExperienciaAceiteUbeda a estur:AgrotourismExperience ;
+  estur:name "Cata de aceites y visita a un olivar en Úbeda"@es ;
+  estur:includes "Cata de aceites de oliva virgen extra y visita guiada a un olivar"@es ;
+  estur:agrotourismExperienceType
+    estur-agrotourismexperiencetype:Sampling ,
+    estur-agrotourismexperiencetype:Visit ;
+  estur:agrotourismExperienceRelatedProduct estur-agrotourismexperiencerelatedproduct:Oil ;
+  estur:hasPriceClass estur-priceclass:MidRange ;
+  estur:availableLanguage estur-language:spa , estur-language:eng ;
+  estur:maximumAttendeeCapacity "10"^^xsd:int ;
+  estur:touristType estur-touristtype:OliveOilTourism ;
+  estur:offeredBy ex:AlmazaraX ;
+  estur:relatedTourismOrRelatedFacility ex:AlmazaraUbeda .
+
+ex:AlmazaraX a estur:ComplementaryActivitiesCompany ;
+  estur:name "Almazara-X"@es .
+
+ex:AlmazaraUbeda a estur:OliveOilMill ;
+  estur:name "Almazara de Úbeda"@es .
+</textarea></pre>
+    <script>
+      var editor3 = CodeMirror.fromTextArea(document.getElementById("codeagrotourismexperience"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 <h4>3.3.2. Organización turística</h4>
 
 <p>Una <a href="#TourismOrganisation">Organización turística</a> tiene una jerarquía de subclases que está representada, junto con las relaciones de la clase principal, en la Figura 4.1.</p>
