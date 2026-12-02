@@ -3944,7 +3944,7 @@ _:genid571 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText> <http://www.w3.org/2000/01/rdf-schema#comment> "Point of interest within the itinerary, expressed as literal value."@en .
 <https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText> <http://www.w3.org/2000/01/rdf-schema#comment> "Punto de interés dentro del itinerario, expresado como un literal."@es .
 <https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText> <http://www.w3.org/2000/01/rdf-schema#label> "punto de interés de referencia (texto)"@es .
-<https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText> <http://www.w3.org/2000/01/rdf-schema#label> "reference point of interest (texto)"@en .
+<https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText> <http://www.w3.org/2000/01/rdf-schema#label> "reference point of interest (text)"@en .
 <https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText> <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" .
 <https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText> <https://ontologia.segittur.es/turismo/def/annot#tooltip> "Indica puntos de interés dentro del itinerario a través de texto"@es .
 <https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText> <https://ontologia.segittur.es/turismo/def/annot#tooltip> "Indicates points of interest within the itinerary through text"@en .

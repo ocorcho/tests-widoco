@@ -4799,7 +4799,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:comment xml:lang="en">Point of interest within the itinerary, expressed as literal value.</rdfs:comment>
         <rdfs:comment xml:lang="es">Punto de interés dentro del itinerario, expresado como un literal.</rdfs:comment>
         <rdfs:label xml:lang="es">punto de interés de referencia (texto)</rdfs:label>
-        <rdfs:label xml:lang="en">reference point of interest (texto)</rdfs:label>
+        <rdfs:label xml:lang="en">reference point of interest (text)</rdfs:label>
         <annot:presentationOrderCategory>other</annot:presentationOrderCategory>
         <annot:tooltip xml:lang="es">Indica puntos de interés dentro del itinerario a través de texto</annot:tooltip>
         <annot:tooltip xml:lang="en">Indicates points of interest within the itinerary through text</annot:tooltip>

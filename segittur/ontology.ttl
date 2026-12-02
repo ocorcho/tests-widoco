@@ -3429,7 +3429,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                           rdfs:comment "Point of interest within the itinerary, expressed as literal value."@en ,
                                        "Punto de interés dentro del itinerario, expresado como un literal."@es ;
                           rdfs:label "punto de interés de referencia (texto)"@es ,
-                                     "reference point of interest (texto)"@en ;
+                                     "reference point of interest (text)"@en ;
                           <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" ;
                           <https://ontologia.segittur.es/turismo/def/annot#tooltip> "Indica puntos de interés dentro del itinerario a través de texto"@es ,
                                                                                     "Indicates points of interest within the itinerary through text"@en .

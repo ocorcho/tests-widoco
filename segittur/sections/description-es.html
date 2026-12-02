@@ -73,7 +73,7 @@ Figura 2.1. La clase Lugar, sus subclases y relaciones con Entidad turística.</
 
 <p>A continuación se muestra un ejemplo de una instancia de la clase <a href="#Place">Lugar</a>, concretamente una churrería, con su <a href="#Location">Localización</a> correspondiente, que contiene la dirección y el punto geográfico correspondiente.</p>
 
-<pre><textarea style="resize:none" readonly id="code1" name="code" rows="35" cols="100">
+<pre><textarea style="resize:none" readonly id="codechurreria" name="code" rows="35" cols="100">
 @prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
 @prefix geosparql: &lt;http://www.opengis.net/ont/geosparql#&gt; .
 @prefix geo: &lt;http://www.w3.org/2003/01/geo/wgs84_pos#&gt; .
@@ -110,7 +110,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
   geosparql:hasSerialization "https://example.org/resource/ChurreriaSanLorenzoGeometry/data"^^xsd:anyURI .
 </textarea></pre>
     <script>
-      var editor12 = CodeMirror.fromTextArea(document.getElementById("code1"), {
+      var editor12 = CodeMirror.fromTextArea(document.getElementById("codechurreria"), {
         mode: "text/turtle",
         matchBrackets: true
       });

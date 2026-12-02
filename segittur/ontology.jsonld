@@ -20338,7 +20338,7 @@
     "@value" : "punto de interés de referencia (texto)"
   }, {
     "@language" : "en",
-    "@value" : "reference point of interest (texto)"
+    "@value" : "reference point of interest (text)"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
