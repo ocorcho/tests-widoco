@@ -204,6 +204,77 @@ ex:AlmazaraUbeda a estur:OliveOilMill ;
 
 <p>Algunas otras propiedades y relaciones relevantes son la de <a href="#additionalClassification">clasificación adicional</a>, que ya se ha descrito en secciones anteriores, y la de <a href="#offers">ofrecer</a> distintos tipos de servicios turísticos, eventos, experiencias en destino o promociones especiales.</p> 
 
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de la <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a> Almazara-X, que ofrece la experiencia agroturística del ejemplo de la sección anterior (<a href="#offers">ofrece</a>). La empresa tiene un <a href="#ContactPoint">Punto de contacto</a> (<a href="#hasContactPoint">tiene punto de contacto</a>) con teléfono, correo electrónico y web, y está relacionada (<a href="#hasTourismOrRelatedFacility">tiene recurso o instalación asociada</a>) con dos instalaciones: la <a href="#OliveOilMill">Almazara</a> de Úbeda, cuya <a href="#Location">Localización</a> se sitúa en una dirección imaginaria de Úbeda, y un <a href="#OliveGrove">Olivar</a> cercano. Además, tiene <a href="#SocialMediaProfile">perfiles en redes sociales</a> (<a href="#hasSocialMediaProfile">tiene perfil de redes sociales</a>) en Instagram y en X, y dos <a href="#Acknowledgement">Reconocimientos</a> (<a href="#hasAcknowledgement">tiene reconocimiento</a>): una <a href="#Certification">Certificación</a> de producción ecológica de su aceite, de tipo certificación de productos agroalimentarios, y un <a href="#Label">Distintivo</a> de producto de proximidad. Como en el ejemplo anterior, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codecomplementaryactivitiescompany" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-socialmediaplatform: &lt;https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/&gt; .
+@prefix estur-certificationtype: &lt;https://ontologia.segittur.es/turismo/kos/CertificationType/&gt; .
+@prefix estur-labeltype: &lt;https://ontologia.segittur.es/turismo/kos/LabelType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:AlmazaraX a estur:ComplementaryActivitiesCompany ;
+  estur:name "Almazara-X"@es ;
+  estur:hasContactPoint ex:AlmazaraXContacto ;
+  estur:hasTourismOrRelatedFacility ex:AlmazaraUbeda , ex:OlivarLomaUbeda ;
+  estur:offers ex:ExperienciaAceiteUbeda ;
+  estur:hasSocialMediaProfile ex:AlmazaraXInstagram , ex:AlmazaraXPerfilX ;
+  estur:hasAcknowledgement ex:AlmazaraXCertificacionEcologica , ex:AlmazaraXProductoProximidad .
+
+# Punto de contacto de la empresa (datos ficticios)
+
+ex:AlmazaraXContacto a estur:ContactPoint ;
+  estur:telephone "+34 953 000 000" ;
+  estur:email "info@almazara-x.example" ;
+  estur:web "https://almazara-x.example"@es .
+
+# Instalaciones turísticas o vinculadas de la empresa
+
+ex:AlmazaraUbeda a estur:OliveOilMill ;
+  estur:name "Almazara de Úbeda"@es ;
+  estur:hasLocation ex:AlmazaraUbedaLocalizacion .
+
+ex:AlmazaraUbedaLocalizacion a estur:Location ;
+  estur:streetAddress "Calle del Olivo, 12"@es ;
+  estur:postalCode "23400" ;
+  estur:municipality "Úbeda"@es ;
+  estur:province "Jaén"@es ;
+  estur:autonomousCommunity "Andalucía"@es ;
+  estur:country "España"@es .
+
+ex:OlivarLomaUbeda a estur:OliveGrove ;
+  estur:name "Olivar de la Loma de Úbeda"@es .
+
+# Perfiles en redes sociales
+
+ex:AlmazaraXInstagram a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Instagram ;
+  estur:url "https://www.instagram.com/almazara_x_ejemplo" .
+
+ex:AlmazaraXPerfilX a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:X ;
+  estur:url "https://x.com/almazara_x_ejemplo" .
+
+# Reconocimientos: una certificación de producto agroalimentario y un distintivo
+
+ex:AlmazaraXCertificacionEcologica a estur:Certification ;
+  estur:name "Certificación de producción ecológica de aceite de oliva virgen extra"@es ;
+  estur:certificationType estur-certificationtype:AgriculturalProductCertification ;
+  estur:recognizedBy "Entidad certificadora de producción ecológica"@es ;
+  estur:validFrom "2026-01-01"^^xsd:date ;
+  estur:validThrough "2028-12-31"^^xsd:date .
+
+ex:AlmazaraXProductoProximidad a estur:Label ;
+  estur:name "Producto de proximidad"@es ;
+  estur:labelType estur-labeltype:LocallySourcedProduct .
+</textarea></pre>
+    <script>
+      var editor4 = CodeMirror.fromTextArea(document.getElementById("codecomplementaryactivitiescompany"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 <p>En la Figura 4.2 se presentan los atributos de la clase principal y los atributos y relaciones de algunas de sus subclases.</p>
 
 <p><center><img src="images/fig4-2-tourism-organisation-with-data-properties.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 4.2. La clase Organización turística y algunas de sus subclases, con relaciones y atributos relevantes.</figcaption></center></p>  
