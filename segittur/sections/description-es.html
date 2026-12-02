@@ -50,7 +50,7 @@ Figura 1.4. Relaciones entre la clase Entidad turística, su subclase Propuesta 
    
 <p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
     
-<p>Finalmente, en la Figura 1.5 se muestran las propiedades principales aplicables a los recursos de la clase <a href="#TourismEntity">Entidad turística</a>: <a href="#hasAdditionalInformation">tiene información adicional</a>, <a href="hasDescription">tiene descripción</a>, <a href="#hasMultimedia">tiene multimedia</a>, y <a href="#isVisible">es visible</a>. Para los tres primeros también se muestran las propiedades aplicables a las clases de destino <a href="#AdditionalInformation">Información adicional</a>, <a href="#Description">Descripción</a> y <a href="#Multimedia">Multimedia</a>. Esta clase también está relacionada con la clase <a href="#Visibility">Visibilidad</a>, que no se muestra en la figura y se describe en la Sección 3.4.
+<p>Finalmente, en la Figura 1.5 se muestran las propiedades principales aplicables a los recursos de la clase <a href="#TourismEntity">Entidad turística</a>: <a href="#hasAdditionalInformation">tiene información adicional</a>, <a href="#hasDescription">tiene descripción</a>, <a href="#hasMultimedia">tiene multimedia</a>, y <a href="#isVisible">es visible</a>. Para los tres primeros también se muestran las propiedades aplicables a las clases de destino <a href="#AdditionalInformation">Información adicional</a>, <a href="#Description">Descripción</a> y <a href="#Multimedia">Multimedia</a>. Esta clase también está relacionada con la clase <a href="#Visibility">Visibilidad</a>, que no se muestra en la figura y se describe en la Sección 3.4.
     
 <p><center><img src="images/fig1-5-tourism-entity-with-data-properties.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.5. Propiedades y relaciones de la clase Entidad turística.</figcaption></center></p> 
@@ -548,7 +548,75 @@ ex:MiradorSanFrutos a estur:NaturalViewPoint ;
     
 <p>En las figuras iniciales de esta documentación ya se han documentado varias relaciones entre varias de las clases de la ontología y los destinos turísticos. La Figura 7.1 resume todas aquellas en las que la clase <a href="#TourismDestination">Destino turístico</a> actúa como origen de las relaciones con otros conceptos o listas controladas de términos: <a href="#hasAcknowledgement">tiene reconocimiento</a>, <a href="#hasSocialMediaProfile">tiene perfil en redes sociales</a>, <a href="#hasAlert">tiene alerta</a> (donde la alerta puede tener un <a href="#adversityType">tipo de adversidad</a>, afectando a uno o varios puntos de interés y con una descripción), <a href="#destinationType">tipo de destino</a> (por ejemplo, “destino de costa”), <a href="#touristType">tipo de turista</a>, <a href="#relatedTourismDestination">destino turístico relacionado</a>, <a href="#offeredBy">ofrecido por</a> y <a href="#offers">ofrece</a>. También puede aplicarse la relación <a href="#nearTo">cerca de</a>, que no se recoge en la figura por no hacerla más compleja, y que puede estar enlazado con múltiples clases. No se identifican propiedades específicas para esta clase, más allá de las heredadas de <a href="#TourismEntity">Entidad turística</a>.</p>
 
-<p><center><img src="images/fig7-1-tourism-destination.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 7.1. La clase Destino turístico y sus relaciones.</figcaption></center></p> 
+<p><center><img src="images/fig7-1-tourism-destination.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 7.1. La clase Destino turístico y sus relaciones.</figcaption></center></p>
+
+<p>A continuación se muestra un ejemplo de <a href="#TourismDestination">destino turístico</a>: la Ribera del Duero, caracterizada como destino enoturístico y de interior mediante la propiedad <a href="#destinationType">tipo de destino</a>, y orientada, a través de <a href="#touristType">tipo de turista</a>, al enoturismo, al turismo gastronómico y al turismo cultural y patrimonial. El destino tiene dos <a href="#hasAcknowledgement">reconocimientos</a>, ambos de tipo <a href="#Certification">certificación</a>: la Denominación de Origen Ribera del Duero y la certificación de la Ruta del Vino Ribera del Duero como Ruta del Vino de España, otorgada por ACEVIN. También tiene dos <a href="#hasSocialMediaProfile">perfiles en redes sociales</a> (Instagram y Facebook, con direcciones ficticias) y una <a href="#hasAlert">alerta</a> inventada por calor extremo en julio de 2027, con su <a href="#adversityType">tipo de adversidad</a> (ola de calor), su periodo de validez, una <a href="#Description">descripción</a> breve y otra extendida, y una referencia, mediante <a href="#refPointOfInterest">punto de interés de referencia</a>, al castillo de Peñafiel. Al ser una <a href="#TourismEntity">entidad turística</a>, el destino debería tener también al menos una descripción y un elemento multimedia, que se han omitido para simplificar el ejemplo.</p>
+
+<pre><textarea style="resize:none" readonly id="codetourismdestination" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-destinationtype: &lt;https://ontologia.segittur.es/turismo/kos/DestinationType/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix estur-socialmediaplatform: &lt;https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/&gt; .
+@prefix estur-certificationtype: &lt;https://ontologia.segittur.es/turismo/kos/CertificationType/&gt; .
+@prefix estur-adversitytype: &lt;https://ontologia.segittur.es/turismo/kos/AdversityType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:RiberaDelDuero a estur:TourismDestination ;
+  estur:name "Ribera del Duero"@es ;
+  estur:destinationType estur-destinationtype:enotourismDestination , estur-destinationtype:InlandDestination ;
+  estur:touristType estur-touristtype:WineTourism , estur-touristtype:GastronomyTourism , estur-touristtype:CulturalAndHeritageTourism ;
+  estur:hasAcknowledgement ex:RiberaDelDueroDO , ex:RiberaDelDueroRutaDelVino ;
+  estur:hasSocialMediaProfile ex:RiberaDelDueroInstagram , ex:RiberaDelDueroFacebook ;
+  estur:hasAlert ex:AlertaCalorJulio2027 .
+
+# Reconocimientos
+
+ex:RiberaDelDueroDO a estur:Certification ;
+  estur:name "Denominación de Origen Ribera del Duero"@es ;
+  estur:certificationType estur-certificationtype:ProtectedDesignationOfOrigin ;
+  estur:recognizedBy "Ministerio de Agricultura, Pesca y Alimentación"@es ;
+  estur:validFrom "1982-07-21"^^xsd:date .
+
+ex:RiberaDelDueroRutaDelVino a estur:Certification ;
+  estur:name "Ruta del Vino Ribera del Duero, certificada como Ruta del Vino de España"@es ;
+  estur:certificationType estur-certificationtype:TourismCertification ;
+  estur:recognizedBy "Asociación Española de Ciudades del Vino (ACEVIN)"@es .
+
+# Perfiles en redes sociales (direcciones ficticias)
+
+ex:RiberaDelDueroInstagram a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Instagram ;
+  estur:url "https://www.instagram.com/ribera_del_duero_ejemplo" .
+
+ex:RiberaDelDueroFacebook a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Facebook ;
+  estur:url "https://www.facebook.com/riberadelduero.ejemplo" .
+
+# Alerta inventada por calor extremo en julio de 2027
+
+ex:AlertaCalorJulio2027 a estur:Alert ;
+  estur:name "Aviso por calor extremo en la Ribera del Duero"@es ;
+  estur:adversityType estur-adversitytype:HeatWave ;
+  estur:validFrom "2027-07-12"^^xsd:date ;
+  estur:validThrough "2027-07-16"^^xsd:date ;
+  estur:refPointOfInterest ex:CastilloPenafiel ;
+  estur:hasDescription ex:AlertaCalorJulio2027Descripcion .
+
+ex:AlertaCalorJulio2027Descripcion a estur:Description ;
+  estur:shortDescription "Ola de calor con temperaturas máximas de hasta 41 ºC."@es ;
+  estur:longDescription "Se prevén temperaturas máximas de hasta 41 ºC entre el 12 y el 16 de julio de 2027. Se recomienda evitar las visitas a viñedos y los paseos al aire libre en las horas centrales del día, beber agua con frecuencia y consultar los horarios de las bodegas, que pueden adelantar sus visitas guiadas a primera hora de la mañana. El Museo Provincial del Vino, en el castillo de Peñafiel, adapta sus horarios durante estos días."@es .
+
+ex:CastilloPenafiel a estur:Castle ;
+  estur:name "Castillo de Peñafiel"@es .
+</textarea></pre>
+    <script>
+      var editor9 = CodeMirror.fromTextArea(document.getElementById("codetourismdestination"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+ 
 
 <h4>3.3.6. Evento</h4>
 <p>Un <a href="#Event">Evento</a> se define como un acontecimiento planificado o programado que tiene un propósito específico y reúne a un grupo de personas para participar en actividades, celebraciones o experiencias compartidas. Puede ser ofrecido por un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>, y un <a href="#Event">Evento</a> puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
