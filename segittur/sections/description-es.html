@@ -469,6 +469,80 @@ ex:RestauranteHornoSegoviaLocalizacion a estur:Location ;
     
 <p>Finalmente, aunque no se presenta en la figura, es importante destacar que las clases <a href="#HistoricalOrCulturalResource">Recurso histórico o cultural</a> y <a href="#NaturalResource">Recurso natural</a> tienen a su vez un gran número de subclases, representando tipos de recursos específicos en ambas categorías. Esta relación de subclases podrá ir expandiéndose con el tiempo según se vayan añadiendo nuevos casos de uso al espacio de datos.</p>
 
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de un <a href="#NaturalResource">Recurso natural</a>: el Parque Natural de las Hoces del Río Duratón, en la provincia de Segovia, representado como una instancia de la subclase <a href="#NaturalPark">Parque natural</a>. El parque tiene <a href="#publicAccess">acceso público</a> y está dirigido a varios <a href="#touristType">tipos de turista</a> (turismo de naturaleza, ecoturismo y turismo ornitológico) y a todas las <a href="#travelUnit">unidades de viaje</a>. Su <a href="#Location">Localización</a> recoge los tres municipios por los que se extiende (Sepúlveda, Sebúlcor y Carrascal del Río) y su posición geográfica, y su <a href="#ContactPoint">Punto de contacto</a> es la Casa del Parque, en Sepúlveda. Como un recurso natural no tiene <a href="#PriceSpecification">Especificación del precio</a>, el hecho de que la visita sea gratuita se indica mediante un <a href="#accessTip">consejo para acceder</a> en su <a href="#AdditionalInformation">Información adicional</a>, junto con la necesidad de solicitar un pase para la zona de reserva durante la época de cría de los buitres. Además, el ejemplo incluye una <a href="#Certification">Certificación</a> como figura de protección del patrimonio natural y un <a href="#NaturalViewPoint">Mirador natural</a> contenido en el parque (<a href="#naturalResourceContains">recurso natural contiene</a>). Como en los ejemplos anteriores, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codenaturalresource" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix estur-travelunit: &lt;https://ontologia.segittur.es/turismo/kos/TravelUnit/&gt; .
+@prefix estur-certificationtype: &lt;https://ontologia.segittur.es/turismo/kos/CertificationType/&gt; .
+@prefix geosparql: &lt;http://www.opengis.net/ont/geosparql#&gt; .
+@prefix geo: &lt;http://www.w3.org/2003/01/geo/wgs84_pos#&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:HocesRioDuraton a estur:NaturalPark ;
+  estur:name "Parque Natural de las Hoces del Río Duratón"@es ;
+  estur:publicAccess true ;
+  estur:touristType
+    estur-touristtype:NatureTourism ,
+    estur-touristtype:Ecotourism ,
+    estur-touristtype:BirdwatchingTourism ;
+  estur:travelUnit
+    estur-travelunit:Alone ,
+    estur-travelunit:Couple ,
+    estur-travelunit:FamilyAndKids ,
+    estur-travelunit:Group ;
+  estur:hasLocation ex:HocesRioDuratonLocalizacion ;
+  estur:hasContactPoint ex:CasaParqueHocesRioDuratonContacto ;
+  estur:hasAdditionalInformation ex:HocesRioDuratonInformacionAdicional ;
+  estur:hasAcknowledgement ex:HocesRioDuratonParqueNatural ;
+  estur:naturalResourceContains ex:MiradorSanFrutos .
+
+# Localización: el parque se extiende por tres municipios de la provincia de Segovia
+
+ex:HocesRioDuratonLocalizacion a estur:Location ;
+  estur:municipality "Sepúlveda"@es , "Sebúlcor"@es , "Carrascal del Río"@es ;
+  estur:province "Segovia"@es ;
+  estur:autonomousCommunity "Castilla y León"@es ;
+  estur:country "España"@es ;
+  geosparql:hasGeometry ex:HocesRioDuratonGeometria .
+
+ex:HocesRioDuratonGeometria a geosparql:Geometry, geo:Point ;
+  geo:lat "41.3167"^^xsd:double ;
+  geo:long "-3.86667"^^xsd:double ;
+  geosparql:asWKT "POINT (-3.86667 41.3167)"^^geosparql:wktLiteral .
+
+# Punto de contacto: Casa del Parque, en Sepúlveda
+
+ex:CasaParqueHocesRioDuratonContacto a estur:ContactPoint ;
+  estur:telephone "+34 921 540 322" ;
+  estur:email "cp.duraton@patrimonionatural.org" .
+
+# El acceso es libre y gratuito, con un pase para la zona de reserva en época de cría
+
+ex:HocesRioDuratonInformacionAdicional a estur:AdditionalInformation ;
+  estur:accessTip "Acceso libre y gratuito. Para acceder a la zona de reserva durante la época de cría de los buitres (de enero a julio) es necesario solicitar un pase en la Casa del Parque, en Sepúlveda."@es .
+
+# Reconocimiento: figura de protección del patrimonio natural
+
+ex:HocesRioDuratonParqueNatural a estur:Certification ;
+  estur:name "Parque Natural"@es ;
+  estur:certificationType estur-certificationtype:NaturalHeritageProtection ;
+  estur:recognizedBy "Junta de Castilla y León"@es .
+
+# Recurso natural contenido en el parque
+
+ex:MiradorSanFrutos a estur:NaturalViewPoint ;
+  estur:name "Mirador de la ermita de San Frutos"@es ;
+  estur:publicAccess true .
+</textarea></pre>
+    <script>
+      var editor8 = CodeMirror.fromTextArea(document.getElementById("codenaturalresource"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 <h4>3.3.5. Destino turístico</h4>
 <p>Un <a href="#TourismDestination">Destino turístico</a> es un espacio físico, con o sin una delimitación de carácter administrativo o analítico, en el que un visitante puede pernoctar y disfrutar de los servicios y recursos turísticos, y de sus instalaciones.</p>
     
