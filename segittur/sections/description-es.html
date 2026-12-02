@@ -132,7 +132,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 
 <p>Un <a href="#TourismService">Servicio turístico</a> puede tener reconocimientos asociados. Un <a href="#Acknowledgement">Reconocimiento</a> representa los logros o distinciones otorgadas a personas, empresas o productos por cumplir con ciertos estándares o criterios específicos. Ejemplos de reconocimientos pueden ser el número de estrellas de un hotel, la consideración de que una playa tiene bandera azul, una estrella Michelín para un restaurante, etc.</p>
     
-<p>Un servicio tiene una <a href="#PriceSpecification">Especificación de precio</a>. La Especificación de precio consiste en el coste total del producto o servicio, que puede incluir impuestos, cargos o reducciones en las tarifas.</p>
+<p>Un servicio tiene una <a href="#PriceSpecification">Especificación del precio</a>. La Especificación de precio consiste en el coste total del producto o servicio, que puede incluir impuestos, cargos o reducciones en las tarifas.</p>
     
 <p>El Servicio turístico tiene una <a href="#Schedule">Programación</a>. La programación permite definir la validez, duración y recurrencia de, por ejemplo, una especificación del precio en condiciones normales y, aún más importante, de promociones y propuestas especiales que las empresas deseen ofrecer.</p>
     
@@ -630,6 +630,85 @@ ex:CastilloPenafiel a estur:Castle ;
 <p>Los eventos también pueden estar relacionados con la clase <a href="#Place">Lugar</a> mediante tres relaciones: <a href="#venue">lugar de celebración</a>, <a href="#nearTo">cerca de</a> y <a href="#refPointOfInterest">punto de interés de referencia</a>.</p>
     
 <p>Finalmente, un Evento puede ser parte de otro o contener otros eventos. Esto se modela con las relaciones <a href="#hasSuperEvent">tiene superevento</a> y <a href="#hasSubEvent">tiene subevento</a>. Y tiene una <a href="#Schedule">Programación</a> asociada, donde se dan diversas indicaciones sobre el momento en el que ocurre.</p>
+
+<p>A continuación se muestra un ejemplo de <a href="#Event">Evento</a>: la XXXIX Feria Nacional del Queso de Trujillo, celebrada del 30 de abril al 3 de mayo de 2026. El evento tiene como <a href="#eventType">tipo de evento</a> “Feria” y “Evento gastronómico”, se dirige al <a href="#touristType">tipo de turista</a> de turismo gastronómico y de turismo de eventos y festivales, y a parejas, familias con niños y grupos como <a href="#travelUnit">unidad de viaje</a>. Es un <a href="#outdoorEvent">evento al aire libre</a>, sin <a href="#numberedSeats">entradas numeradas</a>, y tiene como <a href="#hasAdditionalEventService">servicio adicional de evento</a> la venta de productos. Su <a href="#venue">lugar de celebración</a> es la Plaza Mayor de Trujillo, representada como una <a href="#Square">Plaza</a> con su <a href="#Location">Localización</a>. Las fechas del evento se indican mediante su <a href="#eventSchedule">programación del evento</a> (<a href="#Schedule">Programación</a>), y el precio de las degustaciones (5 euros por un bono de 6 tickets) mediante una <a href="#PriceSpecification">Especificación del precio</a>. El evento tiene como <a href="#hasContactPoint">punto de contacto</a> la oficina de turismo de Trujillo y es <a href="#offeredBy">ofrecido por</a> el <a href="#TourismDestination">Destino turístico</a> Trujillo. Al ser una <a href="#TourismEntity">Entidad turística</a>, el evento debería tener también al menos una <a href="#Description">Descripción</a> y un elemento <a href="#Multimedia">Multimedia</a>, que se han omitido para simplificar el ejemplo.</p>
+
+<pre><textarea style="resize:none" readonly id="codeevent" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-eventtype: &lt;https://ontologia.segittur.es/turismo/kos/EventType/&gt; .
+@prefix estur-additionaleventservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalEventService/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix estur-travelunit: &lt;https://ontologia.segittur.es/turismo/kos/TravelUnit/&gt; .
+@prefix geosparql: &lt;http://www.opengis.net/ont/geosparql#&gt; .
+@prefix geo: &lt;http://www.w3.org/2003/01/geo/wgs84_pos#&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+# XXXIX Feria Nacional del Queso de Trujillo (30 de abril a 3 de mayo de 2026)
+
+ex:FeriaQuesoTrujillo2026 a estur:Event ;
+  estur:name "XXXIX Feria Nacional del Queso de Trujillo"@es ;
+  estur:eventType estur-eventtype:Fair , estur-eventtype:FoodEvent ;
+  estur:touristType estur-touristtype:GastronomyTourism , estur-touristtype:EventsAndFestivalsTourism ;
+  estur:travelUnit estur-travelunit:Couple , estur-travelunit:FamilyAndKids , estur-travelunit:Group ;
+  estur:hasAdditionalEventService estur-additionaleventservice:SaleOfProducts ;
+  estur:outdoorEvent true ;
+  estur:numberedSeats false ;
+  estur:venue ex:PlazaMayorTrujillo ;
+  estur:eventSchedule ex:FeriaQuesoTrujillo2026Programacion ;
+  estur:hasPriceSpecification ex:FeriaQuesoTrujillo2026Degustacion ;
+  estur:hasContactPoint ex:OficinaTurismoTrujilloContacto ;
+  estur:offeredBy ex:Trujillo .
+
+ex:FeriaQuesoTrujillo2026Programacion a estur:Schedule ;
+  estur:startDateTime "2026-04-30T00:00:00"^^xsd:dateTime ;
+  estur:endDateTime "2026-05-03T23:59:59"^^xsd:dateTime ;
+  estur:duration "4 días"@es .
+
+# Precio de las degustaciones: 5 euros por un bono de 6 tickets
+
+ex:FeriaQuesoTrujillo2026Degustacion a estur:PriceSpecification ;
+  estur:price "5.0"^^xsd:float ;
+  estur:priceCurrency "EUR" ;
+  estur:eligibleQuantity "Bono de 6 tickets de degustación"@es ;
+  estur:taxesAndFeesIncluded true .
+
+ex:OficinaTurismoTrujilloContacto a estur:ContactPoint ;
+  estur:telephone "+34 927 322 677" ;
+  estur:email "turismo@trujillo.es" .
+
+# Lugar de celebración
+
+ex:PlazaMayorTrujillo a estur:Square ;
+  estur:name "Plaza Mayor de Trujillo"@es ;
+  estur:hasLocation ex:PlazaMayorTrujilloLocalizacion .
+
+ex:PlazaMayorTrujilloLocalizacion a estur:Location ;
+  estur:streetAddress "Plaza Mayor"@es ;
+  estur:postalCode "10200" ;
+  estur:municipality "Trujillo"@es ;
+  estur:province "Cáceres"@es ;
+  estur:autonomousCommunity "Extremadura"@es ;
+  estur:country "España"@es ;
+  geosparql:hasGeometry ex:PlazaMayorTrujilloGeometria .
+
+ex:PlazaMayorTrujilloGeometria a geosparql:Geometry, geo:Point ;
+  geo:lat "39.4597"^^xsd:double ;
+  geo:long "-5.8822"^^xsd:double ;
+  geosparql:asWKT "POINT (-5.8822 39.4597)"^^geosparql:wktLiteral .
+
+# Destino turístico que ofrece el evento
+
+ex:Trujillo a estur:TourismDestination ;
+  estur:name "Trujillo"@es .
+</textarea></pre>
+    <script>
+      var editor10 = CodeMirror.fromTextArea(document.getElementById("codeevent"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 
 <h4>3.3.7. Servicio Público</h4>
 <p>Un <a href="#PublicService">Servicio público</a> es una actividad o función proporcionada por la administración pública con el propósito de satisfacer las necesidades básicas de la sociedad y promover el bienestar común (por ejemplo, <a href="#PoliceStation">Comisarías de policía</a>, <a href="#PublicHospital">Hospitales públicos</a>, etc.). Puede tener un <a href="#relatedTourismDestination">destino turístico asociado</a>.</p>
