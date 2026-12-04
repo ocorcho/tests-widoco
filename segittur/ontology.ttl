@@ -456,6 +456,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://ontologia.segittur.es/turismo/def/core#adversityType
 :adversityType rdf:type owl:ObjectProperty ;
+               rdfs:domain :Alert ;
                rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
                                                  [ rdf:type owl:Restriction ;
                                                    owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
@@ -1191,6 +1192,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://ontologia.segittur.es/turismo/def/core#hasAdditionalPetAccommodationService
 :hasAdditionalPetAccommodationService rdf:type owl:ObjectProperty ;
+                                      rdfs:subPropertyOf :hasAdditionalService ;
                                       rdfs:domain [ rdf:type owl:Class ;
                                                     owl:unionOf ( :AccommodationEstablishment
                                                                   :LodgingService
@@ -1221,6 +1223,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://ontologia.segittur.es/turismo/def/core#hasAdditionalPetFoodEstablishmentService
 :hasAdditionalPetFoodEstablishmentService rdf:type owl:ObjectProperty ;
+                                          rdfs:subPropertyOf :hasAdditionalService ;
                                           rdfs:domain :FoodEstablishment ;
                                           rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
                                                                             [ rdf:type owl:Restriction ;
@@ -1247,6 +1250,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://ontologia.segittur.es/turismo/def/core#hasAdditionalPetTourismResourceService
 :hasAdditionalPetTourismResourceService rdf:type owl:ObjectProperty ;
+                                        rdfs:subPropertyOf :hasAdditionalService ;
                                         rdfs:domain [ rdf:type owl:Class ;
                                                       owl:unionOf ( :HistoricalOrCulturalResource
                                                                     :NaturalResource
@@ -1278,6 +1282,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://ontologia.segittur.es/turismo/def/core#hasAdditionalPetTransportService
 :hasAdditionalPetTransportService rdf:type owl:ObjectProperty ;
+                                  rdfs:subPropertyOf :hasAdditionalService ;
                                   rdfs:domain :TransportService ;
                                   rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
                                                                     [ rdf:type owl:Restriction ;
@@ -5178,14 +5183,18 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText
 :refPointOfInterestAsText rdf:type owl:DatatypeProperty ;
-                          rdfs:domain :ItineraryElement ;
+                          rdfs:domain [ rdf:type owl:Class ;
+                                        owl:unionOf ( :Alert
+                                                      :ItineraryElement
+                                                    )
+                                      ] ;
                           rdfs:range rdf:langString ;
-                          rdfs:comment "Ibilbidearen barruko interesgunea, literal gisa adierazia."@eu ,
-                                       "Point of interest within the itinerary, expressed as literal value."@en ,
-                                       "Punt d'interès dins de l'itinerari, expressat com a literal."@ca ,
-                                       "Punt d'interès dins de l'itinerari, expressat com a literal."@ca-valencia ,
-                                       "Punto de interese dentro do itinerario, expresado como un literal."@gl ,
-                                       "Punto de interés dentro del itinerario, expresado como un literal."@es ;
+                          rdfs:comment "Erreferentziazko interesgunea, literal gisa adierazia."@eu ,
+                                       "Punt d'interès de referència, expressat com a literal."@ca ,
+                                       "Punt d'interès de referència, expressat com a literal."@ca-valencia ,
+                                       "Punto de interese de referencia, expresado como un literal."@gl ,
+                                       "Punto de interés de referencia, expresado como un literal."@es ,
+                                       "Reference point of interest, expressed as a literal value."@en ;
                           rdfs:label "erreferentziazko interesgunea (testua)"@eu ,
                                      "punt d'interès de referència (text)"@ca ,
                                      "punt d'interès de referència (text)"@ca-valencia ,
@@ -5193,8 +5202,8 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                      "punto de interés de referencia (texto)"@es ,
                                      "reference point of interest (text)"@en ;
                           <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" ;
-                          <https://ontologia.segittur.es/turismo/def/annot#tooltip> "Indica puntos de interés dentro del itinerario a través de texto"@es ,
-                                                                                    "Indicates points of interest within the itinerary through text"@en .
+                          <https://ontologia.segittur.es/turismo/def/annot#tooltip> "Indica el punto de interés de referencia a través de texto"@es ,
+                                                                                    "Indicates the reference point of interest through text"@en .
 
 
 ###  https://ontologia.segittur.es/turismo/def/core#registrationNumber
@@ -5346,12 +5355,12 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                        "Perigos e outras dificultades derivadas do medio natural, como a temperatura, as precipitacións, o risco de caídas ou a facilidade de rescate ou autorrescate, que se poden atopar ao longo do percorrido."@gl ,
                                        "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca ,
                                        "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca-valencia ;
-                          rdfs:label "Natura-ingurunearen gogortasuna"@eu ,
-                                     "Severidad del medio natural"@es ,
-                                     "Severidade do medio natural"@gl ,
-                                     "Severitat del medi natural"@ca ,
-                                     "Severitat del medi natural"@ca-valencia ,
-                                     "Severity of the environment"@en ;
+                          rdfs:label "natura-ingurunearen gogortasuna"@eu ,
+                                     "severidad del medio natural"@es ,
+                                     "severidade do medio natural"@gl ,
+                                     "severitat del medi natural"@ca ,
+                                     "severitat del medi natural"@ca-valencia ,
+                                     "severity of the environment"@en ;
                           <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" ;
                           <https://ontologia.segittur.es/turismo/def/annot#tooltip> "Asigna un valor entero del 1 al 5 para valorar la severidad del medio natural de la ruta, siendo 1 muy bajo y 5 muy alto."@es ,
                                                                                     "Assigns an integer value from 1 to 5 to assess the severity of the natural environment of the route, where 1 is very low and 5 is very high"@en .
@@ -5496,7 +5505,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                               "condicions del terreny"@ca-valencia ,
                               "condicións do terreo"@gl ,
                               "lurzoruaren baldintzak"@eu ,
-                              "terrainConditions"@en ;
+                              "terrain conditions"@en ;
                    <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" ;
                    <https://ontologia.segittur.es/turismo/def/annot#tooltip> "Asigna un valor entero del 1 al 5 para valorar la dificultad relativa a las condiciones del terreno de la ruta, siendo 1 muy bajo y 5 muy alto"@es ,
                                                                              "Assigns an integer value from 1 to 5 to assess the difficulty related to the terrain conditions of the route, where 1 is very low and 5 is very high"@en .
@@ -5981,10 +5990,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                          owl:allValuesFrom :ComplementaryActivitiesCompany
                                        ] ,
                                        [ rdf:type owl:Restriction ;
-                                         owl:onProperty :refPointOfInterest ;
-                                         owl:allValuesFrom :Place
-                                       ] ,
-                                       [ rdf:type owl:Restriction ;
                                          owl:onProperty :relatedTourismOrRelatedFacility ;
                                          owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                          owl:onClass :TourismOrRelatedFacility
@@ -6100,20 +6105,26 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                          owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
                        ] ,
                        [ rdf:type owl:Restriction ;
-                         owl:onProperty :refPointOfInterest ;
-                         owl:allValuesFrom [ rdf:type owl:Class ;
-                                             owl:unionOf ( :Event
-                                                           :Place
-                                                         )
-                                           ]
-                       ] ,
-                       [ rdf:type owl:Restriction ;
                          owl:onProperty :hasDescription ;
                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                          owl:onClass :Description
                        ] ,
                        [ rdf:type owl:Restriction ;
+                         owl:onProperty :refPointOfInterest ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass [ rdf:type owl:Class ;
+                                       owl:unionOf ( :Event
+                                                     :Place
+                                                   )
+                                     ]
+                       ] ,
+                       [ rdf:type owl:Restriction ;
                          owl:onProperty :name ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange rdf:langString
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :refPointOfInterestAsText ;
                          owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                          owl:onDataRange rdf:langString
                        ] ,
@@ -7828,10 +7839,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                          owl:allValuesFrom :Place
                        ] ,
                        [ rdf:type owl:Restriction ;
-                         owl:onProperty :refPointOfInterest ;
-                         owl:allValuesFrom :Place
-                       ] ,
-                       [ rdf:type owl:Restriction ;
                          owl:onProperty :relatedTo ;
                          owl:allValuesFrom :TourismEntity
                        ] ,
@@ -8203,11 +8210,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                      owl:onProperty :hasPriceClass ;
                                      owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                      owl:onClass <http://www.w3.org/2004/02/skos/core#Concept>
-                                   ] ,
-                                   [ rdf:type owl:Restriction ;
-                                     owl:onProperty :hasPriceSpecification ;
-                                     owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                                     owl:onClass :PriceSpecification
                                    ] ,
                                    [ rdf:type owl:Restriction ;
                                      owl:onProperty :averagePricePerPerson ;
@@ -8856,7 +8858,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 :ItineraryElement rdf:type owl:Class ;
                   rdfs:subClassOf [ rdf:type owl:Restriction ;
                                     owl:onProperty :refPointOfInterest ;
-                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                     owl:onClass [ rdf:type owl:Class ;
                                                   owl:unionOf ( :Event
                                                                 :Place
@@ -8864,14 +8866,14 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                                 ]
                                   ] ,
                                   [ rdf:type owl:Restriction ;
-                                    owl:onProperty :refPointOfInterestAsText ;
-                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                                    owl:onDataRange rdf:langString
-                                  ] ,
-                                  [ rdf:type owl:Restriction ;
                                     owl:onProperty :position ;
                                     owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                     owl:onDataRange xsd:int
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :refPointOfInterestAsText ;
+                                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange rdf:langString
                                   ] ;
                   rdfs:comment "A point of interest with, optionally, the position or numerical order it occupies in the sequence of an itinerary."@en ,
                                "Erreferentziazko interesgune bat, aukeran ibilbide baten sekuentzian duen posizioa edo zenbakizko ordena adierazita."@eu ,
@@ -10683,10 +10685,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                rdfs:subClassOf :Place ,
                                :TourismEntity ,
                                [ rdf:type owl:Restriction ;
-                                 owl:onProperty :hasAcknowledgement ;
-                                 owl:allValuesFrom :Acknowledgement
-                               ] ,
-                               [ rdf:type owl:Restriction ;
                                  owl:onProperty :additionalClassification ;
                                  owl:allValuesFrom rdf:langString
                                ] ;
@@ -11703,12 +11701,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#TemporaryTouristInformationPoint
 :TemporaryTouristInformationPoint rdf:type owl:Class ;
-                                  rdfs:subClassOf :PublicService ,
-                                                  [ rdf:type owl:Restriction ;
-                                                    owl:onProperty :availableLanguage ;
-                                                    owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                                                    owl:onClass <http://www.w3.org/2004/02/skos/core#Concept>
-                                                  ] ;
+                                  rdfs:subClassOf :PublicService ;
                                   rdfs:comment "Espacio ubicado en lugares de máxima afluencia donde se ofrece información de interés al visitante."@es ,
                                                "Espai ubicat en llocs de màxima afluència on s'ofereix informació d'interès al visitant."@ca ,
                                                "Espai ubicat en llocs de màxima afluència on s'oferix informació d'interès al visitant."@ca-valencia ,
@@ -12015,14 +12008,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                                                         :Route
                                                                         :TourismOrRelatedFacility
                                                                         :TransportInfrastructure
-                                                                      )
-                                                        ]
-                                    ] ,
-                                    [ rdf:type owl:Restriction ;
-                                      owl:onProperty :offeredBy ;
-                                      owl:allValuesFrom [ rdf:type owl:Class ;
-                                                          owl:unionOf ( :DestinationExperience
-                                                                        :TourismService
                                                                       )
                                                         ]
                                     ] ,
@@ -12383,12 +12368,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#TouristInformationOffice
 :TouristInformationOffice rdf:type owl:Class ;
-                          rdfs:subClassOf :PublicService ,
-                                          [ rdf:type owl:Restriction ;
-                                            owl:onProperty :availableLanguage ;
-                                            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                                            owl:onClass <http://www.w3.org/2004/02/skos/core#Concept>
-                                          ] ;
+                          rdfs:subClassOf :PublicService ;
                           rdfs:comment "Instalación física donde se prestan servicios de información turística, ya sea in situ o en línea, con el objetivo de satisfacer y mejorar las expectativas de los turistas una vez que se encuentran en el destino."@es ,
                                        "Instalación física onde se prestan servizos de información turística, presencialmente ou en liña, co obxectivo de satisfacer e mellorar as expectativas dos turistas unha vez que están no destino."@gl ,
                                        "Instal·lació física on es presten serveis d'informació turística, presencialment o en línia, amb l'objectiu de satisfer i millorar les expectatives dels turistes un cop són a la destinació."@ca ,
@@ -12758,15 +12738,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#VehicleRentalCompany
 :VehicleRentalCompany rdf:type owl:Class ;
-                      rdfs:subClassOf :PassengerTransportCompany ,
-                                      [ rdf:type owl:Restriction ;
-                                        owl:onProperty :hasAdditionalVehicleRentalAgencyService ;
-                                        owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
-                                      ] ,
-                                      [ rdf:type owl:Restriction ;
-                                        owl:onProperty :vehicleType ;
-                                        owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
-                                      ] ;
+                      rdfs:subClassOf :PassengerTransportCompany ;
                       rdfs:comment "Aldi baterako garraiobide bat behar duten bidaiariei epe laburrerako ibilgailuak alokatzeko zerbitzuak ematen dizkien merkataritza-entitatea."@eu ,
                                    "Commercial entity dedicated to providing short-term vehicle rental services to travelers who need a temporary means of transportation."@en ,
                                    "Entidad comercial que se dedica a proporcionar servicios de alquiler de vehículos a corto plazo a viajeros que necesitan un medio de transporte temporal."@es ,

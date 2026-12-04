@@ -647,6 +647,7 @@ It is possible that this annotation property is taken out in the future from the
 
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#adversityType">
+        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#Alert"/>
         <rdfs:range>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -1578,6 +1579,7 @@ It is possible that this annotation property is taken out in the future from the
 
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasAdditionalPetAccommodationService">
+        <rdfs:subPropertyOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalService"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
@@ -1618,6 +1620,7 @@ It is possible that this annotation property is taken out in the future from the
 
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasAdditionalPetFoodEstablishmentService">
+        <rdfs:subPropertyOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalService"/>
         <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#FoodEstablishment"/>
         <rdfs:range>
             <owl:Class>
@@ -1651,6 +1654,7 @@ It is possible that this annotation property is taken out in the future from the
 
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasAdditionalPetTourismResourceService">
+        <rdfs:subPropertyOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalService"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
@@ -1692,6 +1696,7 @@ It is possible that this annotation property is taken out in the future from the
 
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasAdditionalPetTransportService">
+        <rdfs:subPropertyOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalService"/>
         <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#TransportService"/>
         <rdfs:range>
             <owl:Class>
@@ -6554,14 +6559,21 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 
     <owl:DatatypeProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText">
-        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#ItineraryElement"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Alert"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#ItineraryElement"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
         <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
-        <rdfs:comment xml:lang="eu">Ibilbidearen barruko interesgunea, literal gisa adierazia.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Point of interest within the itinerary, expressed as literal value.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Punt d&apos;interès dins de l&apos;itinerari, expressat com a literal.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Punt d&apos;interès dins de l&apos;itinerari, expressat com a literal.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Punto de interese dentro do itinerario, expresado como un literal.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Punto de interés dentro del itinerario, expresado como un literal.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Erreferentziazko interesgunea, literal gisa adierazia.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Punt d&apos;interès de referència, expressat com a literal.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Punt d&apos;interès de referència, expressat com a literal.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Punto de interese de referencia, expresado como un literal.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Punto de interés de referencia, expresado como un literal.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Reference point of interest, expressed as a literal value.</rdfs:comment>
         <rdfs:label xml:lang="eu">erreferentziazko interesgunea (testua)</rdfs:label>
         <rdfs:label xml:lang="ca">punt d&apos;interès de referència (text)</rdfs:label>
         <rdfs:label xml:lang="ca-valencia">punt d&apos;interès de referència (text)</rdfs:label>
@@ -6569,8 +6581,8 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="es">punto de interés de referencia (texto)</rdfs:label>
         <rdfs:label xml:lang="en">reference point of interest (text)</rdfs:label>
         <annot:presentationOrderCategory>other</annot:presentationOrderCategory>
-        <annot:tooltip xml:lang="es">Indica puntos de interés dentro del itinerario a través de texto</annot:tooltip>
-        <annot:tooltip xml:lang="en">Indicates points of interest within the itinerary through text</annot:tooltip>
+        <annot:tooltip xml:lang="es">Indica el punto de interés de referencia a través de texto</annot:tooltip>
+        <annot:tooltip xml:lang="en">Indicates the reference point of interest through text</annot:tooltip>
     </owl:DatatypeProperty>
     
 
@@ -6762,12 +6774,12 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:comment xml:lang="gl">Perigos e outras dificultades derivadas do medio natural, como a temperatura, as precipitacións, o risco de caídas ou a facilidade de rescate ou autorrescate, que se poden atopar ao longo do percorrido.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut.</rdfs:comment>
-        <rdfs:label xml:lang="eu">Natura-ingurunearen gogortasuna</rdfs:label>
-        <rdfs:label xml:lang="es">Severidad del medio natural</rdfs:label>
-        <rdfs:label xml:lang="gl">Severidade do medio natural</rdfs:label>
-        <rdfs:label xml:lang="ca">Severitat del medi natural</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Severitat del medi natural</rdfs:label>
-        <rdfs:label xml:lang="en">Severity of the environment</rdfs:label>
+        <rdfs:label xml:lang="eu">natura-ingurunearen gogortasuna</rdfs:label>
+        <rdfs:label xml:lang="es">severidad del medio natural</rdfs:label>
+        <rdfs:label xml:lang="gl">severidade do medio natural</rdfs:label>
+        <rdfs:label xml:lang="ca">severitat del medi natural</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">severitat del medi natural</rdfs:label>
+        <rdfs:label xml:lang="en">severity of the environment</rdfs:label>
         <annot:presentationOrderCategory>other</annot:presentationOrderCategory>
         <annot:tooltip xml:lang="es">Asigna un valor entero del 1 al 5 para valorar la severidad del medio natural de la ruta, siendo 1 muy bajo y 5 muy alto.</annot:tooltip>
         <annot:tooltip xml:lang="en">Assigns an integer value from 1 to 5 to assess the severity of the natural environment of the route, where 1 is very low and 5 is very high</annot:tooltip>
@@ -6943,7 +6955,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-valencia">condicions del terreny</rdfs:label>
         <rdfs:label xml:lang="gl">condicións do terreo</rdfs:label>
         <rdfs:label xml:lang="eu">lurzoruaren baldintzak</rdfs:label>
-        <rdfs:label xml:lang="en">terrainConditions</rdfs:label>
+        <rdfs:label xml:lang="en">terrain conditions</rdfs:label>
         <annot:presentationOrderCategory>other</annot:presentationOrderCategory>
         <annot:tooltip xml:lang="es">Asigna un valor entero del 1 al 5 para valorar la dificultad relativa a las condiciones del terreno de la ruta, siendo 1 muy bajo y 5 muy alto</annot:tooltip>
         <annot:tooltip xml:lang="en">Assigns an integer value from 1 to 5 to assess the difficulty related to the terrain conditions of the route, where 1 is very low and 5 is very high</annot:tooltip>
@@ -7587,12 +7599,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Place"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#relatedTourismOrRelatedFacility"/>
                 <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
                 <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"/>
@@ -7745,19 +7751,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"/>
-                <owl:allValuesFrom>
-                    <owl:Class>
-                        <owl:unionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Event"/>
-                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Place"/>
-                        </owl:unionOf>
-                    </owl:Class>
-                </owl:allValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasDescription"/>
                 <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
                 <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#Description"/>
@@ -7765,7 +7758,28 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Event"/>
+                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Place"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:onClass>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#name"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText"/>
                 <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
                 <owl:onDataRange rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
             </owl:Restriction>
@@ -9916,12 +9930,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Place"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#relatedTo"/>
                 <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismEntity"/>
             </owl:Restriction>
@@ -10404,13 +10412,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasPriceClass"/>
                 <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
                 <owl:onClass rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasPriceSpecification"/>
-                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
-                <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#PriceSpecification"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -11226,7 +11227,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
                 <owl:onClass>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
@@ -11239,16 +11240,16 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onDataRange rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#position"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#position"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText"/>
                 <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
-                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+                <owl:onDataRange rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A point of interest with, optionally, the position or numerical order it occupies in the sequence of an itinerary.</rdfs:comment>
@@ -13579,12 +13580,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismEntity"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAcknowledgement"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Acknowledgement"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#additionalClassification"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
             </owl:Restriction>
@@ -14886,13 +14881,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#TemporaryTouristInformationPoint">
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#PublicService"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#availableLanguage"/>
-                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
-                <owl:onClass rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="es">Espacio ubicado en lugares de máxima afluencia donde se ofrece información de interés al visitante.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Espai ubicat en llocs de màxima afluència on s&apos;ofereix informació d&apos;interès al visitant.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Espai ubicat en llocs de màxima afluència on s&apos;oferix informació d&apos;interès al visitant.</rdfs:comment>
@@ -15295,19 +15283,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Route"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"/>
-                        </owl:unionOf>
-                    </owl:Class>
-                </owl:allValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offeredBy"/>
-                <owl:allValuesFrom>
-                    <owl:Class>
-                        <owl:unionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#DestinationExperience"/>
-                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismService"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -15811,13 +15786,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#TouristInformationOffice">
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#PublicService"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#availableLanguage"/>
-                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
-                <owl:onClass rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="es">Instalación física donde se prestan servicios de información turística, ya sea in situ o en línea, con el objetivo de satisfacer y mejorar las expectativas de los turistas una vez que se encuentran en el destino.</rdfs:comment>
         <rdfs:comment xml:lang="gl">Instalación física onde se prestan servizos de información turística, presencialmente ou en liña, co obxectivo de satisfacer e mellorar as expectativas dos turistas unha vez que están no destino.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Instal·lació física on es presten serveis d&apos;informació turística, presencialment o en línia, amb l&apos;objectiu de satisfer i millorar les expectatives dels turistes un cop són a la destinació.</rdfs:comment>
@@ -16288,18 +16256,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#VehicleRentalCompany">
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#PassengerTransportCompany"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalVehicleRentalAgencyService"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#vehicleType"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="eu">Aldi baterako garraiobide bat behar duten bidaiariei epe laburrerako ibilgailuak alokatzeko zerbitzuak ematen dizkien merkataritza-entitatea.</rdfs:comment>
         <rdfs:comment xml:lang="en">Commercial entity dedicated to providing short-term vehicle rental services to travelers who need a temporary means of transportation.</rdfs:comment>
         <rdfs:comment xml:lang="es">Entidad comercial que se dedica a proporcionar servicios de alquiler de vehículos a corto plazo a viajeros que necesitan un medio de transporte temporal.</rdfs:comment>
