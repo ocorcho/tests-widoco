@@ -18,7 +18,7 @@
 
 estur-kos:AdditionalTourismResourceService a skos:ConceptScheme ; 
     dct:issued "2024-05-24"^^xsd:date ;
-    dct:modified "2026-03-06"^^xsd:date ;
+    dct:modified "2026-12-04"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
@@ -45,14 +45,17 @@ estur-kos:AdditionalTourismResourceService a skos:ConceptScheme ;
 #
 #################################################################
 
+estur-additionaltourismresourceservice:AccessibleSignage a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTourismResourceService;
+  skos:prefLabel "Accessible signage"@en ;
+  skos:prefLabel "Señalética accesible"@es ;
+  skos:prefLabel "Senyalística accessible"@ca ;
+  skos:prefLabel "Senyalística accessible"@ca-valencia ;
+  skos:prefLabel "Sinalética accesible"@gl ;
+  skos:prefLabel "Seinaleztapen irisgarria"@eu .
+
 estur-additionaltourismresourceservice:Audiodescription a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Audiodescription"@en ;
   skos:prefLabel "Audiodescripción"@es ;
   skos:prefLabel "Audiodescripció"@ca ;
@@ -60,14 +63,17 @@ estur-additionaltourismresourceservice:Audiodescription a skos:Concept;
   skos:prefLabel "Audiodescrición"@gl ;
   skos:prefLabel "Audiodeskribapena"@eu .
 
+estur-additionaltourismresourceservice:Audioguide a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTourismResourceService;
+  skos:prefLabel "Audioguide"@en ;
+  skos:prefLabel "Audioguía"@es ;
+  skos:prefLabel "Audioguia"@ca ;
+  skos:prefLabel "Audioguia"@ca-valencia ;
+  skos:prefLabel "Audioguía"@gl ;
+  skos:prefLabel "Audiogida"@eu .
+
 estur-additionaltourismresourceservice:AugmentedReality a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Augmented reality"@en ;
   skos:prefLabel "Realidad aumentada"@es ;
   skos:prefLabel "Realitat augmentada"@ca ;
@@ -77,12 +83,6 @@ estur-additionaltourismresourceservice:AugmentedReality a skos:Concept;
 
 estur-additionaltourismresourceservice:EventVenue a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Event venue"@en ;
   skos:prefLabel "Lugar de celebración"@es ;
   skos:prefLabel "Lloc de celebració"@ca ;
@@ -90,14 +90,17 @@ estur-additionaltourismresourceservice:EventVenue a skos:Concept;
   skos:prefLabel "Lugar de celebración"@gl ;
   skos:prefLabel "Ospakizun-lekua"@eu .
 
+estur-additionaltourismresourceservice:FastLane a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTourismResourceService;
+  skos:prefLabel "Fast lane"@en ;
+  skos:prefLabel "Acceso prioritario"@es ;
+  skos:prefLabel "Accés prioritari"@ca ;
+  skos:prefLabel "Accés prioritari"@ca-valencia ;
+  skos:prefLabel "Acceso prioritario"@gl ;
+  skos:prefLabel "Lehentasunezko sarbidea"@eu .
+
 estur-additionaltourismresourceservice:Gamification a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Gamification"@en ;
   skos:prefLabel "Gamificación"@es ;
   skos:prefLabel "Gamificació"@ca ;
@@ -107,12 +110,6 @@ estur-additionaltourismresourceservice:Gamification a skos:Concept;
 
 estur-additionaltourismresourceservice:InformationPoint a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Information point"@en ;
   skos:prefLabel "Punto de información"@es ;
   skos:prefLabel "Punt d'informació"@ca ;
@@ -122,12 +119,6 @@ estur-additionaltourismresourceservice:InformationPoint a skos:Concept;
 
 estur-additionaltourismresourceservice:ParkingFacility a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Parking facility"@en ;
   skos:prefLabel "Aparcamiento"@es ;
   skos:prefLabel "Aparcament"@ca ;
@@ -137,12 +128,6 @@ estur-additionaltourismresourceservice:ParkingFacility a skos:Concept;
 
 estur-additionaltourismresourceservice:Shop a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Shop"@en ;
   skos:prefLabel "Tienda"@es ;
   skos:prefLabel "Botiga"@ca ;
@@ -150,14 +135,26 @@ estur-additionaltourismresourceservice:Shop a skos:Concept;
   skos:prefLabel "Tenda"@gl ;
   skos:prefLabel "Denda"@eu .
 
+estur-additionaltourismresourceservice:Signaling a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTourismResourceService;
+  skos:prefLabel "Signaling"@en ;
+  skos:prefLabel "Señalización"@es ;
+  skos:prefLabel "Senyalització"@ca ;
+  skos:prefLabel "Senyalització"@ca-valencia ;
+  skos:prefLabel "Sinalización"@gl ;
+  skos:prefLabel "Seinaleztapena"@eu .
+
+estur-additionaltourismresourceservice:Lighting a skos:Concept;
+  skos:inScheme estur-kos:AdditionalTourismResourceService;
+  skos:prefLabel "Ligthing"@en ;
+  skos:prefLabel "Alumbrado"@es ;
+  skos:prefLabel "Enllumenat"@ca ;
+  skos:prefLabel "Enllumenat"@ca-valencia ;
+  skos:prefLabel "Iluminación"@gl ;
+  skos:prefLabel "Argiteria"@eu .
+
 estur-additionaltourismresourceservice:Venue a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Venue"@en ;
   skos:prefLabel "Lugar"@es ;
   skos:prefLabel "Lloc"@ca ;
@@ -167,12 +164,6 @@ estur-additionaltourismresourceservice:Venue a skos:Concept;
 
 estur-additionaltourismresourceservice:VirtualReality a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Virtual reality"@en ;
   skos:prefLabel "Realidad virtual"@es ;
   skos:prefLabel "Realitat virtual"@ca ;
@@ -182,16 +173,9 @@ estur-additionaltourismresourceservice:VirtualReality a skos:Concept;
 
 estur-additionaltourismresourceservice:Wifi a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:note "Value generated from the original SEGITTUR ontology"@en;
-  skos:note "Valor generado a partir de la ontología de SEGITTUR original"@es;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca;
-  skos:note "Valor generat a partir de l'ontologia original de SEGITTUR"@ca-valencia;
-  skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
-  skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Wifi"@en ;
   skos:prefLabel "Wifi"@es ;
   skos:prefLabel "Wifi"@ca ;
   skos:prefLabel "Wifi"@ca-valencia ;
   skos:prefLabel "Wifi"@gl ;
   skos:prefLabel "Wifi"@eu .
-

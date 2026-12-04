@@ -1085,33 +1085,6 @@ xsd:time rdf:type rdfs:Datatype .
                                        <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" .
 
 
-###  https://ontologia.segittur.es/turismo/def/core#hasAdditionalHistoricalOrCulturalResourceService
-:hasAdditionalHistoricalOrCulturalResourceService rdf:type owl:ObjectProperty ;
-                                                  rdfs:subPropertyOf :hasAdditionalService ;
-                                                  rdfs:domain :HistoricalOrCulturalResource ;
-                                                  rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
-                                                                                    [ rdf:type owl:Restriction ;
-                                                                                      owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
-                                                                                      owl:hasValue <https://ontologia.segittur.es/turismo/kos/AdditionalHistoricalOrCulturalResourceService>
-                                                                                    ]
-                                                                                  ) ;
-                                                               rdf:type owl:Class
-                                                             ] ;
-                                                  rdfs:comment "Baliabide historiko edo kultural batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko."@eu ,
-                                                               "Complementary or additional services that a historical or cultural resource may offer alongside its main service or activity in order to enhance or improve the user experience."@en ,
-                                                               "Serveis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca ,
-                                                               "Servicios complementarios o adicionales que puede ofrecer un recurso histórico o cultural junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es ,
-                                                               "Servicis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servici o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca-valencia ,
-                                                               "Servizos complementarios ou adicionais que pode ofrecer un recurso histórico ou cultural xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario."@gl ;
-                                                  rdfs:label "baliabide historiko edo kulturalaren zerbitzu gehigarria du"@eu ,
-                                                             "has additional historical or cultural resource service"@en ,
-                                                             "ten servizo adicional do recurso histórico ou cultural"@gl ,
-                                                             "tiene servicio adicional del recurso histórico o cultural"@es ,
-                                                             "té servei addicional del recurs històric o cultural"@ca ,
-                                                             "té servici addicional del recurs històric o cultural"@ca-valencia ;
-                                                  <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" .
-
-
 ###  https://ontologia.segittur.es/turismo/def/core#hasAdditionalInformation
 :hasAdditionalInformation rdf:type owl:ObjectProperty ;
                           rdfs:domain [ rdf:type owl:Class ;
@@ -1305,33 +1278,6 @@ xsd:time rdf:type rdfs:Datatype .
                                              "té servei addicional de transport amb mascotes"@ca ,
                                              "té servici addicional de transport amb mascotes"@ca-valencia ;
                                   <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" .
-
-
-###  https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService
-:hasAdditionalRouteService rdf:type owl:ObjectProperty ;
-                           rdfs:subPropertyOf :hasAdditionalService ;
-                           rdfs:domain :Route ;
-                           rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
-                                                             [ rdf:type owl:Restriction ;
-                                                               owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
-                                                               owl:hasValue <https://ontologia.segittur.es/turismo/kos/AdditionalRouteService>
-                                                             ]
-                                                           ) ;
-                                        rdf:type owl:Class
-                                      ] ;
-                           rdfs:comment "Complementary or additional services that a route may offer alongside its main service or activity in order to enhance or improve the user experience."@en ,
-                                        "Ibilbide batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko."@eu ,
-                                        "Serveis complementaris o addicionals que pot oferir una ruta juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca ,
-                                        "Servicios complementarios o adicionales que puede ofrecer una ruta junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es ,
-                                        "Servicis complementaris o addicionals que pot oferir una ruta juntament amb el seu servici o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca-valencia ,
-                                        "Servizos complementarios ou adicionais que pode ofrecer unha ruta xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario."@gl ;
-                           rdfs:label "has additional route service"@en ,
-                                      "ibilbidearen zerbitzu gehigarria du"@eu ,
-                                      "ten servizo adicional da ruta"@gl ,
-                                      "tiene servicio adicional de la ruta"@es ,
-                                      "té servei addicional de la ruta"@ca ,
-                                      "té servici addicional de la ruta"@ca-valencia ;
-                           <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" .
 
 
 ###  https://ontologia.segittur.es/turismo/def/core#hasAdditionalService
@@ -3061,7 +3007,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#trailType
 :trailType rdf:type owl:ObjectProperty ;
-           rdfs:domain :Route ;
+           rdfs:domain [ rdf:type owl:Class ;
+                         owl:unionOf ( :Route
+                                       :Trail
+                                     )
+                       ] ;
            rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
                                              [ rdf:type owl:Restriction ;
                                                owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
@@ -3810,7 +3760,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#downhillElevation
 :downhillElevation rdf:type owl:DatatypeProperty ;
-                   rdfs:domain :Route ;
+                   rdfs:domain [ rdf:type owl:Class ;
+                                 owl:unionOf ( :Route
+                                               :Trail
+                                             )
+                               ] ;
                    rdfs:range xsd:string ;
                    rdfs:comment "Diferencia de altura que se pierde al descender desde un punto más alto hasta uno más bajo en un recorrido, ruta o terreno."@es ,
                                 "Diferenza de altura que se perde ao descender desde un punto máis alto ata un máis baixo nun percorrido, ruta ou terreo."@gl ,
@@ -4031,7 +3985,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#highestAltitude
 :highestAltitude rdf:type owl:DatatypeProperty ;
-                 rdfs:domain :Route ;
+                 rdfs:domain [ rdf:type owl:Class ;
+                               owl:unionOf ( :Route
+                                             :Trail
+                                           )
+                             ] ;
                  rdfs:range rdf:langString ;
                  rdfs:comment "Ibilbide batek itsas mailarekiko altueran lortzen duen goiko muga."@eu ,
                               "Límit superior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar."@ca ,
@@ -4176,7 +4134,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#length
 :length rdf:type owl:DatatypeProperty ;
-        rdfs:domain :Route ;
+        rdfs:domain [ rdf:type owl:Class ;
+                      owl:unionOf ( :Route
+                                    :Trail
+                                  )
+                    ] ;
         rdfs:range rdf:langString ;
         rdfs:comment "Distancia total del recorrido."@es ,
                      "Distancia total do percorrido."@gl ,
@@ -4253,7 +4215,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#lowestAltitude
 :lowestAltitude rdf:type owl:DatatypeProperty ;
-                rdfs:domain :Route ;
+                rdfs:domain [ rdf:type owl:Class ;
+                              owl:unionOf ( :Route
+                                            :Trail
+                                          )
+                            ] ;
                 rdfs:range rdf:langString ;
                 rdfs:comment "Ibilbide batek itsas mailarekiko altueran lortzen duen beheko muga"@eu ,
                              "Límit inferior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar"@ca ,
@@ -4962,7 +4928,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#physicalEffort
 :physicalEffort rdf:type owl:DatatypeProperty ;
-                rdfs:domain :Route ;
+                rdfs:domain [ rdf:type owl:Class ;
+                              owl:unionOf ( :Route
+                                            :Trail
+                                          )
+                            ] ;
                 rdfs:range xsd:int ;
                 rdfs:comment "Amount of physical exertion required to complete the route, taking into account extension and unevenness (uphill and downhill), based on an average participant."@en ,
                              "Cantidad de esfuerzo físico necesario para completar la ruta, teniendo en cuenta la extensión y las irregularidades (subidas y bajadas), basado en un participante medio."@es ,
@@ -5257,7 +5227,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#routeNavigationOrientation
 :routeNavigationOrientation rdf:type owl:DatatypeProperty ;
-                            rdfs:domain :Route ;
+                            rdfs:domain [ rdf:type owl:Class ;
+                                          owl:unionOf ( :Route
+                                                        :Trail
+                                                      )
+                                        ] ;
                             rdfs:range xsd:int ;
                             rdfs:comment "Degree of difficulty in orientation, such as the presence of signs, well-marked trails, single-track trails or the presence of landmarks needed to complete the route."@en ,
                                          "Grado de dificultad en la orientación, como la presencia de señales, senderos bien señalizados, senderos de una sola vía o la presencia de puntos de referencia necesarios para completar la ruta."@es ,
@@ -5347,7 +5321,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#severityOfTheEnvironment
 :severityOfTheEnvironment rdf:type owl:DatatypeProperty ;
-                          rdfs:domain :Route ;
+                          rdfs:domain [ rdf:type owl:Class ;
+                                        owl:unionOf ( :Route
+                                                      :Trail
+                                                    )
+                                      ] ;
                           rdfs:range xsd:int ;
                           rdfs:comment "Dangers and other difficulties arising from the natural environment, such as temperature, rainfall, risk of falls, ease of rescue or self-rescue, which can be encountered along the way."@en ,
                                        "Ibilbidean aurki daitezkeen natura-ingurunetik eratorritako arriskuak eta beste zailtasun batzuk, hala nola tenperatura, prezipitazioak, erortzeko arriskua edo erreskaterako nahiz autoerreskaterako erraztasuna."@eu ,
@@ -5492,7 +5470,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#terrainConditions
 :terrainConditions rdf:type owl:DatatypeProperty ;
-                   rdfs:domain :Route ;
+                   rdfs:domain [ rdf:type owl:Class ;
+                                 owl:unionOf ( :Route
+                                               :Trail
+                                             )
+                               ] ;
                    rdfs:range xsd:int ;
                    rdfs:comment "Aspectes trobats a la ruta en relació amb el terreny i les seues condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca-valencia ,
                                 "Aspectes trobats a la ruta en relació amb el terreny i les seves condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca ,
@@ -5556,7 +5538,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#uphillElevation
 :uphillElevation rdf:type owl:DatatypeProperty ;
-                 rdfs:domain :Route ;
+                 rdfs:domain [ rdf:type owl:Class ;
+                               owl:unionOf ( :Route
+                                             :Trail
+                                           )
+                             ] ;
                  rdfs:range xsd:string ;
                  rdfs:comment "Diferencia de altura que se gana al ascender desde un punto más bajo hasta uno más alto en un recorrido, ruta o terreno."@es ,
                               "Diferenza de altura que se gaña ao ascender desde un punto máis baixo ata un máis alto nun percorrido, ruta ou terreo."@gl ,
@@ -8628,10 +8614,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                               rdfs:subClassOf :Place ,
                                               :TourismResource ,
                                               [ rdf:type owl:Restriction ;
-                                                owl:onProperty :hasAdditionalHistoricalOrCulturalResourceService ;
-                                                owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
-                                              ] ,
-                                              [ rdf:type owl:Restriction ;
                                                 owl:onProperty :paymentMethod ;
                                                 owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
                                               ] ,
@@ -10949,10 +10931,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
        rdfs:subClassOf :Place ,
                        :TourismResource ,
                        [ rdf:type owl:Restriction ;
-                         owl:onProperty :hasAdditionalRouteService ;
-                         owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
-                       ] ,
-                       [ rdf:type owl:Restriction ;
                          owl:onProperty :locomotionMode ;
                          owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
                        ] ,
@@ -12459,7 +12437,54 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#Trail
 :Trail rdf:type owl:Class ;
-       rdfs:subClassOf :NaturalResource ;
+       rdfs:subClassOf :NaturalResource ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :trailType ;
+                         owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :downhillElevation ;
+                         owl:allValuesFrom xsd:string
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :uphillElevation ;
+                         owl:allValuesFrom xsd:string
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :length ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange rdf:langString
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :highestAltitude ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange rdf:langString
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :lowestAltitude ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange rdf:langString
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :physicalEffort ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange xsd:int
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :routeNavigationOrientation ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange xsd:int
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :severityOfTheEnvironment ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange xsd:int
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :terrainConditions ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange xsd:int
+                       ] ;
        rdfs:comment "Bide, bidezidor edo bidexka oso txiki eta estua, oro har landa-eremuetan dagoena."@eu ,
                     "Road, path or path that is characterized by being very small and narrow and that is generally found in rural areas"@en ,
                     "Via, senda o camí que es caracteritza per ser molt petit i estret i que generalment es troba en zones rurals."@ca ,
@@ -13286,24 +13311,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                                                                rdfs:seeAlso <https://ontologia.segittur.es/turismo/def/core/kos/skos-AdditionalFoodEstablishmentService.ttl> .
 
 
-###  https://ontologia.segittur.es/turismo/kos/AdditionalHistoricalOrCulturalResourceService
-<https://ontologia.segittur.es/turismo/kos/AdditionalHistoricalOrCulturalResourceService> rdf:type owl:NamedIndividual ,
-                                                                                                   <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
-                                                                                          rdfs:comment "Baliabide historiko edo kultural batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko."@eu ,
-                                                                                                       "Complementary or additional services that a historical or cultural resource may offer alongside its main service or activity in order to enhance or improve the user experience."@en ,
-                                                                                                       "Serveis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca ,
-                                                                                                       "Servicios complementarios o adicionales que puede ofrecer un recurso histórico o cultural junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es ,
-                                                                                                       "Servicis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servici o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca-valencia ,
-                                                                                                       "Servizos complementarios ou adicionais que pode ofrecer un recurso histórico ou cultural xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario."@gl ;
-                                                                                          rdfs:label "Additional historical or cultural resource service"@es ,
-                                                                                                     "Baliabide historiko edo kulturalaren zerbitzu gehigarria"@eu ,
-                                                                                                     "Servei addicional del recurs històric o cultural"@ca ,
-                                                                                                     "Servici addicional del recurs històric o cultural"@ca-valencia ,
-                                                                                                     "Servicio adicional del recurso histórico o cultural"@en ,
-                                                                                                     "Servizo adicional do recurso histórico ou cultural"@gl ;
-                                                                                          rdfs:seeAlso <https://ontologia.segittur.es/turismo/def/core/kos/skos-AdditionalHistoricalOrCulturalResourceService.ttl> .
-
-
 ###  https://ontologia.segittur.es/turismo/kos/AdditionalLeisureAndCultureFacilityService
 <https://ontologia.segittur.es/turismo/kos/AdditionalLeisureAndCultureFacilityService> rdf:type owl:NamedIndividual ,
                                                                                                 <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
@@ -13410,24 +13417,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                                                                      "Servicio adicional de transporte con mascotas"@es ,
                                                                                      "Servizo adicional de transporte con mascotas"@gl ;
                                                                           rdfs:seeAlso <https://ontologia.segittur.es/turismo/def/core/kos/skos-AdditionalPetTransportService.ttl> .
-
-
-###  https://ontologia.segittur.es/turismo/kos/AdditionalRouteService
-<https://ontologia.segittur.es/turismo/kos/AdditionalRouteService> rdf:type owl:NamedIndividual ,
-                                                                            <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
-                                                                   rdfs:comment "Complementary or additional services that a route may offer alongside its main service or activity in order to enhance or improve the user experience."@en ,
-                                                                                "Ibilbide batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko."@eu ,
-                                                                                "Serveis complementaris o addicionals que pot oferir una ruta juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca ,
-                                                                                "Servicios complementarios o adicionales que puede ofrecer una ruta junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es ,
-                                                                                "Servicis complementaris o addicionals que pot oferir una ruta juntament amb el seu servici o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca-valencia ,
-                                                                                "Servizos complementarios ou adicionais que pode ofrecer unha ruta xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario."@gl ;
-                                                                   rdfs:label "Additional route service"@en ,
-                                                                              "Ibilbidearen zerbitzu gehigarria"@eu ,
-                                                                              "Servei addicional de la ruta"@ca ,
-                                                                              "Servici addicional de la ruta"@ca-valencia ,
-                                                                              "Servicio adicional de la ruta"@es ,
-                                                                              "Servizo adicional da ruta"@gl ;
-                                                                   rdfs:seeAlso <https://ontologia.segittur.es/turismo/def/core/kos/skos-AdditionalRouteService.ttl> .
 
 
 ###  https://ontologia.segittur.es/turismo/kos/AdditionalSportFacilityService
