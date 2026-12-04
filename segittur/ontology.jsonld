@@ -23,10 +23,10 @@
   "@id" : "_:genid1000",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#HolidayPackage"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
   } ]
 }, {
   "@id" : "_:genid1001",
@@ -35,10 +35,19 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
   } ]
 }, {
   "@id" : "_:genid1002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
+  } ]
+}, {
+  "@id" : "_:genid1003",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Acknowledgement"
@@ -47,7 +56,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAcknowledgement"
   } ]
 }, {
-  "@id" : "_:genid1003",
+  "@id" : "_:genid1004",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -56,7 +65,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
   } ]
 }, {
-  "@id" : "_:genid1004",
+  "@id" : "_:genid1005",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#SocialMediaProfile"
@@ -65,7 +74,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasSocialMediaProfile"
   } ]
 }, {
-  "@id" : "_:genid1005",
+  "@id" : "_:genid1006",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -74,7 +83,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#paymentMethod"
   } ]
 }, {
-  "@id" : "_:genid1006",
+  "@id" : "_:genid1007",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -83,7 +92,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
   } ]
 }, {
-  "@id" : "_:genid1007",
+  "@id" : "_:genid1008",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -92,20 +101,20 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
   } ]
 }, {
-  "@id" : "_:genid1008",
+  "@id" : "_:genid1009",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "_:genid1009"
+    "@id" : "_:genid1010"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
   } ]
 }, {
-  "@id" : "_:genid1009",
+  "@id" : "_:genid1010",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -115,7 +124,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1012",
+  "@id" : "_:genid1013",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -124,7 +133,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#additionalClassification"
   } ]
 }, {
-  "@id" : "_:genid1013",
+  "@id" : "_:genid1014",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -137,7 +146,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#registrationNumber"
   } ]
 }, {
-  "@id" : "_:genid1014",
+  "@id" : "_:genid1015",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Acknowledgement"
@@ -146,7 +155,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAcknowledgement"
   } ]
 }, {
-  "@id" : "_:genid1015",
+  "@id" : "_:genid1016",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#ContactPoint"
@@ -155,7 +164,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid1016",
+  "@id" : "_:genid1017",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#SocialMediaProfile"
@@ -164,7 +173,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasSocialMediaProfile"
   } ]
 }, {
-  "@id" : "_:genid1017",
+  "@id" : "_:genid1018",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
@@ -173,27 +182,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid1018",
+  "@id" : "_:genid1019",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid1019"
+    "@id" : "_:genid1020"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
-  } ]
-}, {
-  "@id" : "_:genid1019",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://ontologia.segittur.es/turismo/def/core#DestinationExperience"
-    }, {
-      "@id" : "https://ontologia.segittur.es/turismo/def/core#Event"
-    }, {
-      "@id" : "https://ontologia.segittur.es/turismo/def/core#SpecialOffer"
-    }, {
-      "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
-    } ]
   } ]
 }, {
   "@id" : "_:genid102",
@@ -205,42 +200,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#inScheme"
   } ]
 }, {
-  "@id" : "_:genid1024",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTo"
-  } ]
-}, {
-  "@id" : "_:genid1025",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#ContactPoint"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
-  } ]
-}, {
-  "@id" : "_:genid1026",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "_:genid1027"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
-  } ]
-}, {
-  "@id" : "_:genid1027",
+  "@id" : "_:genid1020",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -254,7 +214,56 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1032",
+  "@id" : "_:genid1025",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTo"
+  } ]
+}, {
+  "@id" : "_:genid1026",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#ContactPoint"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
+  } ]
+}, {
+  "@id" : "_:genid1027",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "_:genid1028"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
+  } ]
+}, {
+  "@id" : "_:genid1028",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://ontologia.segittur.es/turismo/def/core#DestinationExperience"
+    }, {
+      "@id" : "https://ontologia.segittur.es/turismo/def/core#Event"
+    }, {
+      "@id" : "https://ontologia.segittur.es/turismo/def/core#SpecialOffer"
+    }, {
+      "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1033",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -267,7 +276,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid1033",
+  "@id" : "_:genid1034",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -276,7 +285,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#additionalClassification"
   } ]
 }, {
-  "@id" : "_:genid1034",
+  "@id" : "_:genid1035",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Acknowledgement"
@@ -285,7 +294,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAcknowledgement"
   } ]
 }, {
-  "@id" : "_:genid1035",
+  "@id" : "_:genid1036",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -294,7 +303,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismResourceService"
   } ]
 }, {
-  "@id" : "_:genid1036",
+  "@id" : "_:genid1037",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#SocialMediaProfile"
@@ -303,7 +312,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasSocialMediaProfile"
   } ]
 }, {
-  "@id" : "_:genid1037",
+  "@id" : "_:genid1038",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -312,22 +321,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#additionalClassification"
   } ]
 }, {
-  "@id" : "_:genid1038",
+  "@id" : "_:genid1039",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#availableLanguage"
-  } ]
-}, {
-  "@id" : "_:genid1039",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#Acknowledgement"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAcknowledgement"
   } ]
 }, {
   "@id" : "_:genid104",
@@ -343,13 +343,22 @@
   "@id" : "_:genid1040",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#Acknowledgement"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAcknowledgement"
+  } ]
+}, {
+  "@id" : "_:genid1041",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#ContactPoint"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid1041",
+  "@id" : "_:genid1042",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Location"
@@ -358,7 +367,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasLocation"
   } ]
 }, {
-  "@id" : "_:genid1042",
+  "@id" : "_:genid1043",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PriceSpecification"
@@ -367,7 +376,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceSpecification"
   } ]
 }, {
-  "@id" : "_:genid1043",
+  "@id" : "_:genid1044",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Event"
@@ -376,7 +385,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedEvent"
   } ]
 }, {
-  "@id" : "_:genid1044",
+  "@id" : "_:genid1045",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
@@ -385,7 +394,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTo"
   } ]
 }, {
-  "@id" : "_:genid1045",
+  "@id" : "_:genid1046",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
@@ -394,7 +403,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid1046",
+  "@id" : "_:genid1047",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Schedule"
@@ -403,7 +412,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#serviceSchedule"
   } ]
 }, {
-  "@id" : "_:genid1047",
+  "@id" : "_:genid1048",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -412,7 +421,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
   } ]
 }, {
-  "@id" : "_:genid1048",
+  "@id" : "_:genid1049",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -421,7 +430,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
   } ]
 }, {
-  "@id" : "_:genid1049",
+  "@id" : "_:genid1050",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -434,7 +443,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid1050",
+  "@id" : "_:genid1051",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -443,7 +452,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#additionalClassification"
   } ]
 }, {
-  "@id" : "_:genid1051",
+  "@id" : "_:genid1052",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -456,16 +465,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#maximumAttendeeCapacity"
   } ]
 }, {
-  "@id" : "_:genid1052",
+  "@id" : "_:genid1053",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid1053"
+    "@id" : "_:genid1054"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#transportInfrastructureContains"
   } ]
 }, {
-  "@id" : "_:genid1053",
+  "@id" : "_:genid1054",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -475,7 +484,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1056",
+  "@id" : "_:genid1057",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -484,7 +493,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTransportInfrastructureService"
   } ]
 }, {
-  "@id" : "_:genid1057",
+  "@id" : "_:genid1058",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -493,22 +502,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#additionalClassification"
   } ]
 }, {
-  "@id" : "_:genid1058",
+  "@id" : "_:genid1059",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PassengerTransportCompany"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
-  } ]
-}, {
-  "@id" : "_:genid1059",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#freeLuggage"
   } ]
 }, {
   "@id" : "_:genid106",
@@ -523,10 +523,10 @@
   "@id" : "_:genid1060",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTravelAgencyService"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#freeLuggage"
   } ]
 }, {
   "@id" : "_:genid1061",
@@ -535,19 +535,28 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalWineTourismFacilityService"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTravelAgencyService"
   } ]
 }, {
   "@id" : "_:genid1062",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid1063"
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalWineTourismFacilityService"
+  } ]
+}, {
+  "@id" : "_:genid1063",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "_:genid1064"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#naturalResourceContains"
   } ]
 }, {
-  "@id" : "_:genid1063",
+  "@id" : "_:genid1064",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -559,7 +568,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1067",
+  "@id" : "_:genid1068",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -568,7 +577,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceClass"
   } ]
 }, {
-  "@id" : "_:genid1068",
+  "@id" : "_:genid1069",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -577,7 +586,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#vehicleExperienceType"
   } ]
 }, {
-  "@id" : "_:genid1069",
+  "@id" : "_:genid1070",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -586,7 +595,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
   } ]
 }, {
-  "@id" : "_:genid1070",
+  "@id" : "_:genid1071",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -595,7 +604,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalVehicleRentalAgencyService"
   } ]
 }, {
-  "@id" : "_:genid1071",
+  "@id" : "_:genid1072",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -604,7 +613,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#vehicleType"
   } ]
 }, {
-  "@id" : "_:genid1072",
+  "@id" : "_:genid1073",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -613,7 +622,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalWineTourismFacilityService"
   } ]
 }, {
-  "@id" : "_:genid1073",
+  "@id" : "_:genid1074",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -626,7 +635,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid1074",
+  "@id" : "_:genid1075",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
@@ -639,7 +648,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid1075",
+  "@id" : "_:genid1076",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -652,7 +661,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#additionalVisibilityCriteria"
   } ]
 }, {
-  "@id" : "_:genid1076",
+  "@id" : "_:genid1077",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -2960,13 +2969,22 @@
   "@id" : "_:genid616",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#Itinerary"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#itinerary"
+  } ]
+}, {
+  "@id" : "_:genid617",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#ComplementaryActivitiesCompany"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
   } ]
 }, {
-  "@id" : "_:genid617",
+  "@id" : "_:genid618",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -2979,7 +2997,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid618",
+  "@id" : "_:genid619",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -2988,7 +3006,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#timeOfTheDay"
   } ]
 }, {
-  "@id" : "_:genid619",
+  "@id" : "_:genid620",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -3001,7 +3019,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid620",
+  "@id" : "_:genid621",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3014,7 +3032,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#notIncluded"
   } ]
 }, {
-  "@id" : "_:genid621",
+  "@id" : "_:genid622",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3023,7 +3041,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
   } ]
 }, {
-  "@id" : "_:genid622",
+  "@id" : "_:genid623",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#AgrotourismExperience"
@@ -3032,7 +3050,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
   } ]
 }, {
-  "@id" : "_:genid623",
+  "@id" : "_:genid624",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3045,16 +3063,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceClass"
   } ]
 }, {
-  "@id" : "_:genid624",
+  "@id" : "_:genid625",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid625"
+    "@id" : "_:genid626"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#transportInfrastructureContains"
   } ]
 }, {
-  "@id" : "_:genid625",
+  "@id" : "_:genid626",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -3064,26 +3082,13 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid628",
+  "@id" : "_:genid629",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#adversityType"
-  } ]
-}, {
-  "@id" : "_:genid629",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#Description"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDescription"
-  } ],
-  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
   } ]
 }, {
   "@id" : "_:genid63",
@@ -3097,18 +3102,31 @@
 }, {
   "@id" : "_:genid630",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#Description"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDescription"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid631",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "_:genid631"
+    "@id" : "_:genid632"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"
   } ]
 }, {
-  "@id" : "_:genid631",
+  "@id" : "_:genid632",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -3116,19 +3134,6 @@
     }, {
       "@id" : "https://ontologia.segittur.es/turismo/def/core#Place"
     } ]
-  } ]
-}, {
-  "@id" : "_:genid634",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
-    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#name"
   } ]
 }, {
   "@id" : "_:genid635",
@@ -3141,7 +3146,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#name"
   } ]
 }, {
   "@id" : "_:genid636",
@@ -3151,10 +3156,10 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#validFrom"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText"
   } ]
 }, {
   "@id" : "_:genid637",
@@ -3167,16 +3172,20 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#date"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#validThrough"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#validFrom"
   } ]
 }, {
   "@id" : "_:genid638",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#beachType"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#validThrough"
   } ]
 }, {
   "@id" : "_:genid639",
@@ -3185,19 +3194,28 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasBeachService"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#beachType"
   } ]
 }, {
   "@id" : "_:genid640",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid641"
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasBeachService"
+  } ]
+}, {
+  "@id" : "_:genid641",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "_:genid642"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#naturalResourceContains"
   } ]
 }, {
-  "@id" : "_:genid641",
+  "@id" : "_:genid642",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -3209,7 +3227,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid645",
+  "@id" : "_:genid646",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PriceSpecification"
@@ -3218,7 +3236,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceSpecification"
   } ]
 }, {
-  "@id" : "_:genid646",
+  "@id" : "_:genid647",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Location"
@@ -3227,16 +3245,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#onSite"
   } ]
 }, {
-  "@id" : "_:genid647",
+  "@id" : "_:genid648",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid648"
+    "@id" : "_:genid649"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#transportInfrastructureContains"
   } ]
 }, {
-  "@id" : "_:genid648",
+  "@id" : "_:genid649",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -3256,7 +3274,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid651",
+  "@id" : "_:genid652",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Description"
@@ -3265,7 +3283,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDescription"
   } ]
 }, {
-  "@id" : "_:genid652",
+  "@id" : "_:genid653",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3278,7 +3296,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid653",
+  "@id" : "_:genid654",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -3287,7 +3305,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#url"
   } ]
 }, {
-  "@id" : "_:genid654",
+  "@id" : "_:genid655",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#date"
@@ -3296,7 +3314,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#validFrom"
   } ]
 }, {
-  "@id" : "_:genid655",
+  "@id" : "_:genid656",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#date"
@@ -3305,7 +3323,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#validThrough"
   } ]
 }, {
-  "@id" : "_:genid656",
+  "@id" : "_:genid657",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
@@ -3314,16 +3332,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid657",
+  "@id" : "_:genid658",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid658"
+    "@id" : "_:genid659"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
   } ]
 }, {
-  "@id" : "_:genid658",
+  "@id" : "_:genid659",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -3337,7 +3355,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid663",
+  "@id" : "_:genid664",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3350,7 +3368,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid664",
+  "@id" : "_:genid665",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -3359,7 +3377,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#app"
   } ]
 }, {
-  "@id" : "_:genid665",
+  "@id" : "_:genid666",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -3368,7 +3386,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#email"
   } ]
 }, {
-  "@id" : "_:genid666",
+  "@id" : "_:genid667",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -3377,7 +3395,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#instantMessagingService"
   } ]
 }, {
-  "@id" : "_:genid667",
+  "@id" : "_:genid668",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -3386,26 +3404,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#telephone"
   } ]
 }, {
-  "@id" : "_:genid668",
+  "@id" : "_:genid669",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#web"
-  } ]
-}, {
-  "@id" : "_:genid669",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#url"
   } ]
 }, {
   "@id" : "_:genid67",
@@ -3419,6 +3424,19 @@
 }, {
   "@id" : "_:genid670",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#url"
+  } ]
+}, {
+  "@id" : "_:genid671",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TimeSlot"
   } ],
@@ -3426,7 +3444,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTimeSlot"
   } ]
 }, {
-  "@id" : "_:genid671",
+  "@id" : "_:genid672",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3439,7 +3457,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid672",
+  "@id" : "_:genid673",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismDestination"
@@ -3448,7 +3466,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#author"
   } ]
 }, {
-  "@id" : "_:genid673",
+  "@id" : "_:genid674",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismDestination"
@@ -3457,7 +3475,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTourismDestination"
   } ]
 }, {
-  "@id" : "_:genid674",
+  "@id" : "_:genid675",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -3470,7 +3488,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid675",
+  "@id" : "_:genid676",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3483,16 +3501,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#longDescription"
   } ]
 }, {
-  "@id" : "_:genid676",
+  "@id" : "_:genid677",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid677"
+    "@id" : "_:genid678"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#naturalResourceContains"
   } ]
 }, {
-  "@id" : "_:genid677",
+  "@id" : "_:genid678",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -3504,7 +3522,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid681",
+  "@id" : "_:genid682",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismDestination"
@@ -3513,7 +3531,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
   } ]
 }, {
-  "@id" : "_:genid682",
+  "@id" : "_:genid683",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3526,7 +3544,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasLocation"
   } ]
 }, {
-  "@id" : "_:genid683",
+  "@id" : "_:genid684",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3539,7 +3557,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#itinerary"
   } ]
 }, {
-  "@id" : "_:genid684",
+  "@id" : "_:genid685",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -3548,7 +3566,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#timeOfTheDay"
   } ]
 }, {
-  "@id" : "_:genid685",
+  "@id" : "_:genid686",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3561,7 +3579,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#endDateTime"
   } ]
 }, {
-  "@id" : "_:genid686",
+  "@id" : "_:genid687",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3570,7 +3588,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalDMCService"
   } ]
 }, {
-  "@id" : "_:genid687",
+  "@id" : "_:genid688",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3579,22 +3597,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalEducationalFacilityService"
   } ]
 }, {
-  "@id" : "_:genid688",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
-  } ]
-}, {
   "@id" : "_:genid689",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#availableLanguage"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
   } ]
 }, {
   "@id" : "_:genid69",
@@ -3613,10 +3622,19 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#eventType"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#availableLanguage"
   } ]
 }, {
   "@id" : "_:genid691",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#eventType"
+  } ]
+}, {
+  "@id" : "_:genid692",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Acknowledgement"
@@ -3625,7 +3643,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAcknowledgement"
   } ]
 }, {
-  "@id" : "_:genid692",
+  "@id" : "_:genid693",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3634,7 +3652,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalEventService"
   } ]
 }, {
-  "@id" : "_:genid693",
+  "@id" : "_:genid694",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#ContactPoint"
@@ -3643,7 +3661,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid694",
+  "@id" : "_:genid695",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PriceSpecification"
@@ -3652,7 +3670,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceSpecification"
   } ]
 }, {
-  "@id" : "_:genid695",
+  "@id" : "_:genid696",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#SocialMediaProfile"
@@ -3661,7 +3679,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasSocialMediaProfile"
   } ]
 }, {
-  "@id" : "_:genid696",
+  "@id" : "_:genid697",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Event"
@@ -3670,7 +3688,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasSubEvent"
   } ]
 }, {
-  "@id" : "_:genid697",
+  "@id" : "_:genid698",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Event"
@@ -3679,22 +3697,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasSuperEvent"
   } ]
 }, {
-  "@id" : "_:genid698",
+  "@id" : "_:genid699",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Place"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#nearTo"
-  } ]
-}, {
-  "@id" : "_:genid699",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTo"
   } ]
 }, {
   "@id" : "_:genid7",
@@ -3709,10 +3718,10 @@
   "@id" : "_:genid700",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTo"
   } ]
 }, {
   "@id" : "_:genid701",
@@ -3721,10 +3730,19 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
   } ]
 }, {
   "@id" : "_:genid702",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
+  } ]
+}, {
+  "@id" : "_:genid703",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Place"
@@ -3733,7 +3751,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#venue"
   } ]
 }, {
-  "@id" : "_:genid703",
+  "@id" : "_:genid704",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3746,7 +3764,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid704",
+  "@id" : "_:genid705",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3759,10 +3777,10 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#venue"
   } ]
 }, {
-  "@id" : "_:genid705",
+  "@id" : "_:genid706",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "_:genid706"
+    "@id" : "_:genid707"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
@@ -3772,7 +3790,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid706",
+  "@id" : "_:genid707",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -3780,19 +3798,6 @@
     }, {
       "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"
     } ]
-  } ]
-}, {
-  "@id" : "_:genid709",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#Schedule"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#eventSchedule"
   } ]
 }, {
   "@id" : "_:genid71",
@@ -3811,13 +3816,26 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#Schedule"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#eventSchedule"
+  } ]
+}, {
+  "@id" : "_:genid711",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#BookingChannel"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid711",
+  "@id" : "_:genid712",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3830,7 +3848,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasLocation"
   } ]
 }, {
-  "@id" : "_:genid712",
+  "@id" : "_:genid713",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3843,7 +3861,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasSuperEvent"
   } ]
 }, {
-  "@id" : "_:genid713",
+  "@id" : "_:genid714",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
@@ -3852,7 +3870,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#saleEndDate"
   } ]
 }, {
-  "@id" : "_:genid714",
+  "@id" : "_:genid715",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
@@ -3861,7 +3879,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#saleStartDate"
   } ]
 }, {
-  "@id" : "_:genid715",
+  "@id" : "_:genid716",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3874,7 +3892,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#maximumAttendeeCapacity"
   } ]
 }, {
-  "@id" : "_:genid716",
+  "@id" : "_:genid717",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3887,7 +3905,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#numberedSeats"
   } ]
 }, {
-  "@id" : "_:genid717",
+  "@id" : "_:genid718",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3900,7 +3918,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#outdoorEvent"
   } ]
 }, {
-  "@id" : "_:genid718",
+  "@id" : "_:genid719",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3913,7 +3931,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#saleEndDate"
   } ]
 }, {
-  "@id" : "_:genid719",
+  "@id" : "_:genid720",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3926,7 +3944,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#saleStartDate"
   } ]
 }, {
-  "@id" : "_:genid720",
+  "@id" : "_:genid721",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3935,7 +3953,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalEventAttendanceFacilityService"
   } ]
 }, {
-  "@id" : "_:genid721",
+  "@id" : "_:genid722",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3944,7 +3962,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
   } ]
 }, {
-  "@id" : "_:genid722",
+  "@id" : "_:genid723",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
@@ -3953,7 +3971,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid723",
+  "@id" : "_:genid724",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#RestaurantCompany"
@@ -3962,7 +3980,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
   } ]
 }, {
-  "@id" : "_:genid724",
+  "@id" : "_:genid725",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3975,7 +3993,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid725",
+  "@id" : "_:genid726",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#float"
@@ -3988,7 +4006,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid726",
+  "@id" : "_:genid727",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3997,7 +4015,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalFoodEstablishmentService"
   } ]
 }, {
-  "@id" : "_:genid727",
+  "@id" : "_:genid728",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4006,22 +4024,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
   } ]
 }, {
-  "@id" : "_:genid728",
+  "@id" : "_:genid729",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#menuOptions"
-  } ]
-}, {
-  "@id" : "_:genid729",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#GastronomicResource"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#offersGastronomicResource"
   } ]
 }, {
   "@id" : "_:genid73",
@@ -4037,23 +4046,19 @@
   "@id" : "_:genid730",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#GastronomicResource"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#servesCuisine"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#offersGastronomicResource"
   } ]
 }, {
   "@id" : "_:genid731",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#foodEstablishmentRating"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#servesCuisine"
   } ]
 }, {
   "@id" : "_:genid732",
@@ -4066,10 +4071,23 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceClass"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#foodEstablishmentRating"
   } ]
 }, {
   "@id" : "_:genid733",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceClass"
+  } ]
+}, {
+  "@id" : "_:genid734",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#float"
@@ -4082,16 +4100,16 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid734",
+  "@id" : "_:genid735",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid735"
+    "@id" : "_:genid736"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#naturalResourceContains"
   } ]
 }, {
-  "@id" : "_:genid735",
+  "@id" : "_:genid736",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -4103,7 +4121,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid739",
+  "@id" : "_:genid740",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -4116,7 +4134,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid740",
+  "@id" : "_:genid741",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -4129,7 +4147,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid741",
+  "@id" : "_:genid742",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4138,7 +4156,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#handicraftsType"
   } ]
 }, {
-  "@id" : "_:genid742",
+  "@id" : "_:genid743",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4147,7 +4165,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
   } ]
 }, {
-  "@id" : "_:genid743",
+  "@id" : "_:genid744",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4156,7 +4174,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalHistoricalOrCulturalResourceService"
   } ]
 }, {
-  "@id" : "_:genid744",
+  "@id" : "_:genid745",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4165,7 +4183,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#paymentMethod"
   } ]
 }, {
-  "@id" : "_:genid745",
+  "@id" : "_:genid746",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4174,7 +4192,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
   } ]
 }, {
-  "@id" : "_:genid746",
+  "@id" : "_:genid747",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4183,7 +4201,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
   } ]
 }, {
-  "@id" : "_:genid747",
+  "@id" : "_:genid748",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4196,26 +4214,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid748",
+  "@id" : "_:genid749",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#int"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#maximumAttendeeCapacity"
-  } ]
-}, {
-  "@id" : "_:genid749",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#publicAccess"
   } ]
 }, {
   "@id" : "_:genid75",
@@ -4229,6 +4234,19 @@
 }, {
   "@id" : "_:genid750",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#publicAccess"
+  } ]
+}, {
+  "@id" : "_:genid751",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismIntermediary"
   } ],
@@ -4236,7 +4254,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
   } ]
 }, {
-  "@id" : "_:genid751",
+  "@id" : "_:genid752",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4249,7 +4267,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#itinerary"
   } ]
 }, {
-  "@id" : "_:genid752",
+  "@id" : "_:genid753",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -4262,7 +4280,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid753",
+  "@id" : "_:genid754",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4275,7 +4293,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#isAllinclusive"
   } ]
 }, {
-  "@id" : "_:genid754",
+  "@id" : "_:genid755",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4288,7 +4306,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#notIncluded"
   } ]
 }, {
-  "@id" : "_:genid755",
+  "@id" : "_:genid756",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4301,7 +4319,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#parador"
   } ]
 }, {
-  "@id" : "_:genid756",
+  "@id" : "_:genid757",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#ItineraryElement"
@@ -4310,7 +4328,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasItineraryElement"
   } ]
 }, {
-  "@id" : "_:genid757",
+  "@id" : "_:genid758",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4323,20 +4341,20 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasItineraryElement"
   } ]
 }, {
-  "@id" : "_:genid758",
+  "@id" : "_:genid759",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "_:genid759"
+    "@id" : "_:genid760"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"
   } ]
 }, {
-  "@id" : "_:genid759",
+  "@id" : "_:genid760",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -4346,7 +4364,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid762",
+  "@id" : "_:genid763",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4359,7 +4377,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#position"
   } ]
 }, {
-  "@id" : "_:genid763",
+  "@id" : "_:genid764",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4372,7 +4390,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#refPointOfInterestAsText"
   } ]
 }, {
-  "@id" : "_:genid764",
+  "@id" : "_:genid765",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -4385,7 +4403,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid765",
+  "@id" : "_:genid766",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Description"
@@ -4394,7 +4412,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDescription"
   } ]
 }, {
-  "@id" : "_:genid766",
+  "@id" : "_:genid767",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4407,7 +4425,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid767",
+  "@id" : "_:genid768",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4416,22 +4434,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasLakeService"
   } ]
 }, {
-  "@id" : "_:genid768",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalLeisureAndCultureFacilityService"
-  } ]
-}, {
   "@id" : "_:genid769",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalLeisureAndCultureFacilityService"
   } ]
 }, {
   "@id" : "_:genid77",
@@ -4447,13 +4456,22 @@
   "@id" : "_:genid770",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
+  } ]
+}, {
+  "@id" : "_:genid771",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#municipality"
   } ]
 }, {
-  "@id" : "_:genid771",
+  "@id" : "_:genid772",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -4466,7 +4484,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid772",
+  "@id" : "_:genid773",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -4479,7 +4497,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid773",
+  "@id" : "_:genid774",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -4492,7 +4510,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid774",
+  "@id" : "_:genid775",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -4505,7 +4523,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid775",
+  "@id" : "_:genid776",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -4518,7 +4536,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid776",
+  "@id" : "_:genid777",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -4531,7 +4549,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid777",
+  "@id" : "_:genid778",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4544,7 +4562,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#county"
   } ]
 }, {
-  "@id" : "_:genid778",
+  "@id" : "_:genid779",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4557,7 +4575,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#island"
   } ]
 }, {
-  "@id" : "_:genid779",
+  "@id" : "_:genid780",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4570,7 +4588,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid780",
+  "@id" : "_:genid781",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#float"
@@ -4583,7 +4601,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid781",
+  "@id" : "_:genid782",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#int"
@@ -4596,7 +4614,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid782",
+  "@id" : "_:genid783",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#int"
@@ -4609,16 +4627,16 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid783",
+  "@id" : "_:genid784",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid784"
+    "@id" : "_:genid785"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#naturalResourceContains"
   } ]
 }, {
-  "@id" : "_:genid784",
+  "@id" : "_:genid785",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -4630,22 +4648,13 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid788",
+  "@id" : "_:genid789",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismDestination"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#author"
-  } ]
-}, {
-  "@id" : "_:genid789",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#audio"
   } ]
 }, {
   "@id" : "_:genid79",
@@ -4663,7 +4672,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#gamification"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#audio"
   } ]
 }, {
   "@id" : "_:genid791",
@@ -4672,7 +4681,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#gpx"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#gamification"
   } ]
 }, {
   "@id" : "_:genid792",
@@ -4681,16 +4690,16 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#pdf"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#gpx"
   } ]
 }, {
   "@id" : "_:genid793",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#secondaryImage"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#pdf"
   } ]
 }, {
   "@id" : "_:genid794",
@@ -4699,10 +4708,19 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#video"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#secondaryImage"
   } ]
 }, {
   "@id" : "_:genid795",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#video"
+  } ]
+}, {
+  "@id" : "_:genid796",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -4715,7 +4733,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid796",
+  "@id" : "_:genid797",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4728,7 +4746,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#logo"
   } ]
 }, {
-  "@id" : "_:genid797",
+  "@id" : "_:genid798",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4737,16 +4755,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#museumType"
   } ]
 }, {
-  "@id" : "_:genid798",
+  "@id" : "_:genid799",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid799"
+    "@id" : "_:genid800"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#naturalResourceContains"
   } ]
 }, {
-  "@id" : "_:genid799",
+  "@id" : "_:genid800",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -4758,7 +4776,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid803",
+  "@id" : "_:genid804",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4767,7 +4785,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#paymentMethod"
   } ]
 }, {
-  "@id" : "_:genid804",
+  "@id" : "_:genid805",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4776,7 +4794,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
   } ]
 }, {
-  "@id" : "_:genid805",
+  "@id" : "_:genid806",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4785,7 +4803,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
   } ]
 }, {
-  "@id" : "_:genid806",
+  "@id" : "_:genid807",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4798,7 +4816,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid807",
+  "@id" : "_:genid808",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#int"
@@ -4807,7 +4825,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#maximumAttendeeCapacity"
   } ]
 }, {
-  "@id" : "_:genid808",
+  "@id" : "_:genid809",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4818,15 +4836,6 @@
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#publicAccess"
-  } ]
-}, {
-  "@id" : "_:genid809",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid810"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#historicalOrCulturalResourceContains"
   } ]
 }, {
   "@id" : "_:genid81",
@@ -4840,6 +4849,15 @@
   } ]
 }, {
   "@id" : "_:genid810",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "_:genid811"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#historicalOrCulturalResourceContains"
+  } ]
+}, {
+  "@id" : "_:genid811",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -4849,7 +4867,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid813",
+  "@id" : "_:genid814",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -4858,7 +4876,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#dayOfTheWeek"
   } ]
 }, {
-  "@id" : "_:genid814",
+  "@id" : "_:genid815",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#DailyOpeningHours"
@@ -4867,7 +4885,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDailyOpeningHours"
   } ]
 }, {
-  "@id" : "_:genid815",
+  "@id" : "_:genid816",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Description"
@@ -4876,7 +4894,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDescription"
   } ]
 }, {
-  "@id" : "_:genid816",
+  "@id" : "_:genid817",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4889,7 +4907,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDailyOpeningHours"
   } ]
 }, {
-  "@id" : "_:genid817",
+  "@id" : "_:genid818",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4902,7 +4920,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#open24Hours"
   } ]
 }, {
-  "@id" : "_:genid818",
+  "@id" : "_:genid819",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4915,7 +4933,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#temporaryClosure"
   } ]
 }, {
-  "@id" : "_:genid819",
+  "@id" : "_:genid820",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4928,7 +4946,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#validFrom"
   } ]
 }, {
-  "@id" : "_:genid820",
+  "@id" : "_:genid821",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4941,16 +4959,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#validThrough"
   } ]
 }, {
-  "@id" : "_:genid821",
+  "@id" : "_:genid822",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid822"
+    "@id" : "_:genid823"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#historicalOrCulturalResourceContains"
   } ]
 }, {
-  "@id" : "_:genid822",
+  "@id" : "_:genid823",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -4960,26 +4978,13 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid825",
+  "@id" : "_:genid826",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PriceSpecification"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceSpecification"
-  } ]
-}, {
-  "@id" : "_:genid826",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#disabledParking"
   } ]
 }, {
   "@id" : "_:genid827",
@@ -4992,16 +4997,20 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#isIndoorParking"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#disabledParking"
   } ]
 }, {
   "@id" : "_:genid828",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalPartyAndEntertainmentFacilityService"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#isIndoorParking"
   } ]
 }, {
   "@id" : "_:genid829",
@@ -5010,7 +5019,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalPartyAndEntertainmentFacilityService"
   } ]
 }, {
   "@id" : "_:genid83",
@@ -5025,32 +5034,28 @@
   "@id" : "_:genid830",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"
+  } ]
+}, {
+  "@id" : "_:genid831",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid831",
+  "@id" : "_:genid832",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TransportService"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
-  } ]
-}, {
-  "@id" : "_:genid832",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
-    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#allowedPetAreasOnANonStrechtableLeash"
   } ]
 }, {
   "@id" : "_:genid833",
@@ -5063,7 +5068,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#allowedPetFreeRoamingAreas"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#allowedPetAreasOnANonStrechtableLeash"
   } ]
 }, {
   "@id" : "_:genid834",
@@ -5076,10 +5081,23 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#notPetFriendlyAreas"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#allowedPetFreeRoamingAreas"
   } ]
 }, {
   "@id" : "_:genid835",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#notPetFriendlyAreas"
+  } ]
+}, {
+  "@id" : "_:genid836",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5092,7 +5110,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#petAdmissionDeposit"
   } ]
 }, {
-  "@id" : "_:genid836",
+  "@id" : "_:genid837",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -5101,7 +5119,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#compulsoryZoosanitaryProduct"
   } ]
 }, {
-  "@id" : "_:genid837",
+  "@id" : "_:genid838",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -5110,7 +5128,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#species"
   } ]
 }, {
-  "@id" : "_:genid838",
+  "@id" : "_:genid839",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#date"
@@ -5119,7 +5137,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#endDateTime"
   } ]
 }, {
-  "@id" : "_:genid839",
+  "@id" : "_:genid840",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -5128,7 +5146,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#remarks"
   } ]
 }, {
-  "@id" : "_:genid840",
+  "@id" : "_:genid841",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
@@ -5137,7 +5155,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#startDateTime"
   } ]
 }, {
-  "@id" : "_:genid841",
+  "@id" : "_:genid842",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5150,7 +5168,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#civilLiabilityInsuranceRequired"
   } ]
 }, {
-  "@id" : "_:genid842",
+  "@id" : "_:genid843",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5163,7 +5181,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#disallowedDogBreeds"
   } ]
 }, {
-  "@id" : "_:genid843",
+  "@id" : "_:genid844",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5176,7 +5194,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#maximumNonStretchableLeashLength"
   } ]
 }, {
-  "@id" : "_:genid844",
+  "@id" : "_:genid845",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5189,7 +5207,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#microchipIdentificationRequired"
   } ]
 }, {
-  "@id" : "_:genid845",
+  "@id" : "_:genid846",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5202,7 +5220,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#minimumPetAge"
   } ]
 }, {
-  "@id" : "_:genid846",
+  "@id" : "_:genid847",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5215,7 +5233,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#minimumTimeRequiredSinceAntiRabiesVaccination"
   } ]
 }, {
-  "@id" : "_:genid847",
+  "@id" : "_:genid848",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5228,7 +5246,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#muzzleWearRequired"
   } ]
 }, {
-  "@id" : "_:genid848",
+  "@id" : "_:genid849",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5239,19 +5257,6 @@
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#nonStretchableLeashRequired"
-  } ]
-}, {
-  "@id" : "_:genid849",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#int"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#numberOfPetsAllowedPerEstablishment"
   } ]
 }, {
   "@id" : "_:genid85",
@@ -5274,7 +5279,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#int"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#numberOfPetsAllowedPerPerson"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#numberOfPetsAllowedPerEstablishment"
   } ]
 }, {
   "@id" : "_:genid851",
@@ -5287,10 +5292,23 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#int"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#numberOfPetsAllowedPerService"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#numberOfPetsAllowedPerPerson"
   } ]
 }, {
   "@id" : "_:genid852",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#int"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#numberOfPetsAllowedPerService"
+  } ]
+}, {
+  "@id" : "_:genid853",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5303,7 +5321,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#passportOrAnimalHealthCertificatedRequired"
   } ]
 }, {
-  "@id" : "_:genid853",
+  "@id" : "_:genid854",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5316,7 +5334,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#petAdmissionFee"
   } ]
 }, {
-  "@id" : "_:genid854",
+  "@id" : "_:genid855",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5329,7 +5347,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#petPermanenceInTravelContainerRequired"
   } ]
 }, {
-  "@id" : "_:genid855",
+  "@id" : "_:genid856",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5342,7 +5360,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#petWeightLimitation"
   } ]
 }, {
-  "@id" : "_:genid856",
+  "@id" : "_:genid857",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -5351,7 +5369,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#travelContainerType"
   } ]
 }, {
-  "@id" : "_:genid857",
+  "@id" : "_:genid858",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5364,7 +5382,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#brachycephalicPetsAllowed"
   } ]
 }, {
-  "@id" : "_:genid858",
+  "@id" : "_:genid859",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5377,7 +5395,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#minimumBookingTime"
   } ]
 }, {
-  "@id" : "_:genid859",
+  "@id" : "_:genid860",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5390,7 +5408,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#numberOfPetsAllowedPerTravelContainer"
   } ]
 }, {
-  "@id" : "_:genid860",
+  "@id" : "_:genid861",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5403,7 +5421,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#petsInHeatAllowed"
   } ]
 }, {
-  "@id" : "_:genid861",
+  "@id" : "_:genid862",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5416,7 +5434,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#travelContainerSize"
   } ]
 }, {
-  "@id" : "_:genid862",
+  "@id" : "_:genid863",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#AdditionalInformation"
@@ -5425,7 +5443,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalInformation"
   } ]
 }, {
-  "@id" : "_:genid863",
+  "@id" : "_:genid864",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#ContactPoint"
@@ -5434,7 +5452,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid864",
+  "@id" : "_:genid865",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#OpeningHours"
@@ -5443,7 +5461,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasOpeningHours"
   } ]
 }, {
-  "@id" : "_:genid865",
+  "@id" : "_:genid866",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Place"
@@ -5452,7 +5470,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#nearTo"
   } ]
 }, {
-  "@id" : "_:genid866",
+  "@id" : "_:genid867",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
@@ -5461,7 +5479,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTo"
   } ]
 }, {
-  "@id" : "_:genid867",
+  "@id" : "_:genid868",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5474,22 +5492,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasLocation"
   } ]
 }, {
-  "@id" : "_:genid868",
+  "@id" : "_:genid869",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#name"
-  } ]
-}, {
-  "@id" : "_:genid869",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid870"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#transportInfrastructureContains"
   } ]
 }, {
   "@id" : "_:genid87",
@@ -5502,6 +5511,15 @@
   } ]
 }, {
   "@id" : "_:genid870",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "_:genid871"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#transportInfrastructureContains"
+  } ]
+}, {
+  "@id" : "_:genid871",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -5511,7 +5529,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid873",
+  "@id" : "_:genid874",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Schedule"
@@ -5520,7 +5538,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#priceSchedule"
   } ]
 }, {
-  "@id" : "_:genid874",
+  "@id" : "_:genid875",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -5529,7 +5547,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#eligibleQuantity"
   } ]
 }, {
-  "@id" : "_:genid875",
+  "@id" : "_:genid876",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5542,7 +5560,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#isAccessibleForFree"
   } ]
 }, {
-  "@id" : "_:genid876",
+  "@id" : "_:genid877",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5555,7 +5573,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#maxPrice"
   } ]
 }, {
-  "@id" : "_:genid877",
+  "@id" : "_:genid878",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5568,7 +5586,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#minPrice"
   } ]
 }, {
-  "@id" : "_:genid878",
+  "@id" : "_:genid879",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5581,7 +5599,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#petDeposit"
   } ]
 }, {
-  "@id" : "_:genid879",
+  "@id" : "_:genid880",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5594,7 +5612,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#petFee"
   } ]
 }, {
-  "@id" : "_:genid880",
+  "@id" : "_:genid881",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5607,7 +5625,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#price"
   } ]
 }, {
-  "@id" : "_:genid881",
+  "@id" : "_:genid882",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5620,7 +5638,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#priceCurrency"
   } ]
 }, {
-  "@id" : "_:genid882",
+  "@id" : "_:genid883",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5633,7 +5651,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#taxesAndFeesIncluded"
   } ]
 }, {
-  "@id" : "_:genid883",
+  "@id" : "_:genid884",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Description"
@@ -5642,7 +5660,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDescription"
   } ]
 }, {
-  "@id" : "_:genid884",
+  "@id" : "_:genid885",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -5651,7 +5669,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#name"
   } ]
 }, {
-  "@id" : "_:genid885",
+  "@id" : "_:genid886",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#float"
@@ -5664,7 +5682,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid886",
+  "@id" : "_:genid887",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5677,7 +5695,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#discount"
   } ]
 }, {
-  "@id" : "_:genid887",
+  "@id" : "_:genid888",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5690,22 +5708,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#adaptedPublicRestroom"
   } ]
 }, {
-  "@id" : "_:genid888",
+  "@id" : "_:genid889",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#additionalClassification"
-  } ]
-}, {
-  "@id" : "_:genid889",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#stationType"
   } ]
 }, {
   "@id" : "_:genid89",
@@ -5730,6 +5739,15 @@
 }, {
   "@id" : "_:genid890",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#stationType"
+  } ]
+}, {
+  "@id" : "_:genid891",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
@@ -5741,7 +5759,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#publicTransportStopCode"
   } ]
 }, {
-  "@id" : "_:genid891",
+  "@id" : "_:genid892",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5754,16 +5772,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#publicTransportStopZone"
   } ]
 }, {
-  "@id" : "_:genid892",
+  "@id" : "_:genid893",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid893"
+    "@id" : "_:genid894"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#historicalOrCulturalResourceContains"
   } ]
 }, {
-  "@id" : "_:genid893",
+  "@id" : "_:genid894",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -5773,7 +5791,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid896",
+  "@id" : "_:genid897",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
@@ -5782,7 +5800,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#resortContains"
   } ]
 }, {
-  "@id" : "_:genid897",
+  "@id" : "_:genid898",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
@@ -5791,26 +5809,13 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid898",
+  "@id" : "_:genid899",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#FoodAndBeverageService"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
-  } ]
-}, {
-  "@id" : "_:genid899",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility"
   } ]
 }, {
   "@id" : "_:genid9",
@@ -5825,11 +5830,15 @@
 }, {
   "@id" : "_:genid900",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasRiverService"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility"
   } ]
 }, {
   "@id" : "_:genid901",
@@ -5838,7 +5847,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasRiverService"
   } ]
 }, {
   "@id" : "_:genid902",
@@ -5847,7 +5856,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#locomotionMode"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService"
   } ]
 }, {
   "@id" : "_:genid903",
@@ -5856,7 +5865,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#paymentMethod"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#locomotionMode"
   } ]
 }, {
   "@id" : "_:genid904",
@@ -5865,7 +5874,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#paymentMethod"
   } ]
 }, {
   "@id" : "_:genid905",
@@ -5874,7 +5883,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#trailType"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
   } ]
 }, {
   "@id" : "_:genid906",
@@ -5883,10 +5892,19 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#trailType"
   } ]
 }, {
   "@id" : "_:genid907",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
+  } ]
+}, {
+  "@id" : "_:genid908",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Itinerary"
@@ -5899,7 +5917,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid908",
+  "@id" : "_:genid909",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5912,7 +5930,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasContactPoint"
   } ]
 }, {
-  "@id" : "_:genid909",
+  "@id" : "_:genid910",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -5921,7 +5939,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#downhillElevation"
   } ]
 }, {
-  "@id" : "_:genid910",
+  "@id" : "_:genid911",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#int"
@@ -5930,7 +5948,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#maximumAttendeeCapacity"
   } ]
 }, {
-  "@id" : "_:genid911",
+  "@id" : "_:genid912",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -5939,7 +5957,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#uphillElevation"
   } ]
 }, {
-  "@id" : "_:genid912",
+  "@id" : "_:genid913",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -5952,7 +5970,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid913",
+  "@id" : "_:genid914",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -5965,7 +5983,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid914",
+  "@id" : "_:genid915",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5978,7 +5996,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#highestAltitude"
   } ]
 }, {
-  "@id" : "_:genid915",
+  "@id" : "_:genid916",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -5991,7 +6009,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#lowestAltitude"
   } ]
 }, {
-  "@id" : "_:genid916",
+  "@id" : "_:genid917",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6004,7 +6022,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#physicalEffort"
   } ]
 }, {
-  "@id" : "_:genid917",
+  "@id" : "_:genid918",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6017,7 +6035,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#publicAccess"
   } ]
 }, {
-  "@id" : "_:genid918",
+  "@id" : "_:genid919",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6030,7 +6048,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#routeNavigationOrientation"
   } ]
 }, {
-  "@id" : "_:genid919",
+  "@id" : "_:genid920",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6043,7 +6061,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#severityOfTheEnvironment"
   } ]
 }, {
-  "@id" : "_:genid920",
+  "@id" : "_:genid921",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6056,7 +6074,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#terrainConditions"
   } ]
 }, {
-  "@id" : "_:genid921",
+  "@id" : "_:genid922",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6065,7 +6083,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#byDay"
   } ]
 }, {
-  "@id" : "_:genid922",
+  "@id" : "_:genid923",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6074,7 +6092,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#byMonth"
   } ]
 }, {
-  "@id" : "_:genid923",
+  "@id" : "_:genid924",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Description"
@@ -6083,7 +6101,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDescription"
   } ]
 }, {
-  "@id" : "_:genid924",
+  "@id" : "_:genid925",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#int"
@@ -6092,7 +6110,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#byMonthDay"
   } ]
 }, {
-  "@id" : "_:genid925",
+  "@id" : "_:genid926",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#int"
@@ -6101,7 +6119,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#byMonthWeek"
   } ]
 }, {
-  "@id" : "_:genid926",
+  "@id" : "_:genid927",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -6110,7 +6128,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#duration"
   } ]
 }, {
-  "@id" : "_:genid927",
+  "@id" : "_:genid928",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
@@ -6119,7 +6137,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#endDateTime"
   } ]
 }, {
-  "@id" : "_:genid928",
+  "@id" : "_:genid929",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
@@ -6128,7 +6146,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#exceptDate"
   } ]
 }, {
-  "@id" : "_:genid929",
+  "@id" : "_:genid930",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
@@ -6137,7 +6155,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#startDateTime"
   } ]
 }, {
-  "@id" : "_:genid930",
+  "@id" : "_:genid931",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6150,7 +6168,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#singularTreeType"
   } ]
 }, {
-  "@id" : "_:genid931",
+  "@id" : "_:genid932",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6163,7 +6181,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid932",
+  "@id" : "_:genid933",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -6176,7 +6194,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid933",
+  "@id" : "_:genid934",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PriceSpecification"
@@ -6185,7 +6203,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceSpecification"
   } ]
 }, {
-  "@id" : "_:genid934",
+  "@id" : "_:genid935",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
@@ -6194,7 +6212,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid935",
+  "@id" : "_:genid936",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6203,7 +6221,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
   } ]
 }, {
-  "@id" : "_:genid936",
+  "@id" : "_:genid937",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6212,7 +6230,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#travelUnit"
   } ]
 }, {
-  "@id" : "_:genid937",
+  "@id" : "_:genid938",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6225,10 +6243,10 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTourismOrRelatedFacility"
   } ]
 }, {
-  "@id" : "_:genid938",
+  "@id" : "_:genid939",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "_:genid939"
+    "@id" : "_:genid940"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
@@ -6238,7 +6256,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid939",
+  "@id" : "_:genid940",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -6248,7 +6266,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid942",
+  "@id" : "_:genid943",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6261,7 +6279,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offerSchedule"
   } ]
 }, {
-  "@id" : "_:genid943",
+  "@id" : "_:genid944",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6270,7 +6288,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalSportFacilityService"
   } ]
 }, {
-  "@id" : "_:genid944",
+  "@id" : "_:genid945",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6279,16 +6297,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#sportsCentrePremises"
   } ]
 }, {
-  "@id" : "_:genid945",
+  "@id" : "_:genid946",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid946"
+    "@id" : "_:genid947"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#historicalOrCulturalResourceContains"
   } ]
 }, {
-  "@id" : "_:genid946",
+  "@id" : "_:genid947",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -6298,7 +6316,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid949",
+  "@id" : "_:genid950",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6307,7 +6325,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalWineTourismFacilityService"
   } ]
 }, {
-  "@id" : "_:genid950",
+  "@id" : "_:genid951",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#ComplementaryActivitiesCompany"
@@ -6316,35 +6334,22 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
   } ]
 }, {
-  "@id" : "_:genid951",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#saleEndDate"
-  } ]
-}, {
   "@id" : "_:genid952",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#saleStartDate"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#saleEndDate"
   } ]
 }, {
   "@id" : "_:genid953",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#saleEndDate"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#saleStartDate"
   } ]
 }, {
   "@id" : "_:genid954",
@@ -6357,10 +6362,23 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#saleStartDate"
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#saleEndDate"
   } ]
 }, {
   "@id" : "_:genid955",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#saleStartDate"
+  } ]
+}, {
+  "@id" : "_:genid956",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#time"
@@ -6373,7 +6391,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid956",
+  "@id" : "_:genid957",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#time"
@@ -6386,7 +6404,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid957",
+  "@id" : "_:genid958",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6395,16 +6413,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourService"
   } ]
 }, {
-  "@id" : "_:genid958",
+  "@id" : "_:genid959",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid959"
+    "@id" : "_:genid960"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offeredBy"
   } ]
 }, {
-  "@id" : "_:genid959",
+  "@id" : "_:genid960",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -6414,7 +6432,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid962",
+  "@id" : "_:genid963",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Itinerary"
@@ -6427,7 +6445,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid963",
+  "@id" : "_:genid964",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Place"
@@ -6440,7 +6458,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid964",
+  "@id" : "_:genid965",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6453,7 +6471,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasPriceClass"
   } ]
 }, {
-  "@id" : "_:genid965",
+  "@id" : "_:genid966",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -6462,7 +6480,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#timeOfTheDay"
   } ]
 }, {
-  "@id" : "_:genid966",
+  "@id" : "_:genid967",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -6475,7 +6493,7 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid967",
+  "@id" : "_:genid968",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6488,7 +6506,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#dramatisedTour"
   } ]
 }, {
-  "@id" : "_:genid968",
+  "@id" : "_:genid969",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6499,19 +6517,6 @@
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#isAllinclusive"
-  } ]
-}, {
-  "@id" : "_:genid969",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
-    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#notIncluded"
   } ]
 }, {
   "@id" : "_:genid97",
@@ -6526,6 +6531,19 @@
 }, {
   "@id" : "_:genid970",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ontologia.segittur.es/turismo/def/core#notIncluded"
+  } ]
+}, {
+  "@id" : "_:genid971",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Tour"
   } ],
@@ -6533,7 +6551,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
   } ]
 }, {
-  "@id" : "_:genid971",
+  "@id" : "_:genid972",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6542,7 +6560,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#tourSpecialty"
   } ]
 }, {
-  "@id" : "_:genid972",
+  "@id" : "_:genid973",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6555,7 +6573,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#registrationNumber"
   } ]
 }, {
-  "@id" : "_:genid973",
+  "@id" : "_:genid974",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6564,7 +6582,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#destinationType"
   } ]
 }, {
-  "@id" : "_:genid974",
+  "@id" : "_:genid975",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Acknowledgement"
@@ -6573,7 +6591,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAcknowledgement"
   } ]
 }, {
-  "@id" : "_:genid975",
+  "@id" : "_:genid976",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Alert"
@@ -6582,7 +6600,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAlert"
   } ]
 }, {
-  "@id" : "_:genid976",
+  "@id" : "_:genid977",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#SocialMediaProfile"
@@ -6591,16 +6609,16 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasSocialMediaProfile"
   } ]
 }, {
-  "@id" : "_:genid977",
+  "@id" : "_:genid978",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid978"
+    "@id" : "_:genid979"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#nearTo"
   } ]
 }, {
-  "@id" : "_:genid978",
+  "@id" : "_:genid979",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -6618,16 +6636,16 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid985",
+  "@id" : "_:genid986",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "_:genid986"
+    "@id" : "_:genid987"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
   } ]
 }, {
-  "@id" : "_:genid986",
+  "@id" : "_:genid987",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -6639,7 +6657,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid990",
+  "@id" : "_:genid991",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismDestination"
@@ -6648,7 +6666,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTourismDestination"
   } ]
 }, {
-  "@id" : "_:genid991",
+  "@id" : "_:genid992",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -6657,7 +6675,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#touristType"
   } ]
 }, {
-  "@id" : "_:genid992",
+  "@id" : "_:genid993",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Visibility"
@@ -6666,7 +6684,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#isVisible"
   } ]
 }, {
-  "@id" : "_:genid993",
+  "@id" : "_:genid994",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismDestination"
@@ -6675,7 +6693,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#relatedTourismDestination"
   } ]
 }, {
-  "@id" : "_:genid994",
+  "@id" : "_:genid995",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6688,7 +6706,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasDescription"
   } ]
 }, {
-  "@id" : "_:genid995",
+  "@id" : "_:genid996",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6701,7 +6719,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasMultimedia"
   } ]
 }, {
-  "@id" : "_:genid996",
+  "@id" : "_:genid997",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -6714,7 +6732,7 @@
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasAdditionalInformation"
   } ]
 }, {
-  "@id" : "_:genid997",
+  "@id" : "_:genid998",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onDataRange" : [ {
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
@@ -6727,22 +6745,13 @@
     "@value" : "1"
   } ]
 }, {
-  "@id" : "_:genid998",
+  "@id" : "_:genid999",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility"
-  } ]
-}, {
-  "@id" : "_:genid999",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#HolidayPackage"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ontologia.segittur.es/turismo/def/core#offers"
   } ]
 }, {
   "@id" : "http://purl.org/dc/elements/1.1/rights",
@@ -7901,6 +7910,8 @@
     "@id" : "_:genid619"
   }, {
     "@id" : "_:genid620"
+  }, {
+    "@id" : "_:genid621"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -7950,11 +7961,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   }, {
-    "@id" : "_:genid621"
-  }, {
     "@id" : "_:genid622"
   }, {
     "@id" : "_:genid623"
+  }, {
+    "@id" : "_:genid624"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -8004,7 +8015,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"
   }, {
-    "@id" : "_:genid624"
+    "@id" : "_:genid625"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -8100,19 +8111,19 @@
     "@value" : "Alerta"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid628"
-  }, {
     "@id" : "_:genid629"
   }, {
     "@id" : "_:genid630"
   }, {
-    "@id" : "_:genid634"
+    "@id" : "_:genid631"
   }, {
     "@id" : "_:genid635"
   }, {
     "@id" : "_:genid636"
   }, {
     "@id" : "_:genid637"
+  }, {
+    "@id" : "_:genid638"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#tooltip" : [ {
     "@language" : "eu",
@@ -8996,11 +9007,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#NaturalResource"
   }, {
-    "@id" : "_:genid638"
-  }, {
     "@id" : "_:genid639"
   }, {
     "@id" : "_:genid640"
+  }, {
+    "@id" : "_:genid641"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -9242,7 +9253,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"
   }, {
-    "@id" : "_:genid645"
+    "@id" : "_:genid646"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -9388,7 +9399,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#ContactPoint"
   }, {
-    "@id" : "_:genid646"
+    "@id" : "_:genid647"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -9728,7 +9739,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"
   }, {
-    "@id" : "_:genid647"
+    "@id" : "_:genid648"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -10450,8 +10461,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Acknowledgement"
   }, {
-    "@id" : "_:genid651"
-  }, {
     "@id" : "_:genid652"
   }, {
     "@id" : "_:genid653"
@@ -10459,6 +10468,8 @@
     "@id" : "_:genid654"
   }, {
     "@id" : "_:genid655"
+  }, {
+    "@id" : "_:genid656"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -11059,11 +11070,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"
   }, {
-    "@id" : "_:genid656"
-  }, {
     "@id" : "_:genid657"
   }, {
-    "@id" : "_:genid663"
+    "@id" : "_:genid658"
+  }, {
+    "@id" : "_:genid664"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -11163,8 +11174,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
-    "@id" : "_:genid664"
-  }, {
     "@id" : "_:genid665"
   }, {
     "@id" : "_:genid666"
@@ -11174,6 +11183,8 @@
     "@id" : "_:genid668"
   }, {
     "@id" : "_:genid669"
+  }, {
+    "@id" : "_:genid670"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -11415,9 +11426,9 @@
     "@value" : "Horario de apertura diario"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid670"
-  }, {
     "@id" : "_:genid671"
+  }, {
+    "@id" : "_:genid672"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -11467,13 +11478,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
-    "@id" : "_:genid672"
-  }, {
     "@id" : "_:genid673"
   }, {
     "@id" : "_:genid674"
   }, {
     "@id" : "_:genid675"
+  }, {
+    "@id" : "_:genid676"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -11523,7 +11534,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#NaturalResource"
   }, {
-    "@id" : "_:genid676"
+    "@id" : "_:genid677"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -11573,8 +11584,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
   }, {
-    "@id" : "_:genid681"
-  }, {
     "@id" : "_:genid682"
   }, {
     "@id" : "_:genid683"
@@ -11582,6 +11591,8 @@
     "@id" : "_:genid684"
   }, {
     "@id" : "_:genid685"
+  }, {
+    "@id" : "_:genid686"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -11631,7 +11642,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismIntermediary"
   }, {
-    "@id" : "_:genid686"
+    "@id" : "_:genid687"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -11873,9 +11884,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   }, {
-    "@id" : "_:genid687"
-  }, {
     "@id" : "_:genid688"
+  }, {
+    "@id" : "_:genid689"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -12165,8 +12176,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   }, {
-    "@id" : "_:genid689"
-  }, {
     "@id" : "_:genid690"
   }, {
     "@id" : "_:genid691"
@@ -12199,7 +12208,7 @@
   }, {
     "@id" : "_:genid705"
   }, {
-    "@id" : "_:genid709"
+    "@id" : "_:genid706"
   }, {
     "@id" : "_:genid710"
   }, {
@@ -12220,6 +12229,8 @@
     "@id" : "_:genid718"
   }, {
     "@id" : "_:genid719"
+  }, {
+    "@id" : "_:genid720"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -12269,9 +12280,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   }, {
-    "@id" : "_:genid720"
-  }, {
     "@id" : "_:genid721"
+  }, {
+    "@id" : "_:genid722"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -12321,7 +12332,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"
   }, {
-    "@id" : "_:genid722"
+    "@id" : "_:genid723"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -12793,11 +12804,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
   }, {
-    "@id" : "_:genid723"
-  }, {
     "@id" : "_:genid724"
   }, {
     "@id" : "_:genid725"
+  }, {
+    "@id" : "_:genid726"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -12847,8 +12858,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   }, {
-    "@id" : "_:genid726"
-  }, {
     "@id" : "_:genid727"
   }, {
     "@id" : "_:genid728"
@@ -12862,6 +12871,8 @@
     "@id" : "_:genid732"
   }, {
     "@id" : "_:genid733"
+  }, {
+    "@id" : "_:genid734"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -13007,7 +13018,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#NaturalResource"
   }, {
-    "@id" : "_:genid734"
+    "@id" : "_:genid735"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -13055,9 +13066,9 @@
     "@value" : "Pregunta freqüent"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid739"
-  }, {
     "@id" : "_:genid740"
+  }, {
+    "@id" : "_:genid741"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -13702,7 +13713,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#AgrotourismFacility"
   }, {
-    "@id" : "_:genid741"
+    "@id" : "_:genid742"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -13752,7 +13763,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   }, {
-    "@id" : "_:genid742"
+    "@id" : "_:genid743"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -13900,8 +13911,6 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismResource"
   }, {
-    "@id" : "_:genid743"
-  }, {
     "@id" : "_:genid744"
   }, {
     "@id" : "_:genid745"
@@ -13913,6 +13922,8 @@
     "@id" : "_:genid748"
   }, {
     "@id" : "_:genid749"
+  }, {
+    "@id" : "_:genid750"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -13962,8 +13973,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
   }, {
-    "@id" : "_:genid750"
-  }, {
     "@id" : "_:genid751"
   }, {
     "@id" : "_:genid752"
@@ -13971,6 +13980,8 @@
     "@id" : "_:genid753"
   }, {
     "@id" : "_:genid754"
+  }, {
+    "@id" : "_:genid755"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -14116,7 +14127,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#AccommodationEstablishment"
   }, {
-    "@id" : "_:genid755"
+    "@id" : "_:genid756"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -14312,9 +14323,9 @@
     "@value" : "Itinerary"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid756"
-  }, {
     "@id" : "_:genid757"
+  }, {
+    "@id" : "_:genid758"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -14362,11 +14373,11 @@
     "@value" : "Itinerary element"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid758"
-  }, {
-    "@id" : "_:genid762"
+    "@id" : "_:genid759"
   }, {
     "@id" : "_:genid763"
+  }, {
+    "@id" : "_:genid764"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -14558,7 +14569,7 @@
     "@value" : "Paraula clau"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid764"
+    "@id" : "_:genid765"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -14656,9 +14667,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#Acknowledgement"
   }, {
-    "@id" : "_:genid765"
-  }, {
     "@id" : "_:genid766"
+  }, {
+    "@id" : "_:genid767"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -14708,7 +14719,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#NaturalResource"
   }, {
-    "@id" : "_:genid767"
+    "@id" : "_:genid768"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -14806,9 +14817,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   }, {
-    "@id" : "_:genid768"
-  }, {
     "@id" : "_:genid769"
+  }, {
+    "@id" : "_:genid770"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -14956,8 +14967,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.opengis.net/ont/geosparql#Feature"
   }, {
-    "@id" : "_:genid770"
-  }, {
     "@id" : "_:genid771"
   }, {
     "@id" : "_:genid772"
@@ -14973,6 +14982,8 @@
     "@id" : "_:genid777"
   }, {
     "@id" : "_:genid778"
+  }, {
+    "@id" : "_:genid779"
   } ]
 }, {
   "@id" : "https://ontologia.segittur.es/turismo/def/core#Lodge",
@@ -15066,13 +15077,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
   }, {
-    "@id" : "_:genid779"
-  }, {
     "@id" : "_:genid780"
   }, {
     "@id" : "_:genid781"
   }, {
     "@id" : "_:genid782"
+  }, {
+    "@id" : "_:genid783"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -15554,7 +15565,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#NaturalResource"
   }, {
-    "@id" : "_:genid783"
+    "@id" : "_:genid784"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -15700,8 +15711,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
-    "@id" : "_:genid788"
-  }, {
     "@id" : "_:genid789"
   }, {
     "@id" : "_:genid790"
@@ -15717,6 +15726,8 @@
     "@id" : "_:genid795"
   }, {
     "@id" : "_:genid796"
+  }, {
+    "@id" : "_:genid797"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -15768,7 +15779,7 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#LeisureAndCultureFacility"
   }, {
-    "@id" : "_:genid797"
+    "@id" : "_:genid798"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -15866,7 +15877,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#NaturalResource"
   }, {
-    "@id" : "_:genid798"
+    "@id" : "_:genid799"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -15918,8 +15929,6 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismResource"
   }, {
-    "@id" : "_:genid803"
-  }, {
     "@id" : "_:genid804"
   }, {
     "@id" : "_:genid805"
@@ -15929,6 +15938,8 @@
     "@id" : "_:genid807"
   }, {
     "@id" : "_:genid808"
+  }, {
+    "@id" : "_:genid809"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -16074,7 +16085,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"
   }, {
-    "@id" : "_:genid809"
+    "@id" : "_:genid810"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -16218,8 +16229,6 @@
     "@value" : "Opening hours"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid813"
-  }, {
     "@id" : "_:genid814"
   }, {
     "@id" : "_:genid815"
@@ -16233,6 +16242,8 @@
     "@id" : "_:genid819"
   }, {
     "@id" : "_:genid820"
+  }, {
+    "@id" : "_:genid821"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -16522,7 +16533,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"
   }, {
-    "@id" : "_:genid821"
+    "@id" : "_:genid822"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -16572,11 +16583,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"
   }, {
-    "@id" : "_:genid825"
-  }, {
     "@id" : "_:genid826"
   }, {
     "@id" : "_:genid827"
+  }, {
+    "@id" : "_:genid828"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -16626,9 +16637,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   }, {
-    "@id" : "_:genid828"
-  }, {
     "@id" : "_:genid829"
+  }, {
+    "@id" : "_:genid830"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -16678,9 +16689,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"
   }, {
-    "@id" : "_:genid830"
-  }, {
     "@id" : "_:genid831"
+  }, {
+    "@id" : "_:genid832"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -16778,13 +16789,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PetAdmissionPolicy"
   }, {
-    "@id" : "_:genid832"
-  }, {
     "@id" : "_:genid833"
   }, {
     "@id" : "_:genid834"
   }, {
     "@id" : "_:genid835"
+  }, {
+    "@id" : "_:genid836"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -16832,8 +16843,6 @@
     "@value" : "Política de admisión de mascotas"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid836"
-  }, {
     "@id" : "_:genid837"
   }, {
     "@id" : "_:genid838"
@@ -16871,6 +16880,8 @@
     "@id" : "_:genid854"
   }, {
     "@id" : "_:genid855"
+  }, {
+    "@id" : "_:genid856"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -17112,8 +17123,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PetAdmissionPolicy"
   }, {
-    "@id" : "_:genid856"
-  }, {
     "@id" : "_:genid857"
   }, {
     "@id" : "_:genid858"
@@ -17123,6 +17132,8 @@
     "@id" : "_:genid860"
   }, {
     "@id" : "_:genid861"
+  }, {
+    "@id" : "_:genid862"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -17220,8 +17231,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
-    "@id" : "_:genid862"
-  }, {
     "@id" : "_:genid863"
   }, {
     "@id" : "_:genid864"
@@ -17233,6 +17242,8 @@
     "@id" : "_:genid867"
   }, {
     "@id" : "_:genid868"
+  }, {
+    "@id" : "_:genid869"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -17476,7 +17487,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"
   }, {
-    "@id" : "_:genid869"
+    "@id" : "_:genid870"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -17624,8 +17635,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
-    "@id" : "_:genid873"
-  }, {
     "@id" : "_:genid874"
   }, {
     "@id" : "_:genid875"
@@ -17643,6 +17652,8 @@
     "@id" : "_:genid881"
   }, {
     "@id" : "_:genid882"
+  }, {
+    "@id" : "_:genid883"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -17836,13 +17847,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PriceSpecification"
   }, {
-    "@id" : "_:genid883"
-  }, {
     "@id" : "_:genid884"
   }, {
     "@id" : "_:genid885"
   }, {
     "@id" : "_:genid886"
+  }, {
+    "@id" : "_:genid887"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -17988,7 +17999,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#PublicService"
   }, {
-    "@id" : "_:genid887"
+    "@id" : "_:genid888"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -18040,7 +18051,7 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   }, {
-    "@id" : "_:genid888"
+    "@id" : "_:genid889"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -18090,11 +18101,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"
   }, {
-    "@id" : "_:genid889"
-  }, {
     "@id" : "_:genid890"
   }, {
     "@id" : "_:genid891"
+  }, {
+    "@id" : "_:genid892"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -18144,7 +18155,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"
   }, {
-    "@id" : "_:genid892"
+    "@id" : "_:genid893"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -18386,7 +18397,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#AccommodationEstablishment"
   }, {
-    "@id" : "_:genid896"
+    "@id" : "_:genid897"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -18484,11 +18495,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"
   }, {
-    "@id" : "_:genid897"
-  }, {
     "@id" : "_:genid898"
   }, {
     "@id" : "_:genid899"
+  }, {
+    "@id" : "_:genid900"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -18586,7 +18597,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#NaturalResource"
   }, {
-    "@id" : "_:genid900"
+    "@id" : "_:genid901"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -18638,8 +18649,6 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismResource"
   }, {
-    "@id" : "_:genid901"
-  }, {
     "@id" : "_:genid902"
   }, {
     "@id" : "_:genid903"
@@ -18677,6 +18686,8 @@
     "@id" : "_:genid919"
   }, {
     "@id" : "_:genid920"
+  }, {
+    "@id" : "_:genid921"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -18920,8 +18931,6 @@
     "@value" : "Schedule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid921"
-  }, {
     "@id" : "_:genid922"
   }, {
     "@id" : "_:genid923"
@@ -18937,6 +18946,8 @@
     "@id" : "_:genid928"
   }, {
     "@id" : "_:genid929"
+  }, {
+    "@id" : "_:genid930"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -19082,7 +19093,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#NaturalResource"
   }, {
-    "@id" : "_:genid930"
+    "@id" : "_:genid931"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -19228,9 +19239,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
-    "@id" : "_:genid931"
-  }, {
     "@id" : "_:genid932"
+  }, {
+    "@id" : "_:genid933"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -19328,8 +19339,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   }, {
-    "@id" : "_:genid933"
-  }, {
     "@id" : "_:genid934"
   }, {
     "@id" : "_:genid935"
@@ -19340,7 +19349,9 @@
   }, {
     "@id" : "_:genid938"
   }, {
-    "@id" : "_:genid942"
+    "@id" : "_:genid939"
+  }, {
+    "@id" : "_:genid943"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -19392,7 +19403,7 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   }, {
-    "@id" : "_:genid943"
+    "@id" : "_:genid944"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -19490,7 +19501,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#SportFacility"
   }, {
-    "@id" : "_:genid944"
+    "@id" : "_:genid945"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "es",
@@ -19592,7 +19603,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"
   }, {
-    "@id" : "_:genid945"
+    "@id" : "_:genid946"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20316,7 +20327,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#AgrotourismFacility"
   }, {
-    "@id" : "_:genid949"
+    "@id" : "_:genid950"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20464,8 +20475,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
   }, {
-    "@id" : "_:genid950"
-  }, {
     "@id" : "_:genid951"
   }, {
     "@id" : "_:genid952"
@@ -20473,6 +20482,8 @@
     "@id" : "_:genid953"
   }, {
     "@id" : "_:genid954"
+  }, {
+    "@id" : "_:genid955"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20520,9 +20531,9 @@
     "@value" : "Time slot"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid955"
-  }, {
     "@id" : "_:genid956"
+  }, {
+    "@id" : "_:genid957"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20620,11 +20631,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
   }, {
-    "@id" : "_:genid957"
-  }, {
     "@id" : "_:genid958"
   }, {
-    "@id" : "_:genid962"
+    "@id" : "_:genid959"
   }, {
     "@id" : "_:genid963"
   }, {
@@ -20639,6 +20648,8 @@
     "@id" : "_:genid968"
   }, {
     "@id" : "_:genid969"
+  }, {
+    "@id" : "_:genid970"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20688,11 +20699,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"
   }, {
-    "@id" : "_:genid970"
-  }, {
     "@id" : "_:genid971"
   }, {
     "@id" : "_:genid972"
+  }, {
+    "@id" : "_:genid973"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20744,8 +20755,6 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   }, {
-    "@id" : "_:genid973"
-  }, {
     "@id" : "_:genid974"
   }, {
     "@id" : "_:genid975"
@@ -20754,11 +20763,13 @@
   }, {
     "@id" : "_:genid977"
   }, {
-    "@id" : "_:genid985"
+    "@id" : "_:genid978"
   }, {
-    "@id" : "_:genid990"
+    "@id" : "_:genid986"
   }, {
     "@id" : "_:genid991"
+  }, {
+    "@id" : "_:genid992"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20806,8 +20817,6 @@
     "@value" : "Turismo-entitatea"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid992"
-  }, {
     "@id" : "_:genid993"
   }, {
     "@id" : "_:genid994"
@@ -20817,6 +20826,8 @@
     "@id" : "_:genid996"
   }, {
     "@id" : "_:genid997"
+  }, {
+    "@id" : "_:genid998"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20866,13 +20877,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"
   }, {
-    "@id" : "_:genid998"
-  }, {
     "@id" : "_:genid999"
   }, {
     "@id" : "_:genid1000"
   }, {
     "@id" : "_:genid1001"
+  }, {
+    "@id" : "_:genid1002"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20924,8 +20935,6 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   }, {
-    "@id" : "_:genid1002"
-  }, {
     "@id" : "_:genid1003"
   }, {
     "@id" : "_:genid1004"
@@ -20938,9 +20947,11 @@
   }, {
     "@id" : "_:genid1008"
   }, {
-    "@id" : "_:genid1012"
+    "@id" : "_:genid1009"
   }, {
     "@id" : "_:genid1013"
+  }, {
+    "@id" : "_:genid1014"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -20990,8 +21001,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   }, {
-    "@id" : "_:genid1014"
-  }, {
     "@id" : "_:genid1015"
   }, {
     "@id" : "_:genid1016"
@@ -21000,15 +21009,17 @@
   }, {
     "@id" : "_:genid1018"
   }, {
-    "@id" : "_:genid1024"
+    "@id" : "_:genid1019"
   }, {
     "@id" : "_:genid1025"
   }, {
     "@id" : "_:genid1026"
   }, {
-    "@id" : "_:genid1032"
+    "@id" : "_:genid1027"
   }, {
     "@id" : "_:genid1033"
+  }, {
+    "@id" : "_:genid1034"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21058,13 +21069,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   }, {
-    "@id" : "_:genid1034"
-  }, {
     "@id" : "_:genid1035"
   }, {
     "@id" : "_:genid1036"
   }, {
     "@id" : "_:genid1037"
+  }, {
+    "@id" : "_:genid1038"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21114,8 +21125,6 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   }, {
-    "@id" : "_:genid1038"
-  }, {
     "@id" : "_:genid1039"
   }, {
     "@id" : "_:genid1040"
@@ -21141,6 +21150,8 @@
     "@id" : "_:genid1050"
   }, {
     "@id" : "_:genid1051"
+  }, {
+    "@id" : "_:genid1052"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21482,7 +21493,7 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"
   }, {
-    "@id" : "_:genid1052"
+    "@id" : "_:genid1053"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21534,9 +21545,9 @@
   }, {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismEntity"
   }, {
-    "@id" : "_:genid1056"
-  }, {
     "@id" : "_:genid1057"
+  }, {
+    "@id" : "_:genid1058"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21586,9 +21597,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
   }, {
-    "@id" : "_:genid1058"
-  }, {
     "@id" : "_:genid1059"
+  }, {
+    "@id" : "_:genid1060"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21638,7 +21649,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismIntermediary"
   }, {
-    "@id" : "_:genid1060"
+    "@id" : "_:genid1061"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21688,7 +21699,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#AgrotourismFacility"
   }, {
-    "@id" : "_:genid1061"
+    "@id" : "_:genid1062"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21882,7 +21893,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#NaturalResource"
   }, {
-    "@id" : "_:genid1062"
+    "@id" : "_:genid1063"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21932,9 +21943,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismService"
   }, {
-    "@id" : "_:genid1067"
-  }, {
     "@id" : "_:genid1068"
+  }, {
+    "@id" : "_:genid1069"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -21984,11 +21995,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"
   }, {
-    "@id" : "_:genid1069"
-  }, {
     "@id" : "_:genid1070"
   }, {
     "@id" : "_:genid1071"
+  }, {
+    "@id" : "_:genid1072"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -22278,7 +22289,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#AgrotourismFacility"
   }, {
-    "@id" : "_:genid1072"
+    "@id" : "_:genid1073"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -22426,11 +22437,11 @@
     "@value" : "Visibility"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid1073"
-  }, {
     "@id" : "_:genid1074"
   }, {
     "@id" : "_:genid1075"
+  }, {
+    "@id" : "_:genid1076"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -22772,7 +22783,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ontologia.segittur.es/turismo/def/core#AgrotourismFacility"
   }, {
-    "@id" : "_:genid1076"
+    "@id" : "_:genid1077"
   } ],
   "https://ontologia.segittur.es/turismo/def/annot#visibleResource" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",

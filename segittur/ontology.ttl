@@ -5986,6 +5986,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                          owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
                                        ] ,
                                        [ rdf:type owl:Restriction ;
+                                         owl:onProperty :itinerary ;
+                                         owl:allValuesFrom :Itinerary
+                                       ] ,
+                                       [ rdf:type owl:Restriction ;
                                          owl:onProperty :offeredBy ;
                                          owl:allValuesFrom :ComplementaryActivitiesCompany
                                        ] ,
