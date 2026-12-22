@@ -6,6 +6,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
    <h3 id="classes-headline" class="list">Clases</h3>
    <ul class="hlist">
       <li>
+         <a href="#Activity"
+            title="https://ontologia.segittur.es/turismo/def/core#Activity">Actividad</a>
+      </li>
+      <li>
          <a href="#AdventureActivity"
             title="https://ontologia.segittur.es/turismo/def/core#AdventureActivity">Actividad de aventura</a>
       </li>
@@ -56,6 +60,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#Aparthotel"
             title="https://ontologia.segittur.es/turismo/def/core#Aparthotel">Apartahotel</a>
+      </li>
+      <li>
+         <a href="#TouristApartment"
+            title="https://ontologia.segittur.es/turismo/def/core#TouristApartment">Apartamento turístico</a>
       </li>
       <li>
          <a href="#Arch"
@@ -180,10 +188,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#BasketballCourt"
             title="https://ontologia.segittur.es/turismo/def/core#BasketballCourt">Cancha de baloncesto</a>
-      </li>
-      <li>
-         <a href="#BikeLane"
-            title="https://ontologia.segittur.es/turismo/def/core#BikeLane">Carril bici</a>
       </li>
       <li>
          <a href="#ExchangeBureau"
@@ -378,6 +382,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#VATRefund"
             title="https://ontologia.segittur.es/turismo/def/core#VATRefund">Devolución de IVA</a>
+      </li>
+      <li>
+         <a href="#TechnicalDifficulty"
+            title="https://ontologia.segittur.es/turismo/def/core#TechnicalDifficulty">Dificultad técnica</a>
       </li>
       <li>
          <a href="#NightClub"
@@ -704,12 +712,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/def/core#Minaret">Minarete</a>
       </li>
       <li>
-         <a href="#NaturalViewPoint"
-            title="https://ontologia.segittur.es/turismo/def/core#NaturalViewPoint">Mirador natural</a>
-      </li>
-      <li>
-         <a href="#UrbanViewPoint"
-            title="https://ontologia.segittur.es/turismo/def/core#UrbanViewPoint">Mirador urbano</a>
+         <a href="#ViewPoint"
+            title="https://ontologia.segittur.es/turismo/def/core#ViewPoint">Mirador</a>
       </li>
       <li>
          <a href="#Monastery"
@@ -894,6 +898,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#TennisCourt"
             title="https://ontologia.segittur.es/turismo/def/core#TennisCourt">Pista de tenis</a>
+      </li>
+      <li>
+         <a href="#TripPlan"
+            title="https://ontologia.segittur.es/turismo/def/core#TripPlan">Plan de viaje</a>
       </li>
       <li>
          <a href="#Planetarium"
@@ -1184,6 +1192,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/def/core#Valley">Valle</a>
       </li>
       <li>
+         <a href="#Trip"
+            title="https://ontologia.segittur.es/turismo/def/core#Trip">Viaje</a>
+      </li>
+      <li>
          <a href="#WineShop"
             title="https://ontologia.segittur.es/turismo/def/core#WineShop">Vinoteca</a>
       </li>
@@ -1232,6 +1244,31 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/def/core#RecreationalArea">Área recreativa</a>
       </li>
    </ul>
+   <div class="entity" id="Activity">
+      <h3>Actividad<sup class="type-c" title="clase">c</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#Activity</p>
+      <div class="comment">
+         <span class="markdown">Experiencia consistente en una actividad que realiza una persona en un destino y que puede implicar la participación en actividades recreativas, culturales, deportivas, educativas o de otra índole.</span>
+      </div>
+      <dl class="description">
+         <dt>tiene superclases</dt>
+         <dd>
+            <a href="#DestinationExperience"
+               title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
+            <sup class="type-c" title="clase">c</sup>
+         </dd>
+         <dt>en dominio de</dt>
+         <dd>
+            <a href="#activitySchedule"
+               title="https://ontologia.segittur.es/turismo/def/core#activitySchedule">programación de la actividad</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>
+         </dd>
+      </dl>
+   </div>
    <div class="entity" id="AdventureActivity">
       <h3>Actividad de aventura<sup class="type-c" title="clase">c</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
@@ -1248,12 +1285,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             <a href="#TourismService"
                title="https://ontologia.segittur.es/turismo/def/core#TourismService">Servicio turístico</a>
             <sup class="type-c" title="clase">c</sup>
-         </dd>
-         <dt>en dominio de</dt>
-         <dd>
-            <a href="#technicalDifficulty"
-               title="https://ontologia.segittur.es/turismo/def/core#technicalDifficulty">dificultad técnica</a>
-            <sup class="type-op" title="Propiedad entre objetos">op</sup>
          </dd>
       </dl>
    </div>
@@ -1505,6 +1536,25 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#Aparthotel</p>
       <div class="comment">
          <span class="markdown">Apartotel donde se ofrece alojamiento en estudios o apartamentos.</span>
+      </div>
+      <dl class="description">
+         <dt>tiene superclases</dt>
+         <dd>
+            <a href="#AccommodationEstablishment"
+               title="https://ontologia.segittur.es/turismo/def/core#AccommodationEstablishment">Establecimiento alojativo</a>
+            <sup class="type-c" title="clase">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="TouristApartment">
+      <h3>Apartamento turístico<sup class="type-c" title="clase">c</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#TouristApartment</p>
+      <div class="comment">
+         <span class="markdown">Inmueble cuyo uso se cede en alquiler de modo habitual para hospedaje ocasional.</span>
       </div>
       <dl class="description">
          <dt>tiene superclases</dt>
@@ -2126,25 +2176,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dd>
             <a href="#SportFacility"
                title="https://ontologia.segittur.es/turismo/def/core#SportFacility">Instalación deportiva</a>
-            <sup class="type-c" title="clase">c</sup>
-         </dd>
-      </dl>
-   </div>
-   <div class="entity" id="BikeLane">
-      <h3>Carril bici<sup class="type-c" title="clase">c</sup>
-         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
-         </span>
-      </h3>
-      <p>
-         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#BikeLane</p>
-      <div class="comment">
-         <span class="markdown">Vía ciclista que discurre adosada a la calzada en uno o en doble sentido.</span>
-      </div>
-      <dl class="description">
-         <dt>tiene superclases</dt>
-         <dd>
-            <a href="#TransportInfrastructure"
-               title="https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure">Infraestructura de transporte</a>
             <sup class="type-c" title="clase">c</sup>
          </dd>
       </dl>
@@ -2913,7 +2944,7 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dt>en dominio de</dt>
          <dd>
             <a href="#resortContains"
-               title="https://ontologia.segittur.es/turismo/def/core#resortContains">resort contiene</a>
+               title="https://ontologia.segittur.es/turismo/def/core#resortContains">complejo turístico contiene</a>
             <sup class="type-op" title="Propiedad entre objetos">op</sup>
          </dd>
       </dl>
@@ -2941,8 +2972,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/kos/TrailType">Clasificación de las vías</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/VisibilityCriteria"
                title="https://ontologia.segittur.es/turismo/kos/VisibilityCriteria">Criterio de visibilidad</a>
-            <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty"
-               title="https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty">Dificultad técnica</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/DayOfTheWeek"
                title="https://ontologia.segittur.es/turismo/kos/DayOfTheWeek">Día de la semana</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/TourSpecialty"
@@ -2960,6 +2989,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/kos/LocomotionMode">Modo de transporte</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/PaymentMethod"
                title="https://ontologia.segittur.es/turismo/kos/PaymentMethod">Método de pago</a>
+            <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/DifficultyLevel"
+               title="https://ontologia.segittur.es/turismo/kos/DifficultyLevel">Nivel de dificultad</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/MenuOptions"
                title="https://ontologia.segittur.es/turismo/kos/MenuOptions">Opciones de menú</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform"
@@ -3000,6 +3031,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/kos/AdditionalTourService">Servicio adicional de la visita guiada</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/AdditionalPetTransportService"
                title="https://ontologia.segittur.es/turismo/kos/AdditionalPetTransportService">Servicio adicional de transporte con mascotas</a>
+            <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/AdditionalRouteService"
+               title="https://ontologia.segittur.es/turismo/kos/AdditionalRouteService">Servicio adicional de una ruta</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/AdditionalAccommodationService"
                title="https://ontologia.segittur.es/turismo/kos/AdditionalAccommodationService">Servicio adicional del alojamiento</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/AdditionalFoodEstablishmentService"
@@ -3054,6 +3087,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/kos/MuseumType">Tipo de museo</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/BeachType"
                title="https://ontologia.segittur.es/turismo/kos/BeachType">Tipo de playa</a>
+            <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/PaceType"
+               title="https://ontologia.segittur.es/turismo/kos/PaceType">Tipo de ritmo</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/AccommodationRateType"
                title="https://ontologia.segittur.es/turismo/kos/AccommodationRateType">Tipo de tarifa de alojamiento</a>
             <sup class="type-ni" title="Individuo">ni</sup>, <a href="#https://ontologia.segittur.es/turismo/kos/TouristType"
@@ -3255,6 +3290,33 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dd>
       </dl>
    </div>
+   <div class="entity" id="TechnicalDifficulty">
+      <h3>Dificultad técnica<sup class="type-c" title="clase">c</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#TechnicalDifficulty</p>
+      <div class="comment">
+         <span class="markdown">Dificultad técnica asociada a una ruta, considerando un nivel de dificultad y un modo de locomoción.</span>
+      </div>
+      <dl class="description">
+         <dt>tiene superclases</dt>
+         <dd/>
+         <dt>en dominio de</dt>
+         <dd>
+            <a href="#locomotionMode"
+               title="https://ontologia.segittur.es/turismo/def/core#locomotionMode">modalidad de locomoción</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>
+         </dd>
+         <dt>en rango de</dt>
+         <dd>
+            <a href="#technicalDifficulty"
+               title="https://ontologia.segittur.es/turismo/def/core#technicalDifficulty">dificultad técnica</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>
+         </dd>
+      </dl>
+   </div>
    <div class="entity" id="NightClub">
       <h3>Discoteca<sup class="type-c" title="clase">c</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
@@ -3314,7 +3376,11 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dd/>
          <dt>en dominio de</dt>
          <dd>
-            <a href="#position"
+            <a href="#startTime"
+               title="https://ontologia.segittur.es/turismo/def/core#startTime">hora de comienzo</a>
+            <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#endTime"
+               title="https://ontologia.segittur.es/turismo/def/core#endTime">hora de finalización</a>
+            <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#position"
                title="https://ontologia.segittur.es/turismo/def/core#position">posición</a>
             <sup class="type-dp" title="Propiedad de datos">dp</sup>
          </dd>
@@ -3516,6 +3582,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/def/core#TourismDestination">Destino turístico</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#Event"
                title="https://ontologia.segittur.es/turismo/def/core#Event">Evento</a>
+            <sup class="type-c" title="clase">c</sup>, <a href="#DestinationExperience"
+               title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#TransportInfrastructure"
                title="https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure">Infraestructura de transporte</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#TourismOrRelatedFacility"
@@ -3684,6 +3752,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/def/core#Hostel">Albergue</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#Aparthotel"
                title="https://ontologia.segittur.es/turismo/def/core#Aparthotel">Apartahotel</a>
+            <sup class="type-c" title="clase">c</sup>, <a href="#TouristApartment"
+               title="https://ontologia.segittur.es/turismo/def/core#TouristApartment">Apartamento turístico</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#Camping"
                title="https://ontologia.segittur.es/turismo/def/core#Camping">Camping</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#RuralHouse"
@@ -4017,9 +4087,31 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <dl class="description">
          <dt>tiene superclases</dt>
          <dd>
-            <a href="#TourismService"
-               title="https://ontologia.segittur.es/turismo/def/core#TourismService">Servicio turístico</a>
+            <a href="#TourismEntity"
+               title="https://ontologia.segittur.es/turismo/def/core#TourismEntity">Entidad turística</a>
             <sup class="type-c" title="clase">c</sup>
+         </dd>
+         <dt>tiene subclases</dt>
+         <dd>
+            <a href="#Activity"
+               title="https://ontologia.segittur.es/turismo/def/core#Activity">Actividad</a>
+            <sup class="type-c" title="clase">c</sup>, <a href="#Route"
+               title="https://ontologia.segittur.es/turismo/def/core#Route">Ruta</a>
+            <sup class="type-c" title="clase">c</sup>, <a href="#Trip"
+               title="https://ontologia.segittur.es/turismo/def/core#Trip">Viaje</a>
+            <sup class="type-c" title="clase">c</sup>
+         </dd>
+         <dt>en dominio de</dt>
+         <dd>
+            <a href="#pace"
+               title="https://ontologia.segittur.es/turismo/def/core#pace">ritmo</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>
+         </dd>
+         <dt>en rango de</dt>
+         <dd>
+            <a href="#relatedDestinationExperience"
+               title="https://ontologia.segittur.es/turismo/def/core#relatedDestinationExperience">experiencia en destino relacionada</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>
          </dd>
       </dl>
    </div>
@@ -4543,8 +4635,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/def/core#Airport">Aeropuerto</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#ParkingFacility"
                title="https://ontologia.segittur.es/turismo/def/core#ParkingFacility">Aparcamiento</a>
-            <sup class="type-c" title="clase">c</sup>, <a href="#BikeLane"
-               title="https://ontologia.segittur.es/turismo/def/core#BikeLane">Carril bici</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#BusStation"
                title="https://ontologia.segittur.es/turismo/def/core#BusStation">Estación de autobuses</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#EVChargingStation"
@@ -4961,10 +5051,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dd>
          <dt>en rango de</dt>
          <dd>
-            <a href="#relatedTourismOrRelatedFacility"
+            <a href="#resortContains"
+               title="https://ontologia.segittur.es/turismo/def/core#resortContains">complejo turístico contiene</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#relatedTourismOrRelatedFacility"
                title="https://ontologia.segittur.es/turismo/def/core#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>
-            <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#resortContains"
-               title="https://ontologia.segittur.es/turismo/def/core#resortContains">resort contiene</a>
             <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#hasTourismOrRelatedFacility"
                title="https://ontologia.segittur.es/turismo/def/core#hasTourismOrRelatedFacility">tiene recurso o instalación asociada</a>
             <sup class="type-op" title="Propiedad entre objetos">op</sup>
@@ -5011,12 +5101,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <dl class="description">
          <dt>tiene superclases</dt>
          <dd/>
-         <dt>en dominio de</dt>
-         <dd>
-            <a href="#hasItineraryElement"
-               title="https://ontologia.segittur.es/turismo/def/core#hasItineraryElement">tiene elemento del itinerario</a>
-            <sup class="type-op" title="Propiedad entre objetos">op</sup>
-         </dd>
          <dt>en rango de</dt>
          <dd>
             <a href="#itinerary"
@@ -5315,9 +5399,7 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dd>
          <dt>en rango de</dt>
          <dd>
-            <a href="#nearTo"
-               title="https://ontologia.segittur.es/turismo/def/core#nearTo">cerca de</a>
-            <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#venue"
+            <a href="#venue"
                title="https://ontologia.segittur.es/turismo/def/core#venue">lugar de celebración</a>
             <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#onSite"
                title="https://ontologia.segittur.es/turismo/def/core#onSite">presencial</a>
@@ -5443,40 +5525,23 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dd>
       </dl>
    </div>
-   <div class="entity" id="NaturalViewPoint">
-      <h3>Mirador natural<sup class="type-c" title="clase">c</sup>
+   <div class="entity" id="ViewPoint">
+      <h3>Mirador<sup class="type-c" title="clase">c</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
          </span>
       </h3>
       <p>
-         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#NaturalViewPoint</p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#ViewPoint</p>
       <div class="comment">
-         <span class="markdown">Lugar o punto elevado desde el cual puede contemplarse con facilidad un paisaje.</span>
-      </div>
-      <dl class="description">
-         <dt>tiene superclases</dt>
-         <dd>
-            <a href="#NaturalResource"
-               title="https://ontologia.segittur.es/turismo/def/core#NaturalResource">Recurso natural</a>
-            <sup class="type-c" title="clase">c</sup>
-         </dd>
-      </dl>
-   </div>
-   <div class="entity" id="UrbanViewPoint">
-      <h3>Mirador urbano<sup class="type-c" title="clase">c</sup>
-         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
-         </span>
-      </h3>
-      <p>
-         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#UrbanViewPoint</p>
-      <div class="comment">
-         <span class="markdown">Lugar para disfrutar de las vistas de una ciudad desde una perspectiva única, desde la cima de un edificio o de una colina.</span>
+         <span class="markdown">Lugar o punto elevado desde el cual puede contemplarse con facilidad un espacio.</span>
       </div>
       <dl class="description">
          <dt>tiene superclases</dt>
          <dd>
             <a href="#HistoricalOrCulturalResource"
                title="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource">Recurso histórico o cultural</a>
+            <sup class="type-c" title="clase">c</sup>, <a href="#NaturalResource"
+               title="https://ontologia.segittur.es/turismo/def/core#NaturalResource">Recurso natural</a>
             <sup class="type-c" title="clase">c</sup>
          </dd>
       </dl>
@@ -6523,6 +6588,33 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dd>
       </dl>
    </div>
+   <div class="entity" id="TripPlan">
+      <h3>Plan de viaje<sup class="type-c" title="clase">c</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#TripPlan</p>
+      <div class="comment">
+         <span class="markdown">Planificación de un viaje que incluye el itinerario previsto, las paradas, las actividades y los servicios, así como su organización a lo largo del tiempo.</span>
+      </div>
+      <dl class="description">
+         <dt>tiene superclases</dt>
+         <dd/>
+         <dt>en dominio de</dt>
+         <dd>
+            <a href="#tripDay"
+               title="https://ontologia.segittur.es/turismo/def/core#tripDay">día del viaje</a>
+            <sup class="type-dp" title="Propiedad de datos">dp</sup>
+         </dd>
+         <dt>en rango de</dt>
+         <dd>
+            <a href="#hasTripPlan"
+               title="https://ontologia.segittur.es/turismo/def/core#hasTripPlan">tiene plan de viaje</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>
+         </dd>
+      </dl>
+   </div>
    <div class="entity" id="Planetarium">
       <h3>Planetario<sup class="type-c" title="clase">c</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
@@ -6667,6 +6759,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/def/core#muzzleWearRequired">exige uso de bozal</a>
             <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#nonStretchableLeashRequired"
                title="https://ontologia.segittur.es/turismo/def/core#nonStretchableLeashRequired">exige uso de correa no extensible</a>
+            <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#startDate"
+               title="https://ontologia.segittur.es/turismo/def/core#startDate">fecha de comienzo</a>
+            <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#endDate"
+               title="https://ontologia.segittur.es/turismo/def/core#endDate">fecha de finalización</a>
             <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#maximumNonStretchableLeashLength"
                title="https://ontologia.segittur.es/turismo/def/core#maximumNonStretchableLeashLength">longitud máxima de la correa no extensible</a>
             <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#petWeightLimitation"
@@ -6825,7 +6921,9 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dd>
          <dt>en rango de</dt>
          <dd>
-            <a href="#offerSchedule"
+            <a href="#activitySchedule"
+               title="https://ontologia.segittur.es/turismo/def/core#activitySchedule">programación de la actividad</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#offerSchedule"
                title="https://ontologia.segittur.es/turismo/def/core#offerSchedule">programación de la oferta</a>
             <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#eventSchedule"
                title="https://ontologia.segittur.es/turismo/def/core#eventSchedule">programación del evento</a>
@@ -7239,8 +7337,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/def/core#Mosque">Mezquita</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#Minaret"
                title="https://ontologia.segittur.es/turismo/def/core#Minaret">Minarete</a>
-            <sup class="type-c" title="clase">c</sup>, <a href="#UrbanViewPoint"
-               title="https://ontologia.segittur.es/turismo/def/core#UrbanViewPoint">Mirador urbano</a>
+            <sup class="type-c" title="clase">c</sup>, <a href="#ViewPoint"
+               title="https://ontologia.segittur.es/turismo/def/core#ViewPoint">Mirador</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#Monastery"
                title="https://ontologia.segittur.es/turismo/def/core#Monastery">Monasterio</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#Monument"
@@ -7318,8 +7416,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/def/core#Lake">Lago</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#Spring"
                title="https://ontologia.segittur.es/turismo/def/core#Spring">Manantial</a>
-            <sup class="type-c" title="clase">c</sup>, <a href="#NaturalViewPoint"
-               title="https://ontologia.segittur.es/turismo/def/core#NaturalViewPoint">Mirador natural</a>
+            <sup class="type-c" title="clase">c</sup>, <a href="#ViewPoint"
+               title="https://ontologia.segittur.es/turismo/def/core#ViewPoint">Mirador</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#Mountain"
                title="https://ontologia.segittur.es/turismo/def/core#Mountain">Montaña</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#Landscape"
@@ -7373,8 +7471,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource">Recurso histórico o cultural</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#NaturalResource"
                title="https://ontologia.segittur.es/turismo/def/core#NaturalResource">Recurso natural</a>
-            <sup class="type-c" title="clase">c</sup>, <a href="#Route"
-               title="https://ontologia.segittur.es/turismo/def/core#Route">Ruta</a>
             <sup class="type-c" title="clase">c</sup>
          </dd>
       </dl>
@@ -7468,11 +7564,25 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <dl class="description">
          <dt>tiene superclases</dt>
          <dd>
-            <a href="#Place"
+            <a href="#DestinationExperience"
+               title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
+            <sup class="type-c" title="clase">c</sup>, <a href="#Place"
                title="https://ontologia.segittur.es/turismo/def/core#Place">Lugar</a>
-            <sup class="type-c" title="clase">c</sup>, <a href="#TourismResource"
-               title="https://ontologia.segittur.es/turismo/def/core#TourismResource">Recurso turístico</a>
             <sup class="type-c" title="clase">c</sup>
+         </dd>
+         <dt>en dominio de</dt>
+         <dd>
+            <a href="#finishPointAltitude"
+               title="https://ontologia.segittur.es/turismo/def/core#finishPointAltitude">altitud del punto de meta</a>
+            <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#startingPointAltitude"
+               title="https://ontologia.segittur.es/turismo/def/core#startingPointAltitude">altitud del punto de salida</a>
+            <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#technicalDifficulty"
+               title="https://ontologia.segittur.es/turismo/def/core#technicalDifficulty">dificultad técnica</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#isCircularItinerary"
+               title="https://ontologia.segittur.es/turismo/def/core#isCircularItinerary">itinerario circular</a>
+            <sup class="type-dp" title="Propiedad de datos">dp</sup>, <a href="#hasAdditionalRouteService"
+               title="https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService">tiene servicio adicional de ruta</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>
          </dd>
       </dl>
    </div>
@@ -7631,6 +7741,12 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             <a href="#NaturalResource"
                title="https://ontologia.segittur.es/turismo/def/core#NaturalResource">Recurso natural</a>
             <sup class="type-c" title="clase">c</sup>
+         </dd>
+         <dt>en dominio de</dt>
+         <dd>
+            <a href="#trailType"
+               title="https://ontologia.segittur.es/turismo/def/core#trailType">tipo de camino</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>
          </dd>
       </dl>
    </div>
@@ -7854,8 +7970,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                title="https://ontologia.segittur.es/turismo/def/core#AdventureActivity">Actividad de aventura</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#AgrotourismExperience"
                title="https://ontologia.segittur.es/turismo/def/core#AgrotourismExperience">Experiencia agroturística</a>
-            <sup class="type-c" title="clase">c</sup>, <a href="#DestinationExperience"
-               title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#VehicleExperience"
                title="https://ontologia.segittur.es/turismo/def/core#VehicleExperience">Experiencia en vehículo</a>
             <sup class="type-c" title="clase">c</sup>, <a href="#HolidayPackage"
@@ -8346,6 +8460,31 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dd>
       </dl>
    </div>
+   <div class="entity" id="Trip">
+      <h3>Viaje<sup class="type-c" title="clase">c</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#Trip</p>
+      <div class="comment">
+         <span class="markdown">Viaje planificado que realiza una persona y que suele incluir una o varias paradas, así como diferentes servicios y actividades, a lo largo de un periodo de tiempo determinado.</span>
+      </div>
+      <dl class="description">
+         <dt>tiene superclases</dt>
+         <dd>
+            <a href="#DestinationExperience"
+               title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
+            <sup class="type-c" title="clase">c</sup>
+         </dd>
+         <dt>en dominio de</dt>
+         <dd>
+            <a href="#hasTripPlan"
+               title="https://ontologia.segittur.es/turismo/def/core#hasTripPlan">tiene plan de viaje</a>
+            <sup class="type-op" title="Propiedad entre objetos">op</sup>
+         </dd>
+      </dl>
+   </div>
    <div class="entity" id="WineShop">
       <h3>Vinoteca<sup class="type-c" title="clase">c</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#classes">Índice de clases</a>
@@ -8628,6 +8767,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/def/core#foodEstablishmentRating">clasificación del establecimiento de restauración</a>
       </li>
       <li>
+         <a href="#resortContains"
+            title="https://ontologia.segittur.es/turismo/def/core#resortContains">complejo turístico contiene</a>
+      </li>
+      <li>
          <a href="#visibilityCriteria"
             title="https://ontologia.segittur.es/turismo/def/core#visibilityCriteria">criterio de visibilidad</a>
       </li>
@@ -8658,6 +8801,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#relatedEvent"
             title="https://ontologia.segittur.es/turismo/def/core#relatedEvent">evento relacionado</a>
+      </li>
+      <li>
+         <a href="#relatedDestinationExperience"
+            title="https://ontologia.segittur.es/turismo/def/core#relatedDestinationExperience">experiencia en destino relacionada</a>
       </li>
       <li>
          <a href="#hasPriceClass"
@@ -8694,6 +8841,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#paymentMethod"
             title="https://ontologia.segittur.es/turismo/def/core#paymentMethod">método de pago</a>
+      </li>
+      <li>
+         <a href="#difficultyLevel"
+            title="https://ontologia.segittur.es/turismo/def/core#difficultyLevel">nivel de dificultad</a>
       </li>
       <li>
          <a href="#offers"
@@ -8744,6 +8895,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/def/core#compulsoryZoosanitaryProduct">producto zoosanitario obligatorio</a>
       </li>
       <li>
+         <a href="#activitySchedule"
+            title="https://ontologia.segittur.es/turismo/def/core#activitySchedule">programación de la actividad</a>
+      </li>
+      <li>
          <a href="#offerSchedule"
             title="https://ontologia.segittur.es/turismo/def/core#offerSchedule">programación de la oferta</a>
       </li>
@@ -8784,8 +8939,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/def/core#relatedTo">relacionado con</a>
       </li>
       <li>
-         <a href="#resortContains"
-            title="https://ontologia.segittur.es/turismo/def/core#resortContains">resort contiene</a>
+         <a href="#pace"
+            title="https://ontologia.segittur.es/turismo/def/core#pace">ritmo</a>
       </li>
       <li>
          <a href="#servesCuisine"
@@ -8846,6 +9001,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#hasSocialMediaProfile"
             title="https://ontologia.segittur.es/turismo/def/core#hasSocialMediaProfile">tiene perfil de redes sociales</a>
+      </li>
+      <li>
+         <a href="#hasTripPlan"
+            title="https://ontologia.segittur.es/turismo/def/core#hasTripPlan">tiene plan de viaje</a>
       </li>
       <li>
          <a href="#hasContactPoint"
@@ -8914,6 +9073,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#hasAdditionalTourismResourceService"
             title="https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismResourceService">tiene servicio adicional de recurso turístico</a>
+      </li>
+      <li>
+         <a href="#hasAdditionalRouteService"
+            title="https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService">tiene servicio adicional de ruta</a>
       </li>
       <li>
          <a href="#hasAdditionalTransportService"
@@ -9096,17 +9259,20 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                <a href="#Event"
                   title="https://ontologia.segittur.es/turismo/def/core#Event">Evento</a>
                <sup class="type-c" title="clase">c</sup> 
-               <span class="logic">or</span> 
-               <a href="#Place"
+               <span class="logic">or</span> (<a href="#Place"
                   title="https://ontologia.segittur.es/turismo/def/core#Place">Lugar</a>
-               <sup class="type-c" title="clase">c</sup>
-            </dd>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">and</span> (<span class="logic">not</span> (<a href="#TourismDestination"
+                  title="https://ontologia.segittur.es/turismo/def/core#TourismDestination">Destino turístico</a>
+               <sup class="type-c" title="clase">c</sup>)))</dd>
             <dt>rango</dt>
             <dd>
                <a href="#Place"
                   title="https://ontologia.segittur.es/turismo/def/core#Place">Lugar</a>
-               <sup class="type-c" title="clase">c</sup>
-            </dd>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">and</span> (<span class="logic">not</span> (<a href="#TourismDestination"
+                  title="https://ontologia.segittur.es/turismo/def/core#TourismDestination">Destino turístico</a>
+               <sup class="type-c" title="clase">c</sup>))</dd>
          </dl>
       </div>
    </div>
@@ -9175,6 +9341,33 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                <span class="logic">value</span> 
                <a href="#https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem"
                   title="https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem">Sistema de clasificación de establecimientos de restauración</a>)</dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="resortContains">
+      <h3>complejo turístico contiene<sup class="type-op" title="Propiedad entre objetos">op</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#resortContains</p>
+      <div class="comment">
+         <span class="markdown">Indica instalaciones turísticas o vinculadas que un complejo turístico puede contener.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#Resort"
+                  title="https://ontologia.segittur.es/turismo/def/core#Resort">Complejo turístico</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="#TourismOrRelatedFacility"
+                  title="https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility">Instalación turística o vinculada</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
          </dl>
       </div>
    </div>
@@ -9251,29 +9444,22 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <p>
          <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#technicalDifficulty</p>
       <div class="comment">
-         <span class="markdown">Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido.</span>
+         <span class="markdown">Nivel de dificultad de una ruta, considerando la complejidad técnica, la exigencia física y el riesgo percibido.</span>
       </div>
       <div class="description">
          <dl>
             <dt>dominio</dt>
             <dd>
-               <a href="#AdventureActivity"
-                  title="https://ontologia.segittur.es/turismo/def/core#AdventureActivity">Actividad de aventura</a>
+               <a href="#Route"
+                  title="https://ontologia.segittur.es/turismo/def/core#Route">Ruta</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
             <dt>rango</dt>
             <dd>
-               <a href="http://www.w3.org/2004/02/skos/core#Concept"
-                  target="_blank"
-                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
-               <sup class="type-c" title="clase">c</sup> 
-               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
-                  target="_blank"
-                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
-               <sup class="type-op" title="Propiedad entre objetos">op</sup> 
-               <span class="logic">value</span> 
-               <a href="#https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty"
-                  title="https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty">Dificultad técnica</a>)</dd>
+               <a href="#TechnicalDifficulty"
+                  title="https://ontologia.segittur.es/turismo/def/core#TechnicalDifficulty">Dificultad técnica</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
          </dl>
       </div>
    </div>
@@ -9432,6 +9618,37 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             <dd>
                <a href="#Event"
                   title="https://ontologia.segittur.es/turismo/def/core#Event">Evento</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="relatedDestinationExperience">
+      <h3>experiencia en destino relacionada<sup class="type-op" title="Propiedad entre objetos">op</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#relatedDestinationExperience</p>
+      <div class="comment">
+         <span class="markdown">Experiencia en destino con la que se relaciona un Lugar o Evento.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#Event"
+                  title="https://ontologia.segittur.es/turismo/def/core#Event">Evento</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#Place"
+                  title="https://ontologia.segittur.es/turismo/def/core#Place">Lugar</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="#DestinationExperience"
+                  title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
          </dl>
@@ -9753,12 +9970,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dl>
             <dt>dominio</dt>
             <dd>
-               <a href="#Route"
-                  title="https://ontologia.segittur.es/turismo/def/core#Route">Ruta</a>
-               <sup class="type-c" title="clase">c</sup> 
-               <span class="logic">or</span> 
-               <a href="#Trail"
-                  title="https://ontologia.segittur.es/turismo/def/core#Trail">Sendero</a>
+               <a href="#TechnicalDifficulty"
+                  title="https://ontologia.segittur.es/turismo/def/core#TechnicalDifficulty">Dificultad técnica</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
             <dt>rango</dt>
@@ -9824,6 +10037,44 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                <span class="logic">value</span> 
                <a href="#https://ontologia.segittur.es/turismo/kos/PaymentMethod"
                   title="https://ontologia.segittur.es/turismo/kos/PaymentMethod">Método de pago</a>)</dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="difficultyLevel">
+      <h3>nivel de dificultad<sup class="type-op" title="Propiedad entre objetos">op</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#difficultyLevel</p>
+      <div class="comment">
+         <span class="markdown">Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#AdventureActivity"
+                  title="https://ontologia.segittur.es/turismo/def/core#AdventureActivity">Actividad de aventura</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#Trip"
+                  title="https://ontologia.segittur.es/turismo/def/core#Trip">Viaje</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/2004/02/skos/core#Concept"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
+               <sup class="type-op" title="Propiedad entre objetos">op</sup> 
+               <span class="logic">value</span> 
+               <a href="#https://ontologia.segittur.es/turismo/kos/DifficultyLevel"
+                  title="https://ontologia.segittur.es/turismo/kos/DifficultyLevel">Nivel de dificultad</a>)</dd>
          </dl>
       </div>
    </div>
@@ -10229,6 +10480,33 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dl>
       </div>
    </div>
+   <div class="entity" id="activitySchedule">
+      <h3>programación de la actividad<sup class="type-op" title="Propiedad entre objetos">op</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#activitySchedule</p>
+      <div class="comment">
+         <span class="markdown">Horario asociado a una actividad que indica cuándo se realiza.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#Activity"
+                  title="https://ontologia.segittur.es/turismo/def/core#Activity">Actividad</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="#Schedule"
+                  title="https://ontologia.segittur.es/turismo/def/core#Schedule">Programación</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
    <div class="entity" id="offerSchedule">
       <h3>programación de la oferta<sup class="type-op" title="Propiedad entre objetos">op</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a>
@@ -10574,30 +10852,37 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dl>
       </div>
    </div>
-   <div class="entity" id="resortContains">
-      <h3>resort contiene<sup class="type-op" title="Propiedad entre objetos">op</sup>
+   <div class="entity" id="pace">
+      <h3>ritmo<sup class="type-op" title="Propiedad entre objetos">op</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a>
          </span>
       </h3>
       <p>
-         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#resortContains</p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#pace</p>
       <div class="comment">
-         <span class="markdown">Indica instalaciones turísticas o vinculadas que un complejo turístico puede contener.</span>
+         <span class="markdown">Grupo específico de personas al que va dirigido un precio o una propuesta especial, según la edad.</span>
       </div>
       <div class="description">
          <dl>
             <dt>dominio</dt>
             <dd>
-               <a href="#Resort"
-                  title="https://ontologia.segittur.es/turismo/def/core#Resort">Complejo turístico</a>
+               <a href="#DestinationExperience"
+                  title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
             <dt>rango</dt>
             <dd>
-               <a href="#TourismOrRelatedFacility"
-                  title="https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility">Instalación turística o vinculada</a>
-               <sup class="type-c" title="clase">c</sup>
-            </dd>
+               <a href="http://www.w3.org/2004/02/skos/core#Concept"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
+               <sup class="type-op" title="Propiedad entre objetos">op</sup> 
+               <span class="logic">value</span> 
+               <a href="#https://ontologia.segittur.es/turismo/kos/PaceType"
+                  title="https://ontologia.segittur.es/turismo/kos/PaceType">Tipo de ritmo</a>)</dd>
          </dl>
       </div>
    </div>
@@ -10745,6 +11030,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             <dd>
                <a href="#Itinerary"
                   title="https://ontologia.segittur.es/turismo/def/core#Itinerary">Itinerario</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#TripPlan"
+                  title="https://ontologia.segittur.es/turismo/def/core#TripPlan">Plan de viaje</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
             <dt>rango</dt>
@@ -10813,6 +11102,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dl>
             <dt>dominio</dt>
             <dd>
+               <a href="#DestinationExperience"
+                  title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
                <a href="#Event"
                   title="https://ontologia.segittur.es/turismo/def/core#Event">Evento</a>
                <sup class="type-c" title="clase">c</sup> 
@@ -11052,6 +11345,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dl>
             <dt>dominio</dt>
             <dd>
+               <a href="#DestinationExperience"
+                  title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
                <a href="#Event"
                   title="https://ontologia.segittur.es/turismo/def/core#Event">Evento</a>
                <sup class="type-c" title="clase">c</sup> 
@@ -11135,6 +11432,33 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             <dd>
                <a href="#SocialMediaProfile"
                   title="https://ontologia.segittur.es/turismo/def/core#SocialMediaProfile">Perfil en redes sociales</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="hasTripPlan">
+      <h3>tiene plan de viaje<sup class="type-op" title="Propiedad entre objetos">op</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#hasTripPlan</p>
+      <div class="comment">
+         <span class="markdown">Plan de viaje asociado a un viaje, que describe su itinerario previsto, incluyendo paradas, actividades, servicios y su organización a lo largo del tiempo.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#Trip"
+                  title="https://ontologia.segittur.es/turismo/def/core#Trip">Viaje</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="#TripPlan"
+                  title="https://ontologia.segittur.es/turismo/def/core#TripPlan">Plan de viaje</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
          </dl>
@@ -11310,6 +11634,8 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                   title="https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourService">tiene servicio adicional de la visita guiada</a>
                <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#hasAdditionalTourismResourceService"
                   title="https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismResourceService">tiene servicio adicional de recurso turístico</a>
+               <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#hasAdditionalRouteService"
+                  title="https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService">tiene servicio adicional de ruta</a>
                <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#hasAdditionalPetTransportService"
                   title="https://ontologia.segittur.es/turismo/def/core#hasAdditionalPetTransportService">tiene servicio adicional de transporte con mascotas</a>
                <sup class="type-op" title="Propiedad entre objetos">op</sup>, <a href="#hasAdditionalEventAttendanceFacilityService"
@@ -11536,6 +11862,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                <span class="logic">or</span> 
                <a href="#Vineyard"
                   title="https://ontologia.segittur.es/turismo/def/core#Vineyard">Viñedo</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#WineShop"
+                  title="https://ontologia.segittur.es/turismo/def/core#WineShop">Vinoteca</a>
                <sup class="type-c" title="clase">c</sup> 
                <span class="logic">or</span> 
                <a href="#Winery"
@@ -11919,6 +12249,46 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                <span class="logic">value</span> 
                <a href="#https://ontologia.segittur.es/turismo/kos/AdditionalTourismResourceService"
                   title="https://ontologia.segittur.es/turismo/kos/AdditionalTourismResourceService">Servicio adicional del recurso turístico</a>)</dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="hasAdditionalRouteService">
+      <h3>tiene servicio adicional de ruta<sup class="type-op" title="Propiedad entre objetos">op</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService</p>
+      <div class="comment">
+         <span class="markdown">Servicios adicionales asociados a una ruta.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>tiene superpropiedades</dt>
+            <dd>
+               <a href="#hasAdditionalService"
+                  title="https://ontologia.segittur.es/turismo/def/core#hasAdditionalService">tiene servicio adicional</a>
+               <sup class="type-op" title="Propiedad entre objetos">op</sup>
+            </dd>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#Route"
+                  title="https://ontologia.segittur.es/turismo/def/core#Route">Ruta</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/2004/02/skos/core#Concept"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#Concept">concept</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme"
+                  target="_blank"
+                  title="http://www.w3.org/2004/02/skos/core#inScheme">in scheme</a>
+               <sup class="type-op" title="Propiedad entre objetos">op</sup> 
+               <span class="logic">value</span> 
+               <a href="#https://ontologia.segittur.es/turismo/kos/AdditionalRouteService"
+                  title="https://ontologia.segittur.es/turismo/kos/AdditionalRouteService">Servicio adicional de una ruta</a>)</dd>
          </dl>
       </div>
    </div>
@@ -12542,10 +12912,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dl>
             <dt>dominio</dt>
             <dd>
-               <a href="#Route"
-                  title="https://ontologia.segittur.es/turismo/def/core#Route">Ruta</a>
-               <sup class="type-c" title="clase">c</sup> 
-               <span class="logic">or</span> 
                <a href="#Trail"
                   title="https://ontologia.segittur.es/turismo/def/core#Trail">Sendero</a>
                <sup class="type-c" title="clase">c</sup>
@@ -12958,6 +13324,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dl>
             <dt>dominio</dt>
             <dd>
+               <a href="#DestinationExperience"
+                  title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
                <a href="#Event"
                   title="https://ontologia.segittur.es/turismo/def/core#Event">Evento</a>
                <sup class="type-c" title="clase">c</sup> 
@@ -13130,6 +13500,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dl>
             <dt>dominio</dt>
             <dd>
+               <a href="#DestinationExperience"
+                  title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Experiencia en destino</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
                <a href="#Event"
                   title="https://ontologia.segittur.es/turismo/def/core#Event">Evento</a>
                <sup class="type-c" title="clase">c</sup> 
@@ -13202,6 +13576,14 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#petsInHeatAllowed"
             title="https://ontologia.segittur.es/turismo/def/core#petsInHeatAllowed">admite mascotas en celo</a>
+      </li>
+      <li>
+         <a href="#finishPointAltitude"
+            title="https://ontologia.segittur.es/turismo/def/core#finishPointAltitude">altitud del punto de meta</a>
+      </li>
+      <li>
+         <a href="#startingPointAltitude"
+            title="https://ontologia.segittur.es/turismo/def/core#startingPointAltitude">altitud del punto de salida</a>
       </li>
       <li>
          <a href="#highestAltitude"
@@ -13332,6 +13714,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/def/core#duration">duración</a>
       </li>
       <li>
+         <a href="#tripDay"
+            title="https://ontologia.segittur.es/turismo/def/core#tripDay">día del viaje</a>
+      </li>
+      <li>
          <a href="#minimumPetAge"
             title="https://ontologia.segittur.es/turismo/def/core#minimumPetAge">edad mínima de la mascota</a>
       </li>
@@ -13372,8 +13758,16 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/def/core#nonStretchableLeashRequired">exige uso de correa no extensible</a>
       </li>
       <li>
+         <a href="#startDate"
+            title="https://ontologia.segittur.es/turismo/def/core#startDate">fecha de comienzo</a>
+      </li>
+      <li>
          <a href="#saleEndDate"
             title="https://ontologia.segittur.es/turismo/def/core#saleEndDate">fecha de fin de la venta</a>
+      </li>
+      <li>
+         <a href="#endDate"
+            title="https://ontologia.segittur.es/turismo/def/core#endDate">fecha de finalización</a>
       </li>
       <li>
          <a href="#saleStartDate"
@@ -13404,6 +13798,14 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/def/core#closesAt">hora de cierre</a>
       </li>
       <li>
+         <a href="#startTime"
+            title="https://ontologia.segittur.es/turismo/def/core#startTime">hora de comienzo</a>
+      </li>
+      <li>
+         <a href="#endTime"
+            title="https://ontologia.segittur.es/turismo/def/core#endTime">hora de finalización</a>
+      </li>
+      <li>
          <a href="#checkInTime"
             title="https://ontologia.segittur.es/turismo/def/core#checkInTime">hora de llegada</a>
       </li>
@@ -13426,6 +13828,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#island"
             title="https://ontologia.segittur.es/turismo/def/core#island">isla</a>
+      </li>
+      <li>
+         <a href="#isCircularItinerary"
+            title="https://ontologia.segittur.es/turismo/def/core#isCircularItinerary">itinerario circular</a>
       </li>
       <li>
          <a href="#locality"
@@ -13803,6 +14209,60 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dl>
       </div>
    </div>
+   <div class="entity" id="finishPointAltitude">
+      <h3>altitud del punto de meta<sup class="type-dp" title="Propiedad de datos">dp</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#finishPointAltitude</p>
+      <div class="comment">
+         <span class="markdown">Elevación sobre el nivel del mar del punto de llegada.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#Route"
+                  title="https://ontologia.segittur.es/turismo/def/core#Route">Ruta</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+                  target="_blank"
+                  title="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">lang string</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="startingPointAltitude">
+      <h3>altitud del punto de salida<sup class="type-dp" title="Propiedad de datos">dp</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#startingPointAltitude</p>
+      <div class="comment">
+         <span class="markdown">Elevación sobre el nivel del mar del punto de salida.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#Route"
+                  title="https://ontologia.segittur.es/turismo/def/core#Route">Ruta</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+                  target="_blank"
+                  title="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">lang string</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
    <div class="entity" id="highestAltitude">
       <h3>altitud máxima<sup class="type-dp" title="Propiedad de datos">dp</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
@@ -14152,16 +14612,20 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                   title="https://ontologia.segittur.es/turismo/def/core#NaturalResource">Recurso natural</a>
                <sup class="type-c" title="clase">c</sup> 
                <span class="logic">or</span> 
+               <a href="#PassengerTransportCompany"
+                  title="https://ontologia.segittur.es/turismo/def/core#PassengerTransportCompany">Compañía de transporte de viajeros</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
                <a href="#PublicService"
                   title="https://ontologia.segittur.es/turismo/def/core#PublicService">Servicio público</a>
                <sup class="type-c" title="clase">c</sup> 
                <span class="logic">or</span> 
-               <a href="#TourismOrRelatedFacility"
-                  title="https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility">Instalación turística o vinculada</a>
+               <a href="#TourismIntermediary"
+                  title="https://ontologia.segittur.es/turismo/def/core#TourismIntermediary">Intermediario turístico</a>
                <sup class="type-c" title="clase">c</sup> 
                <span class="logic">or</span> 
-               <a href="#TourismOrganisation"
-                  title="https://ontologia.segittur.es/turismo/def/core#TourismOrganisation">Organización turística</a>
+               <a href="#TourismOrRelatedFacility"
+                  title="https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility">Instalación turística o vinculada</a>
                <sup class="type-c" title="clase">c</sup> 
                <span class="logic">or</span> 
                <a href="#TourismService"
@@ -14742,6 +15206,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                <span class="logic">or</span> 
                <a href="#Schedule"
                   title="https://ontologia.segittur.es/turismo/def/core#Schedule">Programación</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#Trip"
+                  title="https://ontologia.segittur.es/turismo/def/core#Trip">Viaje</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
             <dt>rango</dt>
@@ -14749,6 +15217,33 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
                   target="_blank"
                   title="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">lang string</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="tripDay">
+      <h3>día del viaje<sup class="type-dp" title="Propiedad de datos">dp</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#tripDay</p>
+      <div class="comment">
+         <span class="markdown">Número del día del viaje al que corresponde un plan de viaje determinado, considerando el conjunto de planes de viaje asociados a un mismo viaje.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#TripPlan"
+                  title="https://ontologia.segittur.es/turismo/def/core#TripPlan">Plan de viaje</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">non negative integer</a>
             </dd>
          </dl>
       </div>
@@ -15031,6 +15526,33 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dl>
       </div>
    </div>
+   <div class="entity" id="startDate">
+      <h3>fecha de comienzo<sup class="type-dp" title="Propiedad de datos">dp</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#startDate</p>
+      <div class="comment">
+         <span class="markdown">Fecha a partir de la cual entra en vigor una política de admisión de mascotas.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#PetAdmissionPolicy"
+                  title="https://ontologia.segittur.es/turismo/def/core#PetAdmissionPolicy">Política de admisión de mascotas</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#date"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#date">date</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
    <div class="entity" id="saleEndDate">
       <h3>fecha de fin de la venta<sup class="type-dp" title="Propiedad de datos">dp</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
@@ -15058,6 +15580,33 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
                <a href="http://www.w3.org/2001/XMLSchema#dateTime"
                   target="_blank"
                   title="http://www.w3.org/2001/XMLSchema#dateTime">date time</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="endDate">
+      <h3>fecha de finalización<sup class="type-dp" title="Propiedad de datos">dp</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#endDate</p>
+      <div class="comment">
+         <span class="markdown">Fecha hasta la cual permanece vigente una política de admisión de mascotas.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#PetAdmissionPolicy"
+                  title="https://ontologia.segittur.es/turismo/def/core#PetAdmissionPolicy">Política de admisión de mascotas</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#date"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#date">date</a>
             </dd>
          </dl>
       </div>
@@ -15107,12 +15656,12 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dl>
             <dt>dominio</dt>
             <dd>
-               <a href="#PetAdmissionPolicy"
-                  title="https://ontologia.segittur.es/turismo/def/core#PetAdmissionPolicy">Política de admisión de mascotas</a>
-               <sup class="type-c" title="clase">c</sup> 
-               <span class="logic">or</span> 
                <a href="#Schedule"
                   title="https://ontologia.segittur.es/turismo/def/core#Schedule">Programación</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#Trip"
+                  title="https://ontologia.segittur.es/turismo/def/core#Trip">Viaje</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
             <dt>rango</dt>
@@ -15138,12 +15687,12 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <dl>
             <dt>dominio</dt>
             <dd>
-               <a href="#PetAdmissionPolicy"
-                  title="https://ontologia.segittur.es/turismo/def/core#PetAdmissionPolicy">Política de admisión de mascotas</a>
-               <sup class="type-c" title="clase">c</sup> 
-               <span class="logic">or</span> 
                <a href="#Schedule"
                   title="https://ontologia.segittur.es/turismo/def/core#Schedule">Programación</a>
+               <sup class="type-c" title="clase">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#Trip"
+                  title="https://ontologia.segittur.es/turismo/def/core#Trip">Viaje</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
             <dt>rango</dt>
@@ -15229,9 +15778,9 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             </dd>
             <dt>rango</dt>
             <dd>
-               <a href="http://www.w3.org/2001/XMLSchema#time"
+               <a href="http://www.w3.org/2001/XMLSchema#string"
                   target="_blank"
-                  title="http://www.w3.org/2001/XMLSchema#time">time</a>
+                  title="http://www.w3.org/2001/XMLSchema#string">string</a>
             </dd>
          </dl>
       </div>
@@ -15252,6 +15801,60 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             <dd>
                <a href="#TimeSlot"
                   title="https://ontologia.segittur.es/turismo/def/core#TimeSlot">Franja horaria</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#string"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#string">string</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="startTime">
+      <h3>hora de comienzo<sup class="type-dp" title="Propiedad de datos">dp</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#startTime</p>
+      <div class="comment">
+         <span class="markdown">Hora a la que está previsto que comience un elemento del itinerario.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#ItineraryElement"
+                  title="https://ontologia.segittur.es/turismo/def/core#ItineraryElement">Elemento de un itinerario</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#time"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#time">time</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="endTime">
+      <h3>hora de finalización<sup class="type-dp" title="Propiedad de datos">dp</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#endTime</p>
+      <div class="comment">
+         <span class="markdown">Hora a la que está previsto que finalice un elemento del itinerario.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#ItineraryElement"
+                  title="https://ontologia.segittur.es/turismo/def/core#ItineraryElement">Elemento de un itinerario</a>
                <sup class="type-c" title="clase">c</sup>
             </dd>
             <dt>rango</dt>
@@ -15437,6 +16040,33 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          </dl>
       </div>
    </div>
+   <div class="entity" id="isCircularItinerary">
+      <h3>itinerario circular<sup class="type-dp" title="Propiedad de datos">dp</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#isCircularItinerary</p>
+      <div class="comment">
+         <span class="markdown">Indica si el itinerario es circular, es decir, si el punto de llegada coincide con el punto de salida.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>dominio</dt>
+            <dd>
+               <a href="#Route"
+                  title="https://ontologia.segittur.es/turismo/def/core#Route">Ruta</a>
+               <sup class="type-c" title="clase">c</sup>
+            </dd>
+            <dt>rango</dt>
+            <dd>
+               <a href="http://www.w3.org/2001/XMLSchema#boolean"
+                  target="_blank"
+                  title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>
+            </dd>
+         </dl>
+      </div>
+   </div>
    <div class="entity" id="locality">
       <h3>localidad<sup class="type-dp" title="Propiedad de datos">dp</sup>
          <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a>
@@ -15448,9 +16078,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <span class="markdown">Población correspondiente a una localización determinada.</span>
       </div>
       <div class="description">
-         <p>
-            <strong>tiene características:
-                </strong> funcional</p>
          <dl>
             <dt>dominio</dt>
             <dd>
@@ -17082,10 +17709,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/kos/VisibilityCriteria">Criterio de visibilidad</a>
       </li>
       <li>
-         <a href="#https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty"
-            title="https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty">Dificultad técnica</a>
-      </li>
-      <li>
          <a href="#https://ontologia.segittur.es/turismo/kos/DayOfTheWeek"
             title="https://ontologia.segittur.es/turismo/kos/DayOfTheWeek">Día de la semana</a>
       </li>
@@ -17119,6 +17742,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#https://ontologia.segittur.es/turismo/kos/PaymentMethod"
             title="https://ontologia.segittur.es/turismo/kos/PaymentMethod">Método de pago</a>
+      </li>
+      <li>
+         <a href="#https://ontologia.segittur.es/turismo/kos/DifficultyLevel"
+            title="https://ontologia.segittur.es/turismo/kos/DifficultyLevel">Nivel de dificultad</a>
       </li>
       <li>
          <a href="#https://ontologia.segittur.es/turismo/kos/MenuOptions"
@@ -17199,6 +17826,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
       <li>
          <a href="#https://ontologia.segittur.es/turismo/kos/AdditionalPetTransportService"
             title="https://ontologia.segittur.es/turismo/kos/AdditionalPetTransportService">Servicio adicional de transporte con mascotas</a>
+      </li>
+      <li>
+         <a href="#https://ontologia.segittur.es/turismo/kos/AdditionalRouteService"
+            title="https://ontologia.segittur.es/turismo/kos/AdditionalRouteService">Servicio adicional de una ruta</a>
       </li>
       <li>
          <a href="#https://ontologia.segittur.es/turismo/kos/AdditionalAccommodationService"
@@ -17309,6 +17940,10 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
             title="https://ontologia.segittur.es/turismo/kos/BeachType">Tipo de playa</a>
       </li>
       <li>
+         <a href="#https://ontologia.segittur.es/turismo/kos/PaceType"
+            title="https://ontologia.segittur.es/turismo/kos/PaceType">Tipo de ritmo</a>
+      </li>
+      <li>
          <a href="#https://ontologia.segittur.es/turismo/kos/AccommodationRateType"
             title="https://ontologia.segittur.es/turismo/kos/AccommodationRateType">Tipo de tarifa de alojamiento</a>
       </li>
@@ -17376,25 +18011,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <strong>IRI:</strong> https://ontologia.segittur.es/turismo/kos/VisibilityCriteria</p>
       <div class="comment">
          <span class="markdown">Criterio de visibilidad para una entidad turística.</span>
-      </div>
-      <dl class="description">
-         <dt>pertenece a</dt>
-         <dd>
-            <a href="#http://www.w3.org/2004/02/skos/core#ConceptScheme"
-               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
-            <sup class="type-c" title="clase">c</sup>
-         </dd>
-      </dl>
-   </div>
-   <div class="entity" id="https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty">
-      <h3>Dificultad técnica<sup class="type-ni" title="Individuo">ni</sup>
-         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#namedindividuals">Índice de individuos</a>
-         </span>
-      </h3>
-      <p>
-         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty</p>
-      <div class="comment">
-         <span class="markdown">Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido.</span>
       </div>
       <dl class="description">
          <dt>pertenece a</dt>
@@ -17566,6 +18182,25 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <strong>IRI:</strong> https://ontologia.segittur.es/turismo/kos/PaymentMethod</p>
       <div class="comment">
          <span class="markdown">Método utilizado por el cliente para pagar el servicio.</span>
+      </div>
+      <dl class="description">
+         <dt>pertenece a</dt>
+         <dd>
+            <a href="#http://www.w3.org/2004/02/skos/core#ConceptScheme"
+               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
+            <sup class="type-c" title="clase">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://ontologia.segittur.es/turismo/kos/DifficultyLevel">
+      <h3>Nivel de dificultad<sup class="type-ni" title="Individuo">ni</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#namedindividuals">Índice de individuos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/kos/DifficultyLevel</p>
+      <div class="comment">
+         <span class="markdown">Nivel de dificultad de una ruta, considerando la complejidad técnica, la exigencia física y el riesgo percibido.</span>
       </div>
       <dl class="description">
          <dt>pertenece a</dt>
@@ -17946,6 +18581,25 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <strong>IRI:</strong> https://ontologia.segittur.es/turismo/kos/AdditionalPetTransportService</p>
       <div class="comment">
          <span class="markdown">Servicios complementarios o adicionales que puede ofrecer un servicio de transporte junto a su servicio o actividad principal para ampliar o mejorar la experiencia del turista con mascotas.</span>
+      </div>
+      <dl class="description">
+         <dt>pertenece a</dt>
+         <dd>
+            <a href="#http://www.w3.org/2004/02/skos/core#ConceptScheme"
+               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
+            <sup class="type-c" title="clase">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://ontologia.segittur.es/turismo/kos/AdditionalRouteService">
+      <h3>Servicio adicional de una ruta<sup class="type-ni" title="Individuo">ni</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#namedindividuals">Índice de individuos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/kos/AdditionalRouteService</p>
+      <div class="comment">
+         <span class="markdown">Servicios complementarios o adicionales que pueden ofrecerse en una ruta junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario.</span>
       </div>
       <dl class="description">
          <dt>pertenece a</dt>
@@ -18459,6 +19113,25 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
          <strong>IRI:</strong> https://ontologia.segittur.es/turismo/kos/BeachType</p>
       <div class="comment">
          <span class="markdown">Diferentes categorías o clasificaciones que se utilizan para describir y diferenciar las playas según sus características físicas y ambientales.</span>
+      </div>
+      <dl class="description">
+         <dt>pertenece a</dt>
+         <dd>
+            <a href="#http://www.w3.org/2004/02/skos/core#ConceptScheme"
+               title="http://www.w3.org/2004/02/skos/core#ConceptScheme">concept scheme</a>
+            <sup class="type-c" title="clase">c</sup>
+         </dd>
+      </dl>
+   </div>
+   <div class="entity" id="https://ontologia.segittur.es/turismo/kos/PaceType">
+      <h3>Tipo de ritmo<sup class="type-ni" title="Individuo">ni</sup>
+         <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#namedindividuals">Índice de individuos</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/kos/PaceType</p>
+      <div class="comment">
+         <span class="markdown">Tipos de ritmo aplicables a una experiencia de destino.</span>
       </div>
       <dl class="description">
          <dt>pertenece a</dt>
