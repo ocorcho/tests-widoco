@@ -1,0 +1,164 @@
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
+
+@prefix estur-additionalrouteservice: <https://ontologia.segittur.es/turismo/kos/AdditionalRouteService/> .
+
+#################################################################
+#
+#    Concept Scheme
+#
+#################################################################
+
+estur-kos:AdditionalRouteService a skos:ConceptScheme ;
+    dct:issued "2026-12-22"^^xsd:date ;
+    dct:modified "2026-12-22"^^xsd:date ;
+    cc:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
+    rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
+    rdfs:comment "Aquest esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca ;
+    rdfs:comment "Este esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca-valencia ;
+    rdfs:comment "Este esquema de conceptos pertence ao conxunto de tesauros SKOS empregados pola ontoloxía de turismo de SEGITTUR."@gl ;
+    rdfs:comment "Kontzeptu-eskema hau SEGITTURen turismo-ontologiak erabiltzen dituen SKOS tesauroen multzokoa da."@eu ;
+    rdfs:label "Additional route service"@en ;
+    rdfs:label "Servicio adicional de ruta"@es ;
+    rdfs:label "Servei addicional de ruta"@ca ;
+    rdfs:label "Servici addicional de ruta"@ca-valencia ;
+    rdfs:label "Servizo adicional de ruta"@gl ;
+    rdfs:label "Ibilbideko zerbitzu gehigarria"@eu ;
+    dct:title "Concept scheme grouping additional services offered along routes"@en ;
+    dct:title "Esquema de conceptos que agrupa servicios adicionales ofrecidos en rutas"@es ;
+    dct:title "Esquema de conceptes que agrupa serveis addicionals oferts en rutes"@ca ;
+    dct:title "Esquema de conceptes que agrupa servicis addicionals oferits en rutes"@ca-valencia ;
+    dct:title "Esquema de conceptos que agrupa servizos adicionais ofrecidos en rutas"@gl ;
+    dct:title "Ibilbideetan eskaintzen diren zerbitzu gehigarriak biltzen dituen kontzeptu-eskema"@eu .
+
+#################################################################
+#
+#    Concepts
+#
+#################################################################
+
+estur-additionalrouteservice:AudioDescription a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Audio description"@en ;
+  skos:prefLabel "Audiodescripción"@es ;
+  skos:prefLabel "Audiodescripció"@ca ;
+  skos:prefLabel "Audiodescripció"@ca-valencia ;
+  skos:prefLabel "Audiodescrición"@gl ;
+  skos:prefLabel "Audiodeskribapena"@eu .
+
+estur-additionalrouteservice:AugmentedReality a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Augmented reality"@en ;
+  skos:prefLabel "Realidad aumentada"@es ;
+  skos:prefLabel "Realitat augmentada"@ca ;
+  skos:prefLabel "Realitat augmentada"@ca-valencia ;
+  skos:prefLabel "Realidade aumentada"@gl ;
+  skos:prefLabel "Errealitate areagotua"@eu .
+
+estur-additionalrouteservice:Gamification a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Gamification"@en ;
+  skos:prefLabel "Gamificación"@es ;
+  skos:prefLabel "Ludificació"@ca ;
+  skos:prefLabel "Gamificació"@ca-valencia ;
+  skos:prefLabel "Ludificación"@gl ;
+  skos:prefLabel "Gamifikazioa"@eu .
+
+estur-additionalrouteservice:InformationPoint a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Information point"@en ;
+  skos:prefLabel "Punto de información"@es ;
+  skos:prefLabel "Punt d'informació"@ca ;
+  skos:prefLabel "Punt d'informació"@ca-valencia ;
+  skos:prefLabel "Punto de información"@gl ;
+  skos:prefLabel "Informazio-puntua"@eu .
+
+estur-additionalrouteservice:ParkingFacility a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Parking facility"@en ;
+  skos:prefLabel "Aparcamiento"@es ;
+  skos:prefLabel "Aparcament"@ca ;
+  skos:prefLabel "Aparcament"@ca-valencia ;
+  skos:prefLabel "Aparcadoiro"@gl ;
+  skos:prefLabel "Aparkalekua"@eu .
+
+estur-additionalrouteservice:VirtualReality a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Virtual reality"@en ;
+  skos:prefLabel "Realidad virtual"@es ;
+  skos:prefLabel "Realitat virtual"@ca ;
+  skos:prefLabel "Realitat virtual"@ca-valencia ;
+  skos:prefLabel "Realidade virtual"@gl ;
+  skos:prefLabel "Errealitate birtuala"@eu .
+
+estur-additionalrouteservice:WiFi a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Wi-Fi"@en ;
+  skos:prefLabel "Wifi"@es ;
+  skos:prefLabel "Wi-Fi"@ca ;
+  skos:prefLabel "Wi-Fi"@ca-valencia ;
+  skos:prefLabel "Wifi"@gl ;
+  skos:prefLabel "Wi-Fi"@eu .
+
+estur-additionalrouteservice:AgilitySpace a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Agility space"@en ;
+  skos:prefLabel "Espacio de agility"@es ;
+  skos:prefLabel "Espai d'agility"@ca ;
+  skos:prefLabel "Espai d'agility"@ca-valencia ;
+  skos:prefLabel "Espazo de agility"@gl ;
+  skos:prefLabel "Agility-gunea"@eu .
+
+estur-additionalrouteservice:PetFriendlySpace a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Pet-friendly space"@en ;
+  skos:prefLabel "Espacio pet-friendly"@es ;
+  skos:prefLabel "Espai que admet animals de companyia"@ca ;
+  skos:prefLabel "Espai que admet animals de companyia"@ca-valencia ;
+  skos:prefLabel "Espazo que admite animais de compañía"@gl ;
+  skos:prefLabel "Animaliak onartzen dituen gunea"@eu .
+
+estur-additionalrouteservice:PetRecreationArea a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Pet recreation area"@en ;
+  skos:prefLabel "Área recreativa para mascotas"@es ;
+  skos:prefLabel "Àrea d'esbarjo per a animals de companyia"@ca ;
+  skos:prefLabel "Àrea d'esbarjo per a animals de companyia"@ca-valencia ;
+  skos:prefLabel "Área recreativa para animais de compañía"@gl ;
+  skos:prefLabel "Animalientzako aisialdi-eremua"@eu .
+
+estur-additionalrouteservice:PetWasteBin a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Pet waste bin"@en ;
+  skos:prefLabel "Papelera para excrementos de mascotas"@es ;
+  skos:prefLabel "Paperera per als excrements d'animals de companyia"@ca ;
+  skos:prefLabel "Paperera per als excrements d'animals de companyia"@ca-valencia ;
+  skos:prefLabel "Papeleira para excrementos de animais de compañía"@gl ;
+  skos:prefLabel "Animalien gorotzentzako paperontzia"@eu .
+
+estur-additionalrouteservice:PetWaterFountain a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Pet water fountain"@en ;
+  skos:prefLabel "Fuente de agua para mascotas"@es ;
+  skos:prefLabel "Font d'aigua per a animals de companyia"@ca ;
+  skos:prefLabel "Font d'aigua per a animals de companyia"@ca-valencia ;
+  skos:prefLabel "Fonte de auga para animais de compañía"@gl ;
+  skos:prefLabel "Animalientzako ur-iturri"@eu .
+
+estur-additionalrouteservice:WasteBagDispenser a skos:Concept;
+  skos:inScheme estur-kos:AdditionalRouteService;
+  skos:prefLabel "Waste bag dispenser"@en ;
+  skos:prefLabel "Dispensador de bolsas para excrementos"@es ;
+  skos:prefLabel "Dispensador de bosses per als excrements"@ca ;
+  skos:prefLabel "Dispensador de bosses per als excrements"@ca-valencia ;
+  skos:prefLabel "Dispensador de bolsas para excrementos"@gl ;
+  skos:prefLabel "Gorotzentzako poltsa-banagailua"@eu .

@@ -1,0 +1,73 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix estur-core: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-kos: <https://ontologia.segittur.es/turismo/kos/> .
+
+@prefix estur-pacetype: <https://ontologia.segittur.es/turismo/kos/PaceType/> .
+
+#################################################################
+#
+#    Concept Scheme
+#
+#################################################################
+
+estur-kos:PaceType a skos:ConceptScheme ;
+    dct:issued "2026-12-22"^^xsd:date ;
+    dct:modified "2026-12-22"^^xsd:date ;
+    cc:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
+    rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
+    rdfs:comment "Aquest esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca ;
+    rdfs:comment "Este esquema de conceptes pertany al conjunt de tesaurus SKOS utilitzats per l'ontologia de turisme de SEGITTUR."@ca-valencia ;
+    rdfs:comment "Este esquema de conceptos pertence ao conxunto de tesauros SKOS empregados pola ontoloxía de turismo de SEGITTUR."@gl ;
+    rdfs:comment "Kontzeptu-eskema hau SEGITTURen turismo-ontologiak erabiltzen dituen SKOS tesauroen multzokoa da."@eu ;
+    rdfs:label "Pace type"@en ;
+    rdfs:label "Tipo de ritmo"@es ;
+    rdfs:label "Tipus de ritme"@ca ;
+    rdfs:label "Tipus de ritme"@ca-valencia ;
+    rdfs:label "Tipo de ritmo"@gl ;
+    rdfs:label "Erritmo mota"@eu ;
+    dct:title "Concept scheme grouping activity pace types"@en ;
+    dct:title "Esquema de conceptos que agrupa tipos de ritmo de actividad"@es ;
+    dct:title "Esquema de conceptes que agrupa tipus de ritme d'activitat"@ca ;
+    dct:title "Esquema de conceptes que agrupa tipus de ritme d'activitat"@ca-valencia ;
+    dct:title "Esquema de conceptos que agrupa tipos de ritmo de actividade"@gl ;
+    dct:title "Jarduera-erritmo motak biltzen dituen kontzeptu-eskema"@eu .
+
+#################################################################
+#
+#    Concepts
+#
+#################################################################
+
+estur-pacetype:Relaxed a skos:Concept;
+  skos:inScheme estur-kos:PaceType;
+  skos:prefLabel "Relaxed"@en ;
+  skos:prefLabel "Suave"@es ;
+  skos:prefLabel "Suau"@ca ;
+  skos:prefLabel "Suau"@ca-valencia ;
+  skos:prefLabel "Suave"@gl ;
+  skos:prefLabel "Leuna"@eu .
+
+estur-pacetype:Moderate a skos:Concept;
+  skos:inScheme estur-kos:PaceType;
+  skos:prefLabel "Moderate"@en ;
+  skos:prefLabel "Moderado"@es ;
+  skos:prefLabel "Moderat"@ca ;
+  skos:prefLabel "Moderat"@ca-valencia ;
+  skos:prefLabel "Moderado"@gl ;
+  skos:prefLabel "Ertaina"@eu .
+
+estur-pacetype:Intensive a skos:Concept;
+  skos:inScheme estur-kos:PaceType;
+  skos:prefLabel "Intensive"@en ;
+  skos:prefLabel "Intensivo"@es ;
+  skos:prefLabel "Intensiu"@ca ;
+  skos:prefLabel "Intensiu"@ca-valencia ;
+  skos:prefLabel "Intensivo"@gl ;
+  skos:prefLabel "Intentsiboa"@eu .

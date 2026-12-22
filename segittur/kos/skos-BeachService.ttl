@@ -18,7 +18,7 @@
 
 estur-kos:BeachService a skos:ConceptScheme ; 
     dct:issued "2024-05-24"^^xsd:date ;
-    dct:modified "2026-01-24"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
@@ -219,7 +219,7 @@ estur-beachservice:WakeBoardingArea a skos:Concept;
   skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
   skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Wake boarding area"@en ;
-  skos:prefLabel "Wake boarding area"@es ;
+  skos:prefLabel "Zona de wakeboard"@es ;
   skos:prefLabel "Zona de surf d'estela"@ca ;
   skos:prefLabel "Zona de surf d'estela"@ca-valencia ;
   skos:prefLabel "Zona de wakeboard"@gl ;

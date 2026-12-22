@@ -153,15 +153,6 @@ estur-additionaltourismresourceservice:Lighting a skos:Concept;
   skos:prefLabel "Iluminación"@gl ;
   skos:prefLabel "Argiteria"@eu .
 
-estur-additionaltourismresourceservice:Venue a skos:Concept;
-  skos:inScheme estur-kos:AdditionalTourismResourceService;
-  skos:prefLabel "Venue"@en ;
-  skos:prefLabel "Lugar"@es ;
-  skos:prefLabel "Lloc"@ca ;
-  skos:prefLabel "Lloc"@ca-valencia ;
-  skos:prefLabel "Lugar"@gl ;
-  skos:prefLabel "Lekua"@eu .
-
 estur-additionaltourismresourceservice:VirtualReality a skos:Concept;
   skos:inScheme estur-kos:AdditionalTourismResourceService;
   skos:prefLabel "Virtual reality"@en ;

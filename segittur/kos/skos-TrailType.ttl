@@ -18,7 +18,7 @@
 
 estur-kos:TrailType a skos:ConceptScheme ; 
     dct:issued "2024-07-23"^^xsd:date ;
-    dct:modified "2024-07-23"^^xsd:date ;
+    dct:modified "2026-12-22"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
@@ -32,12 +32,12 @@ estur-kos:TrailType a skos:ConceptScheme ;
     rdfs:label "Tipus de camí"@ca-valencia ;
     rdfs:label "Tipo de camiño"@gl ;
     rdfs:label "Bide mota"@eu ;
-    dct:title "Concept scheme grouping trail types"@en ;
-    dct:title "Esquema de conceptos agrupando tipos de camino"@es ;
-    dct:title "Esquema de conceptes que agrupa tipus de camí"@ca ;
-    dct:title "Esquema de conceptes que agrupa tipus de camí"@ca-valencia ;
-    dct:title "Esquema de conceptos que agrupa tipos de camiño"@gl ;
-    dct:title "Bide motak biltzen dituen kontzeptu-eskema"@eu .
+    dct:title "Concept scheme grouping different types of paths, based on the trail typologies set out in the Trail Signage Manual of the Spanish Mountaineering and Climbing Federation."@en ;
+    dct:title "Esquema de conceptos agrupando tipos de camino, basado en las tipologías de senderos recogidas en el Manual de señalización de senderos de la Federación Española de Deportes de Montaña y Escalada"@es ;
+    dct:title "Esquema de conceptes que agrupa els tipus de camins, basat en les tipologies de senders recollides al Manual de senyalització de senders de la Federació Espanyola d'Esports de Muntanya i Escalada."@ca ;
+    dct:title "Esquema de conceptes que agrupa els tipus de camins, basat en les tipologies de sendes arreplegades en el Manual de senyalització de sendes de la Federació Espanyola d'Esports de Muntanya i Escalada."@ca-valencia ;
+    dct:title "Esquema de conceptos que agrupa os tipos de camiños, baseado nas tipoloxías de sendeiros recollidas no Manual de sinalización de sendeiros da Federación Española de Deportes de Montaña e Escalada."@gl ;
+    dct:title "Kontzeptu-eskema, bide motak multzokatzen dituena, Mendi eta Eskalada Kirolen Espainiako Federazioaren Bideak Seinaleztatzeko Eskuliburuan jasotako bidezidor-tipologietan oinarrituta."@eu .
 
 #################################################################
 #
@@ -45,101 +45,78 @@ estur-kos:TrailType a skos:ConceptScheme ;
 #
 #################################################################
 
-estur-trailtype:CircularTrail a skos:Concept;
-  skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Circular trail"@en ;
-  skos:prefLabel "Camino circular"@es ;
-  skos:prefLabel "Camí circular"@ca ;
-  skos:prefLabel "Camí circular"@ca-valencia ;
-  skos:prefLabel "Camiño circular"@gl ;
-  skos:prefLabel "Ibilbide zirkularra"@eu .
 
-estur-trailtype:LinearTrail a skos:Concept;
+estur-trailtype:LongDistance a skos:Concept;
   skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Linear trail"@en ;
-  skos:prefLabel "Camino lineal"@es ;
-  skos:prefLabel "Camí lineal"@ca ;
-  skos:prefLabel "Camí lineal"@ca-valencia ;
-  skos:prefLabel "Camiño lineal"@gl ;
-  skos:prefLabel "Ibilbide lineala"@eu .
+  skos:altLabel "GR"@es ;
+  skos:prefLabel "Long distance"@en ;
+  skos:prefLabel "Gran recorrido"@es ;
+  skos:prefLabel "Gran recorregut"@ca ;
+  skos:prefLabel "Gran recorregut"@ca-valencia ;
+  skos:prefLabel "Gran percorrido"@gl ;
+  skos:prefLabel "Ibilbide luzea"@eu .
 
-estur-trailtype:BlueTrail a skos:Concept;
+estur-trailtype:ShortDistance a skos:Concept;
   skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Blue trail"@en ;
-  skos:prefLabel "Camino azul"@es ;
-  skos:prefLabel "Camí blau"@ca ;
-  skos:prefLabel "Camí blau"@ca-valencia ;
-  skos:prefLabel "Camiño azul"@gl ;
-  skos:prefLabel "Bide urdina"@eu .
+  skos:altLabel "PR"@es ;
+  skos:prefLabel "Short distance"@en ;
+  skos:prefLabel "Pequeño recorrido"@es ;
+  skos:prefLabel "Petit recorregut"@ca ;
+  skos:prefLabel "Curt recorregut"@ca-valencia ;
+  skos:prefLabel "Pequeno percorrido"@gl ;
+  skos:prefLabel "Ibilbide laburra"@eu .
 
-estur-trailtype:CoastalTrail a skos:Concept;
+estur-trailtype:Local a skos:Concept;
   skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Coastal trail"@en ;
-  skos:prefLabel "Camino costero"@es ;
-  skos:prefLabel "Camí costaner"@ca ;
-  skos:prefLabel "Camí costaner"@ca-valencia ;
-  skos:prefLabel "Camiño costeiro"@gl ;
-  skos:prefLabel "Kostaldeko bidea"@eu .
+  skos:altLabel "SL"@es ;
+  skos:prefLabel "Local"@en ;
+  skos:prefLabel "Local"@es ;
+  skos:prefLabel "Local"@ca ;
+  skos:prefLabel "Local"@ca-valencia ;
+  skos:prefLabel "Local"@gl ;
+  skos:prefLabel "Tokikoa"@eu .
 
-estur-trailtype:CulturalTrail a skos:Concept;
+estur-trailtype:Alternative a skos:Concept;
   skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Cultural trail"@en ;
-  skos:prefLabel "Camino cultural"@es ;
-  skos:prefLabel "Camí cultural"@ca ;
-  skos:prefLabel "Camí cultural"@ca-valencia ;
-  skos:prefLabel "Camiño cultural"@gl ;
-  skos:prefLabel "Kultura-bidea"@eu .
+  skos:prefLabel "Alternative"@en ;
+  skos:prefLabel "Variante"@es ;
+  skos:prefLabel "Variant"@ca ;
+  skos:prefLabel "Variant"@ca-valencia ;
+  skos:prefLabel "Variante"@gl ;
+  skos:prefLabel "Aldaera"@eu .
 
-estur-trailtype:WaterwayTrail a skos:Concept;
+estur-trailtype:Link a skos:Concept;
   skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Waterway trail"@en ;
-  skos:prefLabel "Camino fluvial"@es ;
-  skos:prefLabel "Camí fluvial"@ca ;
-  skos:prefLabel "Camí fluvial"@ca-valencia ;
-  skos:prefLabel "Camiño fluvial"@gl ;
-  skos:prefLabel "Ibai-bidea"@eu .
+  skos:prefLabel "Link"@en ;
+  skos:prefLabel "Enlace"@es ;
+  skos:prefLabel "Enllaç"@ca ;
+  skos:prefLabel "Enllaç"@ca-valencia ;
+  skos:prefLabel "Enlace"@gl ;
+  skos:prefLabel "Lotura"@eu .
 
-estur-trailtype:ScenicTrail a skos:Concept;
+estur-trailtype:InternationalLink a skos:Concept;
   skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Scenic trail"@en ;
-  skos:prefLabel "Camino panorámico"@es ;
-  skos:prefLabel "Camí panoràmic"@ca ;
-  skos:prefLabel "Camí panoràmic"@ca-valencia ;
-  skos:prefLabel "Camiño panorámico"@gl ;
-  skos:prefLabel "Bide panoramikoa"@eu .
+  skos:prefLabel "International link"@en ;
+  skos:prefLabel "Enlace internacional"@es ;
+  skos:prefLabel "Enllaç internacional"@ca ;
+  skos:prefLabel "Enllaç internacional"@ca-valencia ;
+  skos:prefLabel "Enlace internacional"@gl ;
+  skos:prefLabel "Nazioarteko lotura"@eu .
 
-estur-trailtype:ThematicTrail a skos:Concept;
+estur-trailtype:Branch a skos:Concept;
   skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Thematic trail"@en ;
-  skos:prefLabel "Camino temático"@es ;
-  skos:prefLabel "Camí temàtic"@ca ;
-  skos:prefLabel "Camí temàtic"@ca-valencia ;
-  skos:prefLabel "Camiño temático"@gl ;
-  skos:prefLabel "Bide tematikoa"@eu .
+  skos:prefLabel "Branch"@en ;
+  skos:prefLabel "Derivación"@es ;
+  skos:prefLabel "Derivació"@ca ;
+  skos:prefLabel "Derivació"@ca-valencia ;
+  skos:prefLabel "Derivación"@gl ;
+  skos:prefLabel "Adarkadura"@eu .
 
-estur-trailtype:UrbanTrail a skos:Concept;
+estur-trailtype:European a skos:Concept;
   skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Urban trail"@en ;
-  skos:prefLabel "Camino urbano"@es ;
-  skos:prefLabel "Camí urbà"@ca ;
-  skos:prefLabel "Camí urbà"@ca-valencia ;
-  skos:prefLabel "Camiño urbano"@gl ;
-  skos:prefLabel "Hiriko bidea"@eu .
-
-estur-trailtype:RuralTrail a skos:Concept;
-  skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Rural trail"@en ;
-  skos:prefLabel "Camino rural"@es ;
-  skos:prefLabel "Camí rural"@ca ;
-  skos:prefLabel "Camí rural"@ca-valencia ;
-  skos:prefLabel "Camiño rural"@gl ;
-  skos:prefLabel "Landa-bidea"@eu .
-
-estur-trailtype:MountainousTrail a skos:Concept;
-  skos:inScheme estur-kos:TrailType;
-  skos:prefLabel "Mountainous trail"@en ;
-  skos:prefLabel "Camino montañoso"@es ;
-  skos:prefLabel "Camí de muntanya"@ca ;
-  skos:prefLabel "Camí de muntanya"@ca-valencia ;
-  skos:prefLabel "Camiño de montaña"@gl ;
-  skos:prefLabel "Mendiko bidea"@eu .
+  skos:prefLabel "European"@en ;
+  skos:prefLabel "Europeo"@es ;
+  skos:prefLabel "Europeu"@ca ;
+  skos:prefLabel "Europeu"@ca-valencia ;
+  skos:prefLabel "Europeo"@gl ;
+  skos:prefLabel "Europakoa"@eu .

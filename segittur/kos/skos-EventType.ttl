@@ -18,7 +18,7 @@
 
 estur-kos:EventType a skos:ConceptScheme ; 
     dct:issued "2024-05-24"^^xsd:date ;
-    dct:modified "2026-05-25"^^xsd:date ;
+    dct:modified "2026-12-22"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
@@ -358,11 +358,11 @@ estur-eventtype:ExhibitionEvent a skos:Concept;
   skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
   skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Exhibition event"@en ;
-  skos:prefLabel "Exhibición"@es ;
-  skos:prefLabel "Exhibició"@ca ;
-  skos:prefLabel "Exhibició"@ca-valencia ;
-  skos:prefLabel "Exhibición"@gl ;
-  skos:prefLabel "Erakustaldia"@eu .
+  skos:prefLabel "Exposición"@es ;
+  skos:prefLabel "Exposició"@ca ;
+  skos:prefLabel "Exposició"@ca-valencia ;
+  skos:prefLabel "Exposición"@gl ;
+  skos:prefLabel "Erakusketa"@eu .
 
 estur-eventtype:Fair a skos:Concept;
   skos:inScheme estur-kos:EventType;
