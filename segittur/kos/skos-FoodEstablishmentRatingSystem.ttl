@@ -56,7 +56,7 @@ estur-foodestablishmentratingsystem:Forks a skos:Concept;
 
 estur-foodestablishmentratingsystem:OneFork a skos:Concept;
   skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
-  skos:broader estur-accommodationratingsystem:Forks;
+  skos:broader estur-foodestablishmentratingsystem:Forks;
   skos:prefLabel "1 fork"@en ;
   skos:prefLabel "1 tenedor"@es ;
   skos:prefLabel "1 forquilla"@ca ;
@@ -66,7 +66,7 @@ estur-foodestablishmentratingsystem:OneFork a skos:Concept;
 
 estur-foodestablishmentratingsystem:TwoForks a skos:Concept;
   skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
-  skos:broader estur-accommodationratingsystem:Forks;
+  skos:broader estur-foodestablishmentratingsystem:Forks;
   skos:prefLabel "2 forks"@en ;
   skos:prefLabel "2 tenedores"@es ;
   skos:prefLabel "2 forquilles"@ca ;
@@ -76,7 +76,7 @@ estur-foodestablishmentratingsystem:TwoForks a skos:Concept;
 
 estur-foodestablishmentratingsystem:ThreeForks a skos:Concept;
   skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
-  skos:broader estur-accommodationratingsystem:Forks;
+  skos:broader estur-foodestablishmentratingsystem:Forks;
   skos:prefLabel "3 forks"@en ;
   skos:prefLabel "3 tenedores"@es ;
   skos:prefLabel "3 forquilles"@ca ;
@@ -86,7 +86,7 @@ estur-foodestablishmentratingsystem:ThreeForks a skos:Concept;
 
 estur-foodestablishmentratingsystem:FourForks a skos:Concept;
   skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
-  skos:broader estur-accommodationratingsystem:Forks;
+  skos:broader estur-foodestablishmentratingsystem:Forks;
   skos:prefLabel "4 forks"@en ;
   skos:prefLabel "4 tenedores"@es ;
   skos:prefLabel "4 forquilles"@ca ;
@@ -96,7 +96,7 @@ estur-foodestablishmentratingsystem:FourForks a skos:Concept;
 
 estur-foodestablishmentratingsystem:FiveForks a skos:Concept;
   skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
-  skos:broader estur-accommodationratingsystem:Forks;
+  skos:broader estur-foodestablishmentratingsystem:Forks;
   skos:prefLabel "5 forks"@en ;
   skos:prefLabel "5 tenedores"@es ;
   skos:prefLabel "5 forquilles"@ca ;
@@ -115,7 +115,7 @@ estur-foodestablishmentratingsystem:Cups a skos:Concept;
 
 estur-foodestablishmentratingsystem:OneCup a skos:Concept;
   skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
-  skos:broader estur-accommodationratingsystem:Cups;
+  skos:broader estur-foodestablishmentratingsystem:Cups;
   skos:prefLabel "1 cup"@en ;
   skos:prefLabel "1 taza"@es ;
   skos:prefLabel "1 tassa"@ca ;
@@ -125,7 +125,7 @@ estur-foodestablishmentratingsystem:OneCup a skos:Concept;
 
 estur-foodestablishmentratingsystem:TwoCups a skos:Concept;
   skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
-  skos:broader estur-accommodationratingsystem:Cups;
+  skos:broader estur-foodestablishmentratingsystem:Cups;
   skos:prefLabel "2 cups"@en ;
   skos:prefLabel "2 tazas"@es ;
   skos:prefLabel "2 tasses"@ca ;
@@ -135,7 +135,7 @@ estur-foodestablishmentratingsystem:TwoCups a skos:Concept;
 
 estur-foodestablishmentratingsystem:ThreeCups a skos:Concept;
   skos:inScheme estur-kos:FoodEstablishmentRatingSystem;
-  skos:broader estur-accommodationratingsystem:Cups;
+  skos:broader estur-foodestablishmentratingsystem:Cups;
   skos:prefLabel "3 cups"@en ;
   skos:prefLabel "3 tazas"@es ;
   skos:prefLabel "3 tasses"@ca ;

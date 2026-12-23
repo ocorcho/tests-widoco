@@ -684,7 +684,7 @@ estur-museumtype:WineMuseum a skos:Concept;
   skos:prefLabel "Museo do viño"@gl ;
   skos:prefLabel "Ardoaren museoa"@eu .
 
-estur-tag:CaveArt a skos:Concept;
+estur-museumtype:CaveArt a skos:Concept;
   skos:inScheme estur-kos:MuseumType;
   skos:prefLabel "Cave art"@en ;
   skos:prefLabel "Arte rupestre"@es ;
@@ -693,7 +693,7 @@ estur-tag:CaveArt a skos:Concept;
   skos:prefLabel "Arte rupestre"@gl ;
   skos:prefLabel "Labar-artea"@eu .
 
-estur-tag:OliveMuseum a skos:Concept;
+estur-museumtype:OliveMuseum a skos:Concept;
   skos:inScheme estur-kos:MuseumType;
   skos:prefLabel "Olive museum"@en ;
   skos:prefLabel "Museo del aceite"@es ;
