@@ -73,7 +73,8 @@ Figure 2.1. The Place class, its subclasses and its relationships with Tourism e
 
 <p>Next we show an example of an instance of the <a href="#Place">Place</a> class, specifically a churro shop, with its corresponding <a href="#Location">Location</a>, which contains the address and the corresponding geographical point. For simplicity, the <a href="#ContactPoint">Contact point</a> that every <a href="#Place">Place</a> should have is omitted.</p>
 
-<pre><textarea style="resize:none" readonly id="code1" name="code" rows="35" cols="100">
+<pre><textarea style="resize:none" readonly id="codechurreria" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 @prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
 @prefix geosparql: &lt;http://www.opengis.net/ont/geosparql#&gt; .
 @prefix geo: &lt;http://www.w3.org/2003/01/geo/wgs84_pos#&gt; .
@@ -81,6 +82,7 @@ Figure 2.1. The Place class, its subclasses and its relationships with Tourism e
 
 ex:ChurreriaSanLorenzo a estur:ChurroShop ;
   estur:name "Churrería San Lorenzo"@es ;
+  estur:averagePricePerPerson "5"^^xsd:float ;
   estur:hasLocation ex:ChurreriaSanLorenzoLocation .
 
 ex:ChurreriaSanLorenzoLocation a estur:Location ;
@@ -110,7 +112,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
   geosparql:hasSerialization "https://example.org/resource/ChurreriaSanLorenzoGeometry/data"^^xsd:anyURI .
 </textarea></pre>
     <script>
-      var editor12 = CodeMirror.fromTextArea(document.getElementById("code1"), {
+      var editor12 = CodeMirror.fromTextArea(document.getElementById("codechurreria"), {
         mode: "text/turtle",
         matchBrackets: true
       });
@@ -157,6 +159,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 <p>Next we include an example in RDF (Turtle format) of an <a href="#AgrotourismExperience">Agrotourism experience</a> related to olive oil. The experience has a medium <a href="#hasPriceClass">price class</a>, <a href="#includes">includes</a> an oil tasting and a visit to an olive grove, and is <a href="#offeredBy">offered by</a> the <a href="#ComplementaryActivitiesCompany">Complementary activities company</a> Almazara-X. Its <a href="#relatedTourismOrRelatedFacility">related tourism or related facility</a> is an <a href="#OliveOilMill">Olive oil mill</a> called Almazara de Úbeda. It is offered in Spanish and English (<a href="#availableLanguage">available language</a>), it has a <a href="#maximumAttendeeCapacity">maximum attendee capacity</a> of 10 people and its <a href="#touristType">tourist type</a> is olive oil tourism. For simplicity, the example omits some data: since it is a <a href="#TourismEntity">Tourism entity</a>, the experience should also have at least one <a href="#Description">Description</a> (<a href="#hasDescription">has description</a>) and one <a href="#Multimedia">Multimedia</a> element (<a href="#hasMultimedia">has multimedia</a>).</p>
 
 <pre><textarea style="resize:none" readonly id="codeagrotourismexperience" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 @prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
 @prefix estur-agrotourismexperiencetype: &lt;https://ontologia.segittur.es/turismo/kos/AgrotourismExperienceType/&gt; .
 @prefix estur-agrotourismexperiencerelatedproduct: &lt;https://ontologia.segittur.es/turismo/kos/AgrotourismExperienceRelatedProduct/&gt; .
@@ -298,6 +301,7 @@ ex:AlmazaraXProductoProximidad a estur:Label ;
 <p>Next we include an example in RDF (Turtle format) of the Almazara de Úbeda, which has been used in the previous examples. It is an <a href="#OliveOilMill">Olive oil mill</a>, one of the subclasses of <a href="#AgrotourismFacility">Agrotourism facility</a>, and it is <a href="#offeredBy">offered by</a> the company Almazara-X. It has a <a href="#registrationNumber">registration number</a>, its <a href="#touristType">tourist type</a> is olive oil tourism and its <a href="#travelUnit">travel unit</a> is groups, and it offers several additional services (<a href="#hasAdditionalTourismOrRelatedFacilityService">has additional tourism or related facility service</a>): parking, information point and wifi. In addition, it has <a href="#SocialMediaProfile">Social media profiles</a> on Instagram and TripAdvisor, and a <a href="#Certification">Certification</a> (<a href="#hasAcknowledgement">has acknowledgement</a>) of the Q Tourism Quality Mark. As in the previous examples, the <a href="#Description">Description</a> and the <a href="#Multimedia">Multimedia</a> element that every <a href="#TourismEntity">Tourism entity</a> should have are omitted. Nor is the <a href="#ContactPoint">Contact point</a> that every <a href="#Place">Place</a> should have included.</p>
 
 <pre><textarea style="resize:none" readonly id="codeoliveoilmill" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 @prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
 @prefix estur-additionaltourismorrelatedfacilityservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalTourismOrRelatedFacilityService/&gt; .
 @prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
@@ -354,6 +358,7 @@ ex:AlmazaraUbedaMarcaQ a estur:Certification ;
 <p>Next we include an example in RDF (Turtle format) of a <a href="#Hotel">Hotel</a> in Peñafiel. The hotel does not have <a href="#autonomousCheckIn">autonomous check-in</a>, its <a href="#checkInTime">check-in time</a> is 15:00 and its <a href="#checkOutTime">check-out time</a> is 12:00, and it has 20 rooms (<a href="#numberOfAccommodationUnits">number of accommodation units</a>) and 30 beds (<a href="#numberOfBeds">number of beds</a>). Its <a href="#accommodationRating">accommodation rating</a> is 3 stars and its <a href="#hasPriceClass">price class</a> is medium. In addition, the example indicates the available <a href="#accommodationRateType">accommodation rate types</a> and <a href="#accommodationUnitCategory">accommodation unit categories</a>, several additional services (<a href="#hasAdditionalAccommodationService">has additional accommodation service</a>), the accepted <a href="#paymentMethod">payment methods</a>, the <a href="#touristType">tourist type</a> that it targets (wine tourism, since it is in the Ribera del Duero) and its <a href="#Location">Location</a>. As in the previous examples, the <a href="#Description">Description</a> and the <a href="#Multimedia">Multimedia</a> element that every <a href="#TourismEntity">Tourism entity</a> should have are omitted. Nor is the <a href="#ContactPoint">Contact point</a> that every <a href="#Place">Place</a> should have included.</p>
 
 <pre><textarea style="resize:none" readonly id="codeaccommodationestablishment" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 @prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
 @prefix estur-accommodationratingsystem: &lt;https://ontologia.segittur.es/turismo/kos/AccommodationRatingSystem/&gt; .
 @prefix estur-accommodationratetype: &lt;https://ontologia.segittur.es/turismo/kos/AccommodationRateType/&gt; .
@@ -416,6 +421,7 @@ ex:HotelVinasPenafielLocalizacion a estur:Location ;
 <p>Next we include an example in RDF (Turtle format) of a <a href="#Restaurant">Restaurant</a> in Segovia, with an <a href="#averagePricePerPerson">average price per person</a> of 40 euros and a medium <a href="#hasPriceClass">price class</a>. The restaurant <a href="#offersGastronomicResource">offers</a> roast suckling pig as a <a href="#GastronomicResource">Gastronomic resource</a>, <a href="#servesCuisine">serves</a> Spanish and grill cuisine, and its <a href="#foodEstablishmentRating">food establishment rating</a> is two forks. In addition, the example indicates some <a href="#menuOptions">menu options</a>, several additional services (<a href="#hasAdditionalFoodEstablishmentService">has additional food establishment service</a>) and its <a href="#Location">Location</a>. As in the previous examples, the <a href="#Description">Description</a> and the <a href="#Multimedia">Multimedia</a> element that every <a href="#TourismEntity">Tourism entity</a> should have are omitted. Nor is the <a href="#ContactPoint">Contact point</a> that every <a href="#Place">Place</a> should have included.</p>
 
 <pre><textarea style="resize:none" readonly id="codefoodestablishment" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 @prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
 @prefix estur-cuisinetype: &lt;https://ontologia.segittur.es/turismo/kos/CuisineType/&gt; .
 @prefix estur-foodestablishmentratingsystem: &lt;https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem/&gt; .
@@ -866,6 +872,7 @@ ex:Trujillo a estur:TourismDestination ;
 
 ex:ChurreriaSanLorenzo a estur:ChurroShop ;
   estur:name "Churrería San Lorenzo"@es ;
+  estur:averagePricePerPerson "5"^^xsd:float ;
   estur:hasOpeningHours ex:ChurreriaSanLorenzoHorario .
 
 ex:ChurreriaSanLorenzoHorario a estur:OpeningHours ;
