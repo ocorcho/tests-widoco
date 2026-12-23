@@ -22,7 +22,7 @@ Figura 1.2. Relaciones entre las clases Entidad turística y sus subclases Servi
 
 <p>El <a href="#TourismService">Servicio turístico</a> agrupa de manera general los servicios relevantes para el sector turístico. Esto incluye, por ejemplo, visitas guiadas, experiencias agroturísticas, servicios de comida y bebida, etc. Un <a href="#TourismService">Servicio turístico</a> puede ser ofrecido por una <a href="#TourismOrganisation">Organización turística</a> y/o por un <a href="#TourismDestination">Destino turístico</a>. Asimismo, un <a href="#TourismService">Servicio turístico</a> puede tener asociada una o varias <a href="#TourismOrRelatedFacility">Instalaciones turísticas o vinculadas</a> (mediante la relación <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>), y puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
     
-<p>La clase <a href="#TourismOrganisation">Organización turística</a> representa al conjunto de organizaciones que gestionan y coordinan actividades relacionadas con el turismo, incluyendo la oferta de servicios, la comercialización y la atención al cliente, entre otras. La <a href="#TourismOrganisation">Organización turística</a> puede tener <a href="#TourismOrRelatedFacility">Instalaciones turísticas o vinculadas</a>, puede <a href="#offers">ofrecer</a> <a href="#TourismService">Servicios turísticos</a> y también puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
+<p>La clase <a href="#TourismOrganisation">Organización turística</a> representa al conjunto de organizaciones que gestionan y coordinan actividades relacionadas con el turismo, incluyendo la oferta de servicios, la comercialización y la atención al cliente, entre otras. La <a href="#TourismOrganisation">Organización turística</a> puede tener <a href="#TourismOrRelatedFacility">Instalaciones turísticas o vinculadas</a>, puede ofrecer (<a href="#tourismOrganisationOffers">organización turística ofrece</a>) <a href="#TourismService">Servicios turísticos</a> y también puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
     
 <p>Un <a href="#TourismResource">Recurso turístico</a> representa un recurso con un valor significativo y atractivo para los turistas y que es capaz de motivar su desplazamiento. Suelen ser destacados por su belleza escénica, importancia histórica, singularidad cultural o valor recreativo. Ejemplos de recursos turísticos son los <a href="#GastronomicResource">Recursos gastronómicos</a>, los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a> o los <a href="#NaturalResource">Recursos naturales</a>. Un <a href="#TourismResource">Recurso turístico</a> puede tener un <a href="#relatedTourismDestination">destino turístico asociado</a>.</p>
     
@@ -203,11 +203,12 @@ ex:AlmazaraUbeda a estur:OliveOilMill ;
 
 <p>Tal y como ocurría con los Servicios turísticos, las organizaciones también pueden tener <a href="#Acknowledgement">Reconocimientos</a>, un <a href="#BookingChannel">Canal de reserva</a> y varios <a href="#ContactPoint">Puntos de contacto</a>. También pueden tener <a href="#SocialMediaProfile">perfil en redes sociales</a>. </p>
 
-<p>Algunas otras propiedades y relaciones relevantes son la de <a href="#additionalClassification">clasificación adicional</a>, que ya se ha descrito en secciones anteriores y que sólo es aplicable a las clases <a href="#PassengerTransportCompany">Compañía de transporte de viajeros</a> e <a href="#TourismIntermediary">Intermediario turístico</a>, y la de <a href="#offers">ofrecer</a> distintos tipos de servicios turísticos, eventos o propuestas especiales.</p> 
+<p>Algunas otras propiedades y relaciones relevantes son la de <a href="#additionalClassification">clasificación adicional</a>, que ya se ha descrito en secciones anteriores y que sólo es aplicable a las clases <a href="#PassengerTransportCompany">Compañía de transporte de viajeros</a> e <a href="#TourismIntermediary">Intermediario turístico</a>, y la de ofrecer (<a href="#tourismOrganisationOffers">organización turística ofrece</a>) distintos tipos de servicios turísticos, eventos o propuestas especiales.</p> 
 
-<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de la <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a> Almazara-X, que ofrece la experiencia agroturística del ejemplo de la sección anterior (<a href="#offers">ofrece</a>). La empresa tiene un <a href="#ContactPoint">Punto de contacto</a> (<a href="#hasContactPoint">tiene punto de contacto</a>) con teléfono, correo electrónico y web, y está relacionada (<a href="#hasTourismOrRelatedFacility">tiene recurso o instalación asociada</a>) con dos instalaciones: la <a href="#OliveOilMill">Almazara</a> de Úbeda, cuya <a href="#Location">Localización</a> se sitúa en una dirección imaginaria de Úbeda, y un <a href="#OliveGrove">Olivar</a> cercano. Además, tiene <a href="#SocialMediaProfile">perfiles en redes sociales</a> (<a href="#hasSocialMediaProfile">tiene perfil de redes sociales</a>) en Instagram y en X, y dos <a href="#Acknowledgement">Reconocimientos</a> (<a href="#hasAcknowledgement">tiene reconocimiento</a>): una <a href="#Certification">Certificación</a> de producción ecológica de su aceite, de tipo certificación de productos agroalimentarios, y un <a href="#Label">Distintivo</a> de producto de proximidad. Como en el ejemplo anterior, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de la <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a> Almazara-X, que ofrece la experiencia agroturística del ejemplo de la sección anterior (<a href="#tourismOrganisationOffers">organización turística ofrece</a>). La empresa tiene un <a href="#ContactPoint">Punto de contacto</a> (<a href="#hasContactPoint">tiene punto de contacto</a>) con teléfono, correo electrónico y web, y está relacionada (<a href="#hasTourismOrRelatedFacility">tiene recurso o instalación asociada</a>) con dos instalaciones: la <a href="#OliveOilMill">Almazara</a> de Úbeda, cuya <a href="#Location">Localización</a> se sitúa en una dirección imaginaria de Úbeda, y un <a href="#OliveGrove">Olivar</a> cercano. Además, tiene <a href="#SocialMediaProfile">perfiles en redes sociales</a> (<a href="#hasSocialMediaProfile">tiene perfil de redes sociales</a>) en Instagram y en X, y dos <a href="#Acknowledgement">Reconocimientos</a> (<a href="#hasAcknowledgement">tiene reconocimiento</a>): una <a href="#Certification">Certificación</a> de producción ecológica de su aceite, de tipo certificación de productos agroalimentarios, y un <a href="#Label">Distintivo</a> de producto de proximidad. Como en el ejemplo anterior, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
     
 <pre><textarea style="resize:none" readonly id="codecomplementaryactivitiescompany" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 @prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
 @prefix estur-socialmediaplatform: &lt;https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/&gt; .
 @prefix estur-certificationtype: &lt;https://ontologia.segittur.es/turismo/kos/CertificationType/&gt; .
@@ -218,7 +219,7 @@ ex:AlmazaraX a estur:ComplementaryActivitiesCompany ;
   estur:name "Almazara-X"@es ;
   estur:hasContactPoint ex:AlmazaraXContacto ;
   estur:hasTourismOrRelatedFacility ex:AlmazaraUbeda , ex:OlivarLomaUbeda ;
-  estur:offers ex:ExperienciaAceiteUbeda ;
+  estur:tourismOrganisationOffers ex:ExperienciaAceiteUbeda ;
   estur:hasSocialMediaProfile ex:AlmazaraXInstagram , ex:AlmazaraXPerfilX ;
   estur:hasAcknowledgement ex:AlmazaraXCertificacionEcologica , ex:AlmazaraXProductoProximidad .
 
@@ -547,7 +548,7 @@ ex:MiradorSanFrutos a estur:ViewPoint ;
 <h4>3.2.5. Destino turístico</h4>
 <p>Un <a href="#TourismDestination">Destino turístico</a> es un espacio físico, con o sin una delimitación de carácter administrativo o analítico, en el que un visitante puede pernoctar y disfrutar de los servicios y recursos turísticos, y de sus instalaciones.</p>
     
-<p>En las figuras iniciales de esta documentación ya se han documentado varias relaciones entre varias de las clases de la ontología y los destinos turísticos. La Figura 7.1 resume todas aquellas en las que la clase <a href="#TourismDestination">Destino turístico</a> actúa como origen de las relaciones con otros conceptos o listas controladas de términos: <a href="#hasAcknowledgement">tiene reconocimiento</a>, <a href="#hasSocialMediaProfile">tiene perfil en redes sociales</a>, <a href="#hasAlert">tiene alerta</a> (donde la alerta puede tener un <a href="#adversityType">tipo de adversidad</a>, afectando a uno o varios puntos de interés y con una descripción), <a href="#destinationType">tipo de destino</a> (por ejemplo, “destino de costa”), <a href="#touristType">tipo de turista</a>, <a href="#relatedTourismDestination">destino turístico relacionado</a> y <a href="#offers">ofrece</a>. No se identifican propiedades específicas para esta clase, más allá de las heredadas de <a href="#TourismEntity">Entidad turística</a>.</p>
+<p>En las figuras iniciales de esta documentación ya se han documentado varias relaciones entre varias de las clases de la ontología y los destinos turísticos. La Figura 7.1 resume todas aquellas en las que la clase <a href="#TourismDestination">Destino turístico</a> actúa como origen de las relaciones con otros conceptos o listas controladas de términos: <a href="#hasAcknowledgement">tiene reconocimiento</a>, <a href="#hasSocialMediaProfile">tiene perfil en redes sociales</a>, <a href="#hasAlert">tiene alerta</a> (donde la alerta puede tener un <a href="#adversityType">tipo de adversidad</a>, afectando a uno o varios puntos de interés y con una descripción), <a href="#destinationType">tipo de destino</a> (por ejemplo, “destino de costa”), <a href="#touristType">tipo de turista</a>, <a href="#relatedTourismDestination">destino turístico relacionado</a> y <a href="#tourismDestinationOffers">destino turístico ofrece</a> (que permite indicar las experiencias en destino, eventos, tickets o entradas, visitas guiadas y servicios de transporte que ofrece el destino). No se identifican propiedades específicas para esta clase, más allá de las heredadas de <a href="#TourismEntity">Entidad turística</a>.</p>
 
 <p><center><img src="images/fig7-1-tourism-destination.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 7.1. La clase Destino turístico y sus relaciones.</figcaption></center></p>
 
@@ -798,13 +799,13 @@ ex:OficinaTurismoTrujilloHorarioDomingo a estur:DailyOpeningHours ;
 
 ex:Franja1000a1400 a estur:TimeSlot ;
   rdfs:label "De 10:00 a 14:00"@es ;
-  estur:opensAt "10:00:00"^^xsd:time ;
-  estur:closesAt "14:00:00"^^xsd:time .
+  estur:opensAt "10:00:00" ;
+  estur:closesAt "14:00:00" .
 
 ex:Franja1600a1900 a estur:TimeSlot ;
   rdfs:label "De 16:00 a 19:00"@es ;
-  estur:opensAt "16:00:00"^^xsd:time ;
-  estur:closesAt "19:00:00"^^xsd:time .
+  estur:opensAt "16:00:00" ;
+  estur:closesAt "19:00:00" .
 
 # Recursos ya descritos en el ejemplo del evento (sección 3.2.6)
 
@@ -906,13 +907,13 @@ ex:ChurreriaSanLorenzoHorarioDomingo a estur:DailyOpeningHours ;
 
 ex:Franja0700a1200 a estur:TimeSlot ;
   rdfs:label "De 7:00 a 12:00"@es ;
-  estur:opensAt "07:00:00"^^xsd:time ;
-  estur:closesAt "12:00:00"^^xsd:time .
+  estur:opensAt "07:00:00" ;
+  estur:closesAt "12:00:00" .
 
 ex:Franja0700a1400 a estur:TimeSlot ;
   rdfs:label "De 7:00 a 14:00"@es ;
-  estur:opensAt "07:00:00"^^xsd:time ;
-  estur:closesAt "14:00:00"^^xsd:time .
+  estur:opensAt "07:00:00" ;
+  estur:closesAt "14:00:00" .
 </textarea></pre>
     <script>
       var editor2 = CodeMirror.fromTextArea(document.getElementById("codeopeninghour"), {
