@@ -2266,7 +2266,12 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://ontologia.segittur.es/turismo/def/core#locomotionMode
 :locomotionMode rdf:type owl:ObjectProperty ;
-                rdfs:domain :TechnicalDifficulty ;
+                rdfs:domain [ rdf:type owl:Class ;
+                              owl:unionOf ( :DestinationExperience
+                                            :TechnicalDifficulty
+                                            :Trail
+                                          )
+                            ] ;
                 rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
                                                   [ rdf:type owl:Restriction ;
                                                     owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
@@ -2488,34 +2493,6 @@ xsd:time rdf:type rdfs:Datatype .
                       "ofrecido por"@gl ;
            <https://ontologia.segittur.es/turismo/def/annot#orderInCategory> 4 ;
            <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "acknowledgement" .
-
-
-###  https://ontologia.segittur.es/turismo/def/core#offers
-:offers rdf:type owl:ObjectProperty ;
-        rdfs:domain [ rdf:type owl:Class ;
-                      owl:unionOf ( :TourismDestination
-                                    :TourismOrganisation
-                                  )
-                    ] ;
-        rdfs:range [ rdf:type owl:Class ;
-                     owl:unionOf ( :Event
-                                   :SpecialOffer
-                                   :TourismService
-                                 )
-                   ] ;
-        rdfs:comment "Asociación de una organización o destino turístico con los eventos, propuestas especiales y/o servicios turísticos que estos ponen a disposición de los turistas."@es ,
-                     "Asociación dunha organización ou destino turístico cos eventos, propostas especiais e/ou servizos turísticos que poñen á disposición dos turistas."@gl ,
-                     "Associació d'una organització o destinació turística amb els esdeveniments, propostes especials i/o serveis turístics que posen a disposició dels turistes."@ca ,
-                     "Associació d'una organització o destinació turística amb els esdeveniments, propostes especials i/o servicis turístics que posen a disposició dels turistes."@ca-valencia ,
-                     "Association of a tourism organisation or destination with the events, special offers and tourism services that they provide to tourists."@en ,
-                     "Erakunde edo helmuga turistiko bat turisten eskura jartzen dituen ekitaldiekin, proposamen bereziekin eta/edo turismo-zerbitzuekin lotzea."@eu ;
-        rdfs:label "eskaintzen du"@eu ,
-                   "ofereix"@ca ,
-                   "oferix"@ca-valencia ,
-                   "offers"@en ,
-                   "ofrece"@es ,
-                   "ofrece"@gl ;
-        <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" .
 
 
 ###  https://ontologia.segittur.es/turismo/def/core#offersGastronomicResource
@@ -3120,6 +3097,56 @@ xsd:time rdf:type rdfs:Datatype .
                           "especialitat de la visita guiada"@ca-valencia ,
                           "tour specialty"@en ;
                <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" .
+
+
+###  https://ontologia.segittur.es/turismo/def/core#tourismDestinationOffers
+:tourismDestinationOffers rdf:type owl:ObjectProperty ;
+                          rdfs:domain :TourismDestination ;
+                          rdfs:range [ rdf:type owl:Class ;
+                                       owl:unionOf ( :DestinationExperience
+                                                     :Event
+                                                     :TicketOrEntrance
+                                                     :Tour
+                                                     :TransportService
+                                                   )
+                                     ] ;
+                          rdfs:comment "Asociación de un destino turístico con los eventos, visitas guiadas, servicios de transporte tickets o entradas y/o experiencias en destino que pone a disposición de los turistas."@es ,
+                                       "Asociación dun destino turístico cos eventos, visitas guiadas, servizos de transporte, billetes ou entradas e/ou experiencias no destino que pon á disposición dos turistas."@gl ,
+                                       "Associació d'una destinació turística amb els esdeveniments, visites guiades, serveis de transport, tiquets o entrades i/o experiències a la destinació que posa a disposició dels turistes."@ca ,
+                                       "Associació d'una destinació turística amb els esdeveniments, visites guiades, servicis de transport, tiquets o entrades i/o experiències en la destinació que posa a disposició dels turistes."@ca-valencia ,
+                                       "Association of a tourism destination with the events, guided tours, transport services, tickets or admission passes, and/or destination experiences that it makes available to tourists."@en ,
+                                       "Turismo-helmuga batek turisten eskura jartzen dituen ekitaldiekin, bisita gidatuekin, garraio-zerbitzuekin, txartelekin edo sarrerekin eta/edo helmugako esperientziekin duen lotura."@eu ;
+                          rdfs:label "destinació turística ofereix"@ca ,
+                                     "destinació turística oferix"@ca-valencia ,
+                                     "destino turístico ofrece"@es ,
+                                     "destino turístico ofrece"@gl ,
+                                     "tourism destination offers"@en ,
+                                     "turismo-helmugak eskaintzen ditu"@eu ;
+                          <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" .
+
+
+###  https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers
+:tourismOrganisationOffers rdf:type owl:ObjectProperty ;
+                           rdfs:domain :TourismOrganisation ;
+                           rdfs:range [ rdf:type owl:Class ;
+                                        owl:unionOf ( :Event
+                                                      :SpecialOffer
+                                                      :TourismService
+                                                    )
+                                      ] ;
+                           rdfs:comment "Asociación de una organización turística con los eventos, propuestas especiales y/o servicios turísticos que estos ponen a disposición de los turistas."@es ,
+                                        "Asociación dunha organización turística cos eventos, propostas especiais e/ou servizos turísticos que poñen á disposición dos turistas."@gl ,
+                                        "Associació d'una organització turística amb els esdeveniments, propostes especials i/o serveis turístics que posen a disposició dels turistes."@ca ,
+                                        "Associació d'una organització turística amb els esdeveniments, propostes especials i/o servicis turístics que posen a disposició dels turistes."@ca-valencia ,
+                                        "Association of a tourism organisation with the events, special offers and tourism services that they provide to tourists."@en ,
+                                        "Turismo-erakunde batek turistei eskaintzen dizkien ekitaldiekin, eskaintza bereziekin eta turismo-zerbitzuekin duen lotura."@eu ;
+                           rdfs:label "organització turística ofereix"@ca ,
+                                      "organització turística oferix"@ca-valencia ,
+                                      "organización turística ofrece"@es ,
+                                      "organización turística ofrece"@gl ,
+                                      "tourism organisation offers"@en ,
+                                      "turismo-erakundeak eskaintzen ditu"@eu ;
+                           <https://ontologia.segittur.es/turismo/def/annot#presentationOrderCategory> "other" .
 
 
 ###  https://ontologia.segittur.es/turismo/def/core#touristType
@@ -6167,11 +6194,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                           [ rdf:type owl:Restriction ;
                             owl:onProperty :activitySchedule ;
                             owl:allValuesFrom :Schedule
-                          ] ,
-                          [ rdf:type owl:Restriction ;
-                            owl:onProperty :itinerary ;
-                            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                            owl:onClass :Itinerary
                           ] ;
           rdfs:comment "Experience consisting of an activity carried out by a person at a destination, which may involve participation in recreational, cultural, sporting, educational or other activities."@en ,
                        "Experiencia consistente en una actividad que realiza una persona en un destino y que puede implicar la participación en actividades recreativas, culturales, deportivas, educativas o de otra índole."@es ,
@@ -7593,7 +7615,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                                   owl:allValuesFrom :TourismOrRelatedFacility
                                                 ] ,
                                                 [ rdf:type owl:Restriction ;
-                                                  owl:onProperty :offers ;
+                                                  owl:onProperty :tourismOrganisationOffers ;
                                                   owl:allValuesFrom [ rdf:type owl:Class ;
                                                                       owl:unionOf ( :AdventureActivity
                                                                                     :AgrotourismExperience
@@ -7855,10 +7877,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                                        [ rdf:type owl:Restriction ;
                                          owl:onProperty :locomotionMode ;
                                          owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
-                                       ] ,
-                                       [ rdf:type owl:Restriction ;
-                                         owl:onProperty :offeredBy ;
-                                         owl:allValuesFrom :TourismOrganisation
                                        ] ,
                                        [ rdf:type owl:Restriction ;
                                          owl:onProperty :pace ;
@@ -9182,7 +9200,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 ###  https://ontologia.segittur.es/turismo/def/core#ItineraryElement
 :ItineraryElement rdf:type owl:Class ;
-                  rdfs:subClassOf _:genid814 ,
+                  rdfs:subClassOf _:genid819 ,
                                   [ rdf:type owl:Restriction ;
                                     owl:onProperty :refPointOfInterest ;
                                     owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
@@ -9226,7 +9244,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                              "Itinerary element"@en ;
                   <https://ontologia.segittur.es/turismo/def/annot#visibleResource> "false"^^xsd:boolean .
 
-_:genid814 rdf:type owl:Restriction ;
+_:genid819 rdf:type owl:Restriction ;
             owl:onProperty :hasDescription ;
             owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
             owl:onClass :Description .
@@ -9234,7 +9252,7 @@ _:genid814 rdf:type owl:Restriction ;
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :ItineraryElement ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid814 ;
+   owl:annotatedTarget _:genid819 ;
    <https://ontologia.segittur.es/turismo/def/annot#tooltip> "Describe la navegación paso a paso"@es ,
                                                              "Describe the journey step by step"@en
  ] .
@@ -10290,7 +10308,7 @@ _:genid814 rdf:type owl:Restriction ;
                                              owl:allValuesFrom :TourismOrRelatedFacility
                                            ] ,
                                            [ rdf:type owl:Restriction ;
-                                             owl:onProperty :offers ;
+                                             owl:onProperty :tourismOrganisationOffers ;
                                              owl:allValuesFrom :TransportService
                                            ] ,
                                            [ rdf:type owl:Restriction ;
@@ -11234,7 +11252,7 @@ _:genid814 rdf:type owl:Restriction ;
                                      owl:allValuesFrom :TourismOrRelatedFacility
                                    ] ,
                                    [ rdf:type owl:Restriction ;
-                                     owl:onProperty :offers ;
+                                     owl:onProperty :tourismOrganisationOffers ;
                                      owl:allValuesFrom :FoodAndBeverageService
                                    ] ,
                                    [ rdf:type owl:Restriction ;
@@ -11310,29 +11328,12 @@ _:genid814 rdf:type owl:Restriction ;
                          owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
                        ] ,
                        [ rdf:type owl:Restriction ;
-                         owl:onProperty :locomotionMode ;
-                         owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
-                       ] ,
-                       [ rdf:type owl:Restriction ;
                          owl:onProperty :paymentMethod ;
                          owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
                        ] ,
                        [ rdf:type owl:Restriction ;
                          owl:onProperty :technicalDifficulty ;
                          owl:allValuesFrom :TechnicalDifficulty
-                       ] ,
-                       [ rdf:type owl:Restriction ;
-                         owl:onProperty :touristType ;
-                         owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
-                       ] ,
-                       [ rdf:type owl:Restriction ;
-                         owl:onProperty :travelUnit ;
-                         owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
-                       ] ,
-                       [ rdf:type owl:Restriction ;
-                         owl:onProperty :itinerary ;
-                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                         owl:onClass :Itinerary
                        ] ,
                        [ rdf:type owl:Restriction ;
                          owl:onProperty :downhillElevation ;
@@ -12345,12 +12346,12 @@ _:genid814 rdf:type owl:Restriction ;
 :TourGuide rdf:type owl:Class ;
            rdfs:subClassOf :TourismOrganisation ,
                            [ rdf:type owl:Restriction ;
-                             owl:onProperty :offers ;
-                             owl:allValuesFrom :Tour
-                           ] ,
-                           [ rdf:type owl:Restriction ;
                              owl:onProperty :tourSpecialty ;
                              owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :tourismOrganisationOffers ;
+                             owl:allValuesFrom :Tour
                            ] ,
                            [ rdf:type owl:Restriction ;
                              owl:onProperty :registrationNumber ;
@@ -12393,17 +12394,19 @@ _:genid814 rdf:type owl:Restriction ;
                                       owl:allValuesFrom :SocialMediaProfile
                                     ] ,
                                     [ rdf:type owl:Restriction ;
-                                      owl:onProperty :offers ;
+                                      owl:onProperty :relatedTourismDestination ;
+                                      owl:allValuesFrom :TourismDestination
+                                    ] ,
+                                    [ rdf:type owl:Restriction ;
+                                      owl:onProperty :tourismDestinationOffers ;
                                       owl:allValuesFrom [ rdf:type owl:Class ;
                                                           owl:unionOf ( :DestinationExperience
                                                                         :Event
+                                                                        :TicketOrEntrance
                                                                         :Tour
+                                                                        :TransportService
                                                                       )
                                                         ]
-                                    ] ,
-                                    [ rdf:type owl:Restriction ;
-                                      owl:onProperty :relatedTourismDestination ;
-                                      owl:allValuesFrom :TourismDestination
                                     ] ,
                                     [ rdf:type owl:Restriction ;
                                       owl:onProperty :touristType ;
@@ -12477,7 +12480,7 @@ _:genid814 rdf:type owl:Restriction ;
                                        owl:allValuesFrom :TourismOrRelatedFacility
                                      ] ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty :offers ;
+                                       owl:onProperty :tourismOrganisationOffers ;
                                        owl:allValuesFrom :HolidayPackage
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -12588,18 +12591,17 @@ _:genid814 rdf:type owl:Restriction ;
                                        owl:allValuesFrom :TourismOrRelatedFacility
                                      ] ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty :offers ;
+                                       owl:onProperty :relatedTo ;
+                                       owl:allValuesFrom :TourismEntity
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :tourismOrganisationOffers ;
                                        owl:allValuesFrom [ rdf:type owl:Class ;
-                                                           owl:unionOf ( :DestinationExperience
-                                                                         :Event
+                                                           owl:unionOf ( :Event
                                                                          :SpecialOffer
                                                                          :TourismService
                                                                        )
                                                          ]
-                                     ] ,
-                                     [ rdf:type owl:Restriction ;
-                                       owl:onProperty :relatedTo ;
-                                       owl:allValuesFrom :TourismEntity
                                      ] ,
                                      [ rdf:type owl:Restriction ;
                                        owl:onProperty :hasContactPoint ;
@@ -12607,11 +12609,10 @@ _:genid814 rdf:type owl:Restriction ;
                                        owl:onClass :ContactPoint
                                      ] ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty :offers ;
+                                       owl:onProperty :tourismOrganisationOffers ;
                                        owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                        owl:onClass [ rdf:type owl:Class ;
-                                                     owl:unionOf ( :DestinationExperience
-                                                                   :Event
+                                                     owl:unionOf ( :Event
                                                                    :SpecialOffer
                                                                    :TourismService
                                                                  )
@@ -12860,6 +12861,10 @@ _:genid814 rdf:type owl:Restriction ;
 :Trail rdf:type owl:Class ;
        rdfs:subClassOf :NaturalResource ,
                        [ rdf:type owl:Restriction ;
+                         owl:onProperty :locomotionMode ;
+                         owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
+                       ] ,
+                       [ rdf:type owl:Restriction ;
                          owl:onProperty :trailType ;
                          owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
                        ] ,
@@ -13033,10 +13038,6 @@ _:genid814 rdf:type owl:Restriction ;
                       [ rdf:type owl:Restriction ;
                         owl:onProperty :hasTripPlan ;
                         owl:allValuesFrom :TripPlan
-                      ] ,
-                      [ rdf:type owl:Restriction ;
-                        owl:onProperty :locomotionMode ;
-                        owl:allValuesFrom <http://www.w3.org/2004/02/skos/core#Concept>
                       ] ,
                       [ rdf:type owl:Restriction ;
                         owl:onProperty :duration ;

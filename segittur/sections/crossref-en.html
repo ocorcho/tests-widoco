@@ -7339,12 +7339,6 @@ This section provides details for each class and property defined by turismo.
       <dl class="description">
          <dt>has super-classes</dt>
          <dd/>
-         <dt>is in domain of</dt>
-         <dd>
-            <a href="#locomotionMode"
-               title="https://ontologia.segittur.es/turismo/def/core#locomotionMode">locomotion mode</a>
-            <sup class="type-op" title="object property">op</sup>
-         </dd>
          <dt>is in range of</dt>
          <dd>
             <a href="#technicalDifficulty"
@@ -7607,6 +7601,8 @@ This section provides details for each class and property defined by turismo.
                title="https://ontologia.segittur.es/turismo/def/core#destinationType">destination type</a>
             <sup class="type-op" title="object property">op</sup>, <a href="#hasAlert"
                title="https://ontologia.segittur.es/turismo/def/core#hasAlert">has alert</a>
+            <sup class="type-op" title="object property">op</sup>, <a href="#tourismDestinationOffers"
+               title="https://ontologia.segittur.es/turismo/def/core#tourismDestinationOffers">tourism destination offers</a>
             <sup class="type-op" title="object property">op</sup>
          </dd>
          <dt>is in range of</dt>
@@ -7790,6 +7786,12 @@ This section provides details for each class and property defined by turismo.
             <sup class="type-c" title="class">c</sup>, <a href="#TourismIntermediary"
                title="https://ontologia.segittur.es/turismo/def/core#TourismIntermediary">Tourism intermediary</a>
             <sup class="type-c" title="class">c</sup>
+         </dd>
+         <dt>is in domain of</dt>
+         <dd>
+            <a href="#tourismOrganisationOffers"
+               title="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers">tourism organisation offers</a>
+            <sup class="type-op" title="object property">op</sup>
          </dd>
       </dl>
    </div>
@@ -9075,10 +9077,6 @@ This section provides details for each class and property defined by turismo.
             title="https://ontologia.segittur.es/turismo/def/core#offeredBy">offered by</a>
       </li>
       <li>
-         <a href="#offers"
-            title="https://ontologia.segittur.es/turismo/def/core#offers">offers</a>
-      </li>
-      <li>
          <a href="#offersGastronomicResource"
             title="https://ontologia.segittur.es/turismo/def/core#offersGastronomicResource">offers gastronomic resource</a>
       </li>
@@ -9173,6 +9171,14 @@ This section provides details for each class and property defined by turismo.
       <li>
          <a href="#tourSpecialty"
             title="https://ontologia.segittur.es/turismo/def/core#tourSpecialty">tour specialty</a>
+      </li>
+      <li>
+         <a href="#tourismDestinationOffers"
+            title="https://ontologia.segittur.es/turismo/def/core#tourismDestinationOffers">tourism destination offers</a>
+      </li>
+      <li>
+         <a href="#tourismOrganisationOffers"
+            title="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers">tourism organisation offers</a>
       </li>
       <li>
          <a href="#touristType"
@@ -12034,8 +12040,16 @@ This section provides details for each class and property defined by turismo.
          <dl>
             <dt>has domain</dt>
             <dd>
+               <a href="#DestinationExperience"
+                  title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Destination experience</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">or</span> 
                <a href="#TechnicalDifficulty"
                   title="https://ontologia.segittur.es/turismo/def/core#TechnicalDifficulty">Technical difficulty</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#Trail"
+                  title="https://ontologia.segittur.es/turismo/def/core#Trail">Trail</a>
                <sup class="type-c" title="class">c</sup>
             </dd>
             <dt>has range</dt>
@@ -12311,45 +12325,6 @@ This section provides details for each class and property defined by turismo.
                <span class="logic">or</span> 
                <a href="#TourismOrganisation"
                   title="https://ontologia.segittur.es/turismo/def/core#TourismOrganisation">Tourism organisation</a>
-               <sup class="type-c" title="class">c</sup>
-            </dd>
-         </dl>
-      </div>
-   </div>
-   <div class="entity" id="offers">
-      <h3>offers<sup class="type-op" title="object property">op</sup>
-         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
-         </span>
-      </h3>
-      <p>
-         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#offers</p>
-      <div class="comment">
-         <span class="markdown">Association of a tourism organisation or destination with the events, special offers and tourism services that they provide to tourists.</span>
-      </div>
-      <div class="description">
-         <dl>
-            <dt>has domain</dt>
-            <dd>
-               <a href="#TourismDestination"
-                  title="https://ontologia.segittur.es/turismo/def/core#TourismDestination">Tourism destination</a>
-               <sup class="type-c" title="class">c</sup> 
-               <span class="logic">or</span> 
-               <a href="#TourismOrganisation"
-                  title="https://ontologia.segittur.es/turismo/def/core#TourismOrganisation">Tourism organisation</a>
-               <sup class="type-c" title="class">c</sup>
-            </dd>
-            <dt>has range</dt>
-            <dd>
-               <a href="#Event"
-                  title="https://ontologia.segittur.es/turismo/def/core#Event">Event</a>
-               <sup class="type-c" title="class">c</sup> 
-               <span class="logic">or</span> 
-               <a href="#SpecialOffer"
-                  title="https://ontologia.segittur.es/turismo/def/core#SpecialOffer">Special offer</a>
-               <sup class="type-c" title="class">c</sup> 
-               <span class="logic">or</span> 
-               <a href="#TourismService"
-                  title="https://ontologia.segittur.es/turismo/def/core#TourismService">Tourism service</a>
                <sup class="type-c" title="class">c</sup>
             </dd>
          </dl>
@@ -13173,6 +13148,84 @@ This section provides details for each class and property defined by turismo.
                <span class="logic">value</span> 
                <a href="#https://ontologia.segittur.es/turismo/kos/TourSpecialty"
                   title="https://ontologia.segittur.es/turismo/kos/TourSpecialty">Tour specialty</a>)</dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="tourismDestinationOffers">
+      <h3>tourism destination offers<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#tourismDestinationOffers</p>
+      <div class="comment">
+         <span class="markdown">Association of a tourism destination with the events, guided tours, transport services, tickets or admission passes, and/or destination experiences that it makes available to tourists.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#TourismDestination"
+                  title="https://ontologia.segittur.es/turismo/def/core#TourismDestination">Tourism destination</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="#DestinationExperience"
+                  title="https://ontologia.segittur.es/turismo/def/core#DestinationExperience">Destination experience</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#Event"
+                  title="https://ontologia.segittur.es/turismo/def/core#Event">Event</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#TicketOrEntrance"
+                  title="https://ontologia.segittur.es/turismo/def/core#TicketOrEntrance">Ticket or entrance</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#Tour"
+                  title="https://ontologia.segittur.es/turismo/def/core#Tour">Tour</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#TransportService"
+                  title="https://ontologia.segittur.es/turismo/def/core#TransportService">Transport service</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+         </dl>
+      </div>
+   </div>
+   <div class="entity" id="tourismOrganisationOffers">
+      <h3>tourism organisation offers<sup class="type-op" title="object property">op</sup>
+         <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a>
+         </span>
+      </h3>
+      <p>
+         <strong>IRI:</strong> https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers</p>
+      <div class="comment">
+         <span class="markdown">Association of a tourism organisation with the events, special offers and tourism services that they provide to tourists.</span>
+      </div>
+      <div class="description">
+         <dl>
+            <dt>has domain</dt>
+            <dd>
+               <a href="#TourismOrganisation"
+                  title="https://ontologia.segittur.es/turismo/def/core#TourismOrganisation">Tourism organisation</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
+            <dt>has range</dt>
+            <dd>
+               <a href="#Event"
+                  title="https://ontologia.segittur.es/turismo/def/core#Event">Event</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#SpecialOffer"
+                  title="https://ontologia.segittur.es/turismo/def/core#SpecialOffer">Special offer</a>
+               <sup class="type-c" title="class">c</sup> 
+               <span class="logic">or</span> 
+               <a href="#TourismService"
+                  title="https://ontologia.segittur.es/turismo/def/core#TourismService">Tourism service</a>
+               <sup class="type-c" title="class">c</sup>
+            </dd>
          </dl>
       </div>
    </div>
