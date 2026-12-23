@@ -854,16 +854,19 @@ ex:Trujillo a estur:TourismDestination ;
 <p><b>Horarios de apertura.</b> Los lugares pueden tener un <a href="#OpeningHours">Horario de apertura</a> (mediante <a href="#hasOpeningHours">tiene horario de apertura</a>), que representa el período de tiempo durante el cual un negocio, establecimiento o servicio está disponible para atender a clientes o realizar actividades comerciales. El horario puede tener fechas de validez (<a href="#validFrom">válido desde</a> y <a href="#validThrough">válido hasta</a>), indicar si está <a href="#open24Hours">abierto las 24 horas</a> o si hay un <a href="#temporaryClosure">cierre temporal</a>, y tener una <a href="#Description">Descripción</a>. Se detalla mediante un máximo de siete <a href="#DailyOpeningHours">Horarios de apertura diarios</a> (<a href="#hasDailyOpeningHours">tiene horario de apertura diario</a>), cada uno de ellos correspondiente a exactamente un <a href="#dayOfTheWeek">día de la semana</a>. Cada horario diario se compone de una o varias <a href="#TimeSlot">Franjas horarias</a> (<a href="#hasTimeSlot">tiene franja horaria</a>), que son intervalos continuos delimitados por exactamente una <a href="#opensAt">hora de apertura</a> y una <a href="#closesAt">hora de cierre</a>.</p>
     
 <pre><textarea style="resize:none" readonly id="codeopeninghour" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 @prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
 @prefix estur-dayoftheweek: &lt;https://ontologia.segittur.es/turismo/kos/DayOfTheWeek/&gt; .
 @prefix ex: &lt;https://example.org/resource/&gt; .
-
-ex:ChurreriaSanLorenzo estur:hasOpeningHours ex:ChurreriaSanLorenzoHorario .
 
 # Horario de la churrería San Lorenzo:
 #   - de martes a viernes, de 7:00 a 12:00
 #   - sábados y domingos, de 7:00 a 14:00
 #   - lunes cerrado (no se declara horario diario para ese día)
+
+ex:ChurreriaSanLorenzo a estur:ChurroShop ;
+  estur:name "Churrería San Lorenzo"@es ;
+  estur:hasOpeningHours ex:ChurreriaSanLorenzoHorario .
 
 ex:ChurreriaSanLorenzoHorario a estur:OpeningHours ;
   rdfs:label "Horario de apertura de la churrería San Lorenzo"@es ;
